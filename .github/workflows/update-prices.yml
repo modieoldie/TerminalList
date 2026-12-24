@@ -1,0 +1,95 @@
+# Updates the prices every day. Reads every source, refuses to publish a run that lost too many prices
+# (data/check-run.ts), then commits data/out/ and keeps the built site. With the repository variable DEPLOY_PAGES set
+# to true, it also publishes the site to GitHub Pages.
+name: Update prices
+
+on:
+  schedule:
+    - cron: '17 6 * * *' # every day at 06:17 UTC
+  workflow_dispatch:
+    inputs:
+      accept:
+        description: Publish even if the run lost too many prices (for a loss that is known and expected)
+        type: boolean
+        default: false
+  # A change to this file is tried straight away.
+  push:
+    branches: [main]
+    paths: [.github/workflows/update-prices.yml]
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+
+      - name: Read every source
+        run: npm run check-data
+        env:
+          ESTAT_APP_ID: ${{ secrets.ESTAT_APP_ID }}
+
+      - name: Check the run is fit to publish
+        run: node data/check-run.ts ${{ inputs.accept && '--accept' || '' }} | tee "$RUNNER_TEMP/check-run.txt"
+
+      - run: npm run build-site
+
+      - name: Commit the new prices
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/out
+          if git diff --cached --quiet; then echo 'No change to commit.'; exit 0; fi
+          { echo "Update prices, $(date -u +%F)"; echo; grep -v '^::' "$RUNNER_TEMP/check-run.txt"; } > "$RUNNER_TEMP/message.txt"
+          git commit -q -F "$RUNNER_TEMP/message.txt"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
+
+      - name: Keep the site
+        uses: actions/upload-artifact@v7
+        with:
+          name: site
+          path: dist/
+          retention-days: 14
+      - if: vars.DEPLOY_PAGES == 'true'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist/
+
+      - name: Keep a refused run, to see what went wrong
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: refused-run
+          path: data/out/
+          retention-days: 14
+
+  deploy:
+    needs: update
+    if: vars.DEPLOY_PAGES == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

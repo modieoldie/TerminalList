@@ -67,7 +67,8 @@ const loaders: Record<string, () => Promise<Observation[]>> = {
 };
 const skip = new Set((process.argv.find((a) => a.startsWith('--skip='))?.slice(7) ?? '').split(','));
 const problems: string[] = [];
-const observations = (await Promise.all(Object.entries(loaders).filter(([id]) => !skip.has(id)).map(async ([id, load]) => {
+const read = Object.entries(loaders).filter(([id]) => !skip.has(id));
+const observations = (await Promise.all(read.map(async ([id, load]) => {
   try {
     const found = await load();
     console.log(`${id}: ${found.length} prices`);
@@ -219,7 +220,8 @@ await writeFile(join(out, 'gaps.md'), `${gaps.join('\n')}\n`);
 // Every series behind every price is in site.json, up to 12 per dataset; here only how many there were, to keep the file small.
 const brief = (s: SourcePrice) => { const { figures, ...rest } = s; return { ...rest, series: figures.length }; };
 const briefly = (c: CountryPrice) => ({ ...c, headline: brief(c.headline), sources: c.sources.map(brief) });
-await writeFile(join(out, 'latest.json'), JSON.stringify({ checked: today, crude, goods: Object.fromEntries([...goods].map(([g, c]) => [g.id, c.map(briefly)])) }, null, 1));
+// The sources read (crude oil's too) and the ones that failed, for check-run.ts to judge the run by.
+await writeFile(join(out, 'latest.json'), JSON.stringify({ checked: today, sources: read.length + 1, failed: problems, crude, goods: Object.fromEntries([...goods].map(([g, c]) => [g.id, c.map(briefly)])) }, null, 1));
 // What the site reads: every price with its sources, links and licence, and the reason for any held back.
 await writeFile(join(out, 'site.json'), JSON.stringify(siteData(goods, badRate, crude, today)));
 console.log(`${[...goods].reduce((n, [, all]) => n + all.filter(usable).length, 0)} usable prices, ${new Set([...goods].flatMap(([, all]) => all.filter(usable).map((c) => c.iso3))).size} countries`);

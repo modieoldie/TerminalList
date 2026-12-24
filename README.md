@@ -15,6 +15,7 @@ below).
 ```sh
 npm install
 npm run check-data    # download every source and write data/out/
+npm run check-run     # say whether that run is fit to publish, compared with the last one committed
 npm run build-site    # turn data/out/site.json into dist/index.html
 npm test              # parser and analysis tests
 npm run check-links   # check every link the site shows
@@ -32,6 +33,30 @@ The pipeline reads a `.env` file in the project folder, if there is one. It is i
 | `BROWSER_PATH` | A Chromium-based browser the pipeline doesn't find by itself | New Zealand and South Africa fail if no Edge or Chrome is installed |
 
 A source that fails doesn't stop the run. The run finishes and lists it under `FAILED SOURCES`.
+
+## Daily updates
+
+[`.github/workflows/update-prices.yml`](.github/workflows/update-prices.yml) runs on GitHub every day at 06:17 UTC. It
+reads every source, builds the site, commits `data/out/`, and keeps the built site with the run for 14 days. It can also be
+started by hand from the repository's Actions tab, and it runs whenever the workflow file itself changes.
+
+Before it commits anything, `npm run check-run` compares the run with the last one committed and refuses it if:
+
+- the prices shown, or the countries with a price, fell by more than a tenth;
+- a good that had at least 8 prices shown lost more than a quarter of them;
+- more than a quarter of the sources failed, or there is nothing to show.
+
+A refused run fails the workflow, so GitHub emails about it, and the last published prices stay in place. The refused
+run's `data/out/` is kept with the run: its `report.md` lists the sources that failed. A source that fails in a run that is
+still published shows as a warning on the run's page and in the commit message. When a loss is expected, for example
+because a source has closed, start the workflow by hand and tick **Publish even if the run lost too many prices**.
+
+Set up once, under the repository's **Settings → Secrets and variables → Actions**:
+
+| Name | Kind | What it does |
+|---|---|---|
+| `ESTAT_APP_ID` | Secret | Japan's key, as in `.env`. Without it, Japan is skipped and listed as failed |
+| `DEPLOY_PAGES` | Variable | Set to `true` to also publish the site on GitHub Pages. First set **Settings → Pages → Source** to GitHub Actions |
 
 ## How a price is chosen
 
@@ -93,6 +118,7 @@ current price.
 ```
 data/
   check.ts          the pipeline: loads every source, compares them, writes data/out/
+  check-run.ts      says whether a run is fit to publish (the rules are in lib/guard.ts)
   check-links.ts    checks every link the site shows
   catalogue.ts      each source's name, licence, credit and caveats
   goods.ts          the goods, their standard units and how product names are matched

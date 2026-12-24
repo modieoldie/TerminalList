@@ -7,6 +7,7 @@
   },
   "scripts": {
     "check-data": "node data/check.ts",
+    "check-run": "node data/check-run.ts",
     "test": "node --test \"data/**/*.test.ts\"",
     "build-site": "node site/build.ts",
     "check-links": "node data/check-links.ts"
