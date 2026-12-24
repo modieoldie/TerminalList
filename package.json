@@ -1,0 +1,17 @@
+{
+  "name": "world-goods-prices",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "check-data": "node data/check.ts",
+    "test": "node --test \"data/**/*.test.ts\"",
+    "build-site": "node site/build.ts",
+    "check-links": "node data/check-links.ts"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438"
+  }
+}

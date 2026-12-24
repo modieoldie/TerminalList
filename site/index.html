@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>World Goods Prices</title>
+  <meta name="description" content="Shop prices of everyday goods around the world, from governments and UN agencies, with a link to every source.">
+  <style>/* STYLES */</style>
+</head>
+<body>
+  <a class="skip" href="#table-section">Skip to the table of prices</a>
+  <header class="top">
+    <div class="wrap">
+      <h1>World Goods Prices</h1>
+      <p class="lede">What everyday goods cost in shops around the world, from governments and UN agencies, in US dollars. Every price links to the table or file it came from, so you can check it yourself.</p>
+      <p class="meta" id="meta"></p>
+    </div>
+  </header>
+
+  <nav class="goods wrap" id="goods" aria-label="Choose a good"></nav>
+
+  <main class="wrap layout">
+    <section class="card map-card" aria-labelledby="map-title">
+      <div class="map-head">
+        <div>
+          <h2 id="map-title"></h2>
+          <p class="sub" id="map-sub"></p>
+        </div>
+        <div class="zoom" role="group" aria-label="Zoom the map">
+          <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+          <button type="button" id="zoom-out" aria-label="Zoom out">&minus;</button>
+          <button type="button" id="zoom-reset">Reset</button>
+        </div>
+      </div>
+      <div class="map" id="map"></div>
+      <div class="legend" id="legend" aria-label="Legend"></div>
+      <p class="hint">Click a country for its sources. Scroll or use the buttons to zoom, and drag to move.</p>
+    </section>
+
+    <aside class="card panel" id="panel" aria-live="polite" aria-label="Country details">
+      <label class="find" for="find">Find a country</label>
+      <input id="find" type="search" list="country-list" placeholder="Type a country name" autocomplete="off">
+      <datalist id="country-list"></datalist>
+      <div id="panel-body"></div>
+    </aside>
+  </main>
+
+  <div class="wrap">
+  <section class="card" id="table-section" aria-labelledby="table-title">
+    <div class="table-head">
+      <h2 id="table-title"></h2>
+      <div class="table-tools">
+        <input id="filter" type="search" placeholder="Filter countries" aria-label="Filter countries">
+        <label><input id="include-held" type="checkbox"> Include prices we hold back</label>
+      </div>
+    </div>
+    <div class="table-wrap"><table id="table"></table></div>
+  </section>
+
+  <section class="card" id="sources" aria-labelledby="sources-title">
+    <h2 id="sources-title">Where the prices come from, and how we check them</h2>
+    <div class="method" id="method"></div>
+    <div class="source-list" id="source-list"></div>
+  </section>
+  </div>
+
+  <footer class="wrap foot" id="foot"></footer>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+  <!-- DATA -->
+  <script type="module">/* SCRIPT */</script>
+</body>
+</html>
