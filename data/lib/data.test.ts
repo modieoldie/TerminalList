@@ -273,3 +273,25 @@ test('keys are sent but never shown in errors, and refused answers are not kept'
     assert.equal(asked, '/yes?a=1');
   } finally { server.close(); }
 });
+
+test('server errors and dropped connections are tried again, refusals are not', async () => {
+  const asked = new Map<string, number>();
+  const server = createServer((request, response) => {
+    const n = (asked.get(request.url!) ?? 0) + 1;
+    asked.set(request.url!, n);
+    if (request.url === '/dropped' && n < 3) return request.socket.destroy();
+    response.statusCode = request.url === '/down' ? 503 : request.url === '/gone' ? 404 : request.url === '/flaky' && n < 3 ? 500 : 200;
+    response.end('fine');
+  });
+  await new Promise<void>((ready) => server.listen(0, '127.0.0.1', ready));
+  // The check shows what arrived and refuses it, so nothing from this test is kept in the cache.
+  const options = { retryDelayMs: 1, check: (data: Buffer) => { throw new Error(`got ${data}`); } };
+  try {
+    const base = `http://127.0.0.1:${(server.address() as AddressInfo).port}`;
+    await assert.rejects(fetchCached(`${base}/flaky`, options), /got fine/);
+    await assert.rejects(fetchCached(`${base}/dropped`, options), /got fine/);
+    await assert.rejects(fetchCached(`${base}/down`, options), /answered 503/);
+    await assert.rejects(fetchCached(`${base}/gone`, options), /answered 404/);
+    assert.deepEqual(Object.fromEntries(asked), { '/flaky': 3, '/dropped': 3, '/down': 3, '/gone': 1 });
+  } finally { server.closeAllConnections(); server.close(); }
+});
