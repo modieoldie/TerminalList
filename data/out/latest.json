@@ -1,5 +1,7 @@
 {
  "checked": "2026-12-24",
+ "sources": 25,
+ "failed": [],
  "crude": [
   {
    "name": "Brent",
@@ -1400,72 +1402,6 @@
     ]
    },
    {
-    "iso3": "IRQ",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "WFP"
-     ],
-     "date": "2026-11-01",
-     "currency": "IQD",
-     "price": 2666.67,
-     "low": 2666.67,
-     "high": 2666.67,
-     "prices": 1,
-     "varieties": [
-      "Rice"
-     ],
-     "impliedRate": 1515.1534090909092,
-     "unchangedSince": null,
-     "usd": 1.7616200718740092,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-01",
-      "currency": "IQD",
-      "price": 2666.67,
-      "low": 2666.67,
-      "high": 2666.67,
-      "prices": 1,
-      "varieties": [
-       "Rice"
-      ],
-      "impliedRate": 1515.1534090909092,
-      "unchangedSince": null,
-      "usd": 1.7616200718740092,
-      "series": 1
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-15",
-      "currency": "IQD",
-      "price": 2562.744269005848,
-      "low": 2000,
-      "high": 3000,
-      "prices": 19,
-      "varieties": [
-       "Rice",
-       "Rice (Indian)"
-      ],
-      "impliedRate": 1515.1515151515152,
-      "unchangedSince": null,
-      "usd": 1.6910780751630523,
-      "series": 19
-     }
-    ]
-   },
-   {
     "iso3": "TUR",
     "verdict": "single-source",
     "spread": null,
@@ -1596,6 +1532,72 @@
     ]
    },
    {
+    "iso3": "IRQ",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "WFP"
+     ],
+     "date": "2026-11-01",
+     "currency": "IQD",
+     "price": 2560.06,
+     "low": 2560.06,
+     "high": 2560.06,
+     "prices": 1,
+     "varieties": [
+      "Rice"
+     ],
+     "impliedRate": 1514.8284023668639,
+     "unchangedSince": null,
+     "usd": 1.6911927914596765,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-11-01",
+      "currency": "IQD",
+      "price": 2560.06,
+      "low": 2560.06,
+      "high": 2560.06,
+      "prices": 1,
+      "varieties": [
+       "Rice"
+      ],
+      "impliedRate": 1514.8284023668639,
+      "unchangedSince": null,
+      "usd": 1.6911927914596765,
+      "series": 1
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-11-15",
+      "currency": "IQD",
+      "price": 2562.744269005848,
+      "low": 2000,
+      "high": 3000,
+      "prices": 19,
+      "varieties": [
+       "Rice",
+       "Rice (Indian)"
+      ],
+      "impliedRate": 1515.1515151515152,
+      "unchangedSince": null,
+      "usd": 1.6910780751630523,
+      "series": 19
+     }
+    ]
+   },
+   {
     "iso3": "CZE",
     "verdict": "single-source",
     "spread": null,
@@ -1698,7 +1700,7 @@
      ],
      "date": "2026-11-30",
      "currency": "KGS",
-     "price": 142.36846153846156,
+     "price": 142.36846153846153,
      "low": 142.03,
      "high": 142.61,
      "prices": 26,
@@ -1707,7 +1709,7 @@
      ],
      "impliedRate": 87.3957055214724,
      "unchangedSince": null,
-     "usd": 1.626696315567431,
+     "usd": 1.6266963155674308,
      "series": 1
     },
     "unusual": false,
@@ -1719,7 +1721,7 @@
       ],
       "date": "2026-11-30",
       "currency": "KGS",
-      "price": 142.36846153846156,
+      "price": 142.36846153846153,
       "low": 142.03,
       "high": 142.61,
       "prices": 26,
@@ -1728,7 +1730,7 @@
       ],
       "impliedRate": 87.3957055214724,
       "unchangedSince": null,
-      "usd": 1.626696315567431,
+      "usd": 1.6266963155674308,
       "series": 1
      },
      {
@@ -5103,7 +5105,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.604724243700006,
+     "usd": 0.6046696935983402,
      "series": 1
     },
     "unusual": false,
@@ -5124,7 +5126,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.604724243700006,
+      "usd": 0.6046696935983402,
       "series": 1
      }
     ]
@@ -7573,6 +7575,72 @@
     ]
    },
    {
+    "iso3": "IRQ",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "WFP"
+     ],
+     "date": "2026-11-01",
+     "currency": "IQD",
+     "price": 1187.55,
+     "low": 1187.55,
+     "high": 1187.55,
+     "prices": 1,
+     "varieties": [
+      "Wheat (flour)"
+     ],
+     "impliedRate": 1522.5,
+     "unchangedSince": null,
+     "usd": 0.7845034880033823,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-11-01",
+      "currency": "IQD",
+      "price": 1187.55,
+      "low": 1187.55,
+      "high": 1187.55,
+      "prices": 1,
+      "varieties": [
+       "Wheat (flour)"
+      ],
+      "impliedRate": 1522.5,
+      "unchangedSince": null,
+      "usd": 0.7845034880033823,
+      "series": 1
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-11-15",
+      "currency": "IQD",
+      "price": 1158.7294736842105,
+      "low": 640,
+      "high": 2241.38,
+      "prices": 19,
+      "varieties": [
+       "Wheat flour",
+       "Wheat flour (local)"
+      ],
+      "impliedRate": 1515.1515151515152,
+      "unchangedSince": null,
+      "usd": 0.7646108242991919,
+      "series": 19
+     }
+    ]
+   },
+   {
     "iso3": "CPV",
     "verdict": "single-source",
     "spread": null,
@@ -7680,72 +7748,6 @@
       "unchangedSince": null,
       "usd": 0.9637382260484595,
       "series": 6
-     }
-    ]
-   },
-   {
-    "iso3": "IRQ",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "WFP"
-     ],
-     "date": "2026-11-01",
-     "currency": "IQD",
-     "price": 1183.33,
-     "low": 1183.33,
-     "high": 1183.33,
-     "prices": 1,
-     "varieties": [
-      "Wheat (flour)"
-     ],
-     "impliedRate": 1517.0897435897434,
-     "unchangedSince": null,
-     "usd": 0.781715727724342,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-01",
-      "currency": "IQD",
-      "price": 1183.33,
-      "low": 1183.33,
-      "high": 1183.33,
-      "prices": 1,
-      "varieties": [
-       "Wheat (flour)"
-      ],
-      "impliedRate": 1517.0897435897434,
-      "unchangedSince": null,
-      "usd": 0.781715727724342,
-      "series": 1
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-15",
-      "currency": "IQD",
-      "price": 1158.7294736842105,
-      "low": 640,
-      "high": 2241.38,
-      "prices": 19,
-      "varieties": [
-       "Wheat flour",
-       "Wheat flour (local)"
-      ],
-      "impliedRate": 1515.1515151515152,
-      "unchangedSince": null,
-      "usd": 0.7646108242991919,
-      "series": 19
      }
     ]
    },
@@ -8420,7 +8422,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.6504480663980273,
+     "usd": 0.650389391707009,
      "series": 1
     },
     "unusual": false,
@@ -8441,7 +8443,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.6504480663980273,
+      "usd": 0.650389391707009,
       "series": 1
      }
     ]
@@ -14482,7 +14484,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.7959418415829674,
+     "usd": 0.7958700423970894,
      "series": 1
     },
     "unusual": false,
@@ -14503,7 +14505,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.7959418415829674,
+      "usd": 0.7958700423970894,
       "series": 1
      }
     ]
@@ -17443,72 +17445,6 @@
     ]
    },
    {
-    "iso3": "IRQ",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "WFP"
-     ],
-     "date": "2026-11-01",
-     "currency": "IQD",
-     "price": 3141.67,
-     "low": 3141.67,
-     "high": 3141.67,
-     "prices": 1,
-     "varieties": [
-      "Vegetable oil"
-     ],
-     "impliedRate": 1517.714975845411,
-     "unchangedSince": null,
-     "usd": 2.075408254941338,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-01",
-      "currency": "IQD",
-      "price": 3141.67,
-      "low": 3141.67,
-      "high": 3141.67,
-      "prices": 1,
-      "varieties": [
-       "Vegetable oil"
-      ],
-      "impliedRate": 1517.714975845411,
-      "unchangedSince": null,
-      "usd": 2.075408254941338,
-      "series": 1
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-15",
-      "currency": "IQD",
-      "price": 3108.938421052632,
-      "low": 2000,
-      "high": 3750,
-      "prices": 19,
-      "varieties": [
-       "Oil (vegetable)",
-       "Oil (Vegetable, Turkey)"
-      ],
-      "impliedRate": 1515.1515151515152,
-      "unchangedSince": null,
-      "usd": 2.0514952133377093,
-      "series": 19
-     }
-    ]
-   },
-   {
     "iso3": "KAZ",
     "verdict": "single-source",
     "spread": null,
@@ -17551,6 +17487,72 @@
       "unchangedSince": null,
       "usd": 2.0522472674497707,
       "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "IRQ",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "WFP"
+     ],
+     "date": "2026-11-01",
+     "currency": "IQD",
+     "price": 3087.21,
+     "low": 3087.21,
+     "high": 3087.21,
+     "prices": 1,
+     "varieties": [
+      "Vegetable oil"
+     ],
+     "impliedRate": 1513.3382352941176,
+     "unchangedSince": null,
+     "usd": 2.0394316139942923,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-11-01",
+      "currency": "IQD",
+      "price": 3087.21,
+      "low": 3087.21,
+      "high": 3087.21,
+      "prices": 1,
+      "varieties": [
+       "Vegetable oil"
+      ],
+      "impliedRate": 1513.3382352941176,
+      "unchangedSince": null,
+      "usd": 2.0394316139942923,
+      "series": 1
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-11-15",
+      "currency": "IQD",
+      "price": 3108.938421052632,
+      "low": 2000,
+      "high": 3750,
+      "prices": 19,
+      "varieties": [
+       "Oil (vegetable)",
+       "Oil (Vegetable, Turkey)"
+      ],
+      "impliedRate": 1515.1515151515152,
+      "unchangedSince": null,
+      "usd": 2.0514952133377093,
+      "series": 19
      }
     ]
    },
@@ -22810,71 +22812,6 @@
     ]
    },
    {
-    "iso3": "IRQ",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "WFP"
-     ],
-     "date": "2026-11-01",
-     "currency": "IQD",
-     "price": 2305.556666666667,
-     "low": 2305.556666666667,
-     "high": 2305.556666666667,
-     "prices": 1,
-     "varieties": [
-      "Eggs"
-     ],
-     "impliedRate": 1516.8135964912283,
-     "unchangedSince": null,
-     "usd": 1.5230661839833703,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-01",
-      "currency": "IQD",
-      "price": 2305.556666666667,
-      "low": 2305.556666666667,
-      "high": 2305.556666666667,
-      "prices": 1,
-      "varieties": [
-       "Eggs"
-      ],
-      "impliedRate": 1516.8135964912283,
-      "unchangedSince": null,
-      "usd": 1.5230661839833703,
-      "series": 1
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-15",
-      "currency": "IQD",
-      "price": 2230.842962962963,
-      "low": 1919.54,
-      "high": 2500,
-      "prices": 18,
-      "varieties": [
-       "Eggs"
-      ],
-      "impliedRate": 1515.151515151515,
-      "unchangedSince": null,
-      "usd": 1.4720663584829345,
-      "series": 18
-     }
-    ]
-   },
-   {
     "iso3": "HTI",
     "verdict": "single-source",
     "spread": null,
@@ -22916,6 +22853,71 @@
       "impliedRate": 130.7071031834787,
       "unchangedSince": null,
       "usd": 1.5180000623280667,
+      "series": 18
+     }
+    ]
+   },
+   {
+    "iso3": "IRQ",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "WFP"
+     ],
+     "date": "2026-11-01",
+     "currency": "IQD",
+     "price": 2230.8433333333332,
+     "low": 2230.8433333333332,
+     "high": 2230.8433333333332,
+     "prices": 1,
+     "varieties": [
+      "Eggs"
+     ],
+     "impliedRate": 1517.580498866213,
+     "unchangedSince": null,
+     "usd": 1.473710055314801,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-11-01",
+      "currency": "IQD",
+      "price": 2230.8433333333332,
+      "low": 2230.8433333333332,
+      "high": 2230.8433333333332,
+      "prices": 1,
+      "varieties": [
+       "Eggs"
+      ],
+      "impliedRate": 1517.580498866213,
+      "unchangedSince": null,
+      "usd": 1.473710055314801,
+      "series": 1
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-11-15",
+      "currency": "IQD",
+      "price": 2230.842962962963,
+      "low": 1919.54,
+      "high": 2500,
+      "prices": 18,
+      "varieties": [
+       "Eggs"
+      ],
+      "impliedRate": 1515.151515151515,
+      "unchangedSince": null,
+      "usd": 1.4720663584829345,
       "series": 18
      }
     ]
@@ -23124,7 +23126,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.3524688759247008,
+     "usd": 1.3523468743422438,
      "series": 1
     },
     "unusual": false,
@@ -23145,7 +23147,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.3524688759247008,
+      "usd": 1.3523468743422438,
       "series": 1
      }
     ]
@@ -25033,71 +25035,6 @@
     ]
    },
    {
-    "iso3": "IRQ",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "WFP"
-     ],
-     "date": "2026-11-01",
-     "currency": "IQD",
-     "price": 1433.33,
-     "low": 1433.33,
-     "high": 1433.33,
-     "prices": 1,
-     "varieties": [
-      "Potatoes"
-     ],
-     "impliedRate": 1508.7684210526315,
-     "unchangedSince": null,
-     "usd": 0.9468674030229363,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-01",
-      "currency": "IQD",
-      "price": 1433.33,
-      "low": 1433.33,
-      "high": 1433.33,
-      "prices": 1,
-      "varieties": [
-       "Potatoes"
-      ],
-      "impliedRate": 1508.7684210526315,
-      "unchangedSince": null,
-      "usd": 0.9468674030229363,
-      "series": 1
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-15",
-      "currency": "IQD",
-      "price": 1371.456111111111,
-      "low": 1000,
-      "high": 1620.69,
-      "prices": 18,
-      "varieties": [
-       "Potatoes"
-      ],
-      "impliedRate": 1515.1515151515152,
-      "unchangedSince": null,
-      "usd": 0.9049827517312422,
-      "series": 18
-     }
-    ]
-   },
-   {
     "iso3": "JOR",
     "verdict": "single-source",
     "spread": null,
@@ -25272,6 +25209,71 @@
       "unchangedSince": null,
       "usd": 0.9111774156529723,
       "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "IRQ",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "WFP"
+     ],
+     "date": "2026-11-01",
+     "currency": "IQD",
+     "price": 1371.46,
+     "low": 1371.46,
+     "high": 1371.46,
+     "prices": 1,
+     "varieties": [
+      "Potatoes"
+     ],
+     "impliedRate": 1523.8444444444444,
+     "unchangedSince": null,
+     "usd": 0.9059956664200401,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-11-01",
+      "currency": "IQD",
+      "price": 1371.46,
+      "low": 1371.46,
+      "high": 1371.46,
+      "prices": 1,
+      "varieties": [
+       "Potatoes"
+      ],
+      "impliedRate": 1523.8444444444444,
+      "unchangedSince": null,
+      "usd": 0.9059956664200401,
+      "series": 1
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-11-15",
+      "currency": "IQD",
+      "price": 1371.456111111111,
+      "low": 1000,
+      "high": 1620.69,
+      "prices": 18,
+      "varieties": [
+       "Potatoes"
+      ],
+      "impliedRate": 1515.1515151515152,
+      "unchangedSince": null,
+      "usd": 0.9049827517312422,
+      "series": 18
      }
     ]
    },
@@ -28168,7 +28170,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6478205629397964,
+     "usd": 1.6476719186938087,
      "series": 2
     },
     "unusual": false,
@@ -28190,7 +28192,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6478205629397964,
+      "usd": 1.6476719186938087,
       "series": 2
      }
     ]
@@ -31952,6 +31954,71 @@
     ]
    },
    {
+    "iso3": "IRQ",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "WFP"
+     ],
+     "date": "2026-11-01",
+     "currency": "IQD",
+     "price": 1307.47,
+     "low": 1307.47,
+     "high": 1307.47,
+     "prices": 1,
+     "varieties": [
+      "Tomatoes"
+     ],
+     "impliedRate": 1520.3139534883721,
+     "unchangedSince": null,
+     "usd": 0.863723443610612,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-11-01",
+      "currency": "IQD",
+      "price": 1307.47,
+      "low": 1307.47,
+      "high": 1307.47,
+      "prices": 1,
+      "varieties": [
+       "Tomatoes"
+      ],
+      "impliedRate": 1520.3139534883721,
+      "unchangedSince": null,
+      "usd": 0.863723443610612,
+      "series": 1
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-11-15",
+      "currency": "IQD",
+      "price": 1307.471111111111,
+      "low": 1000,
+      "high": 1750,
+      "prices": 18,
+      "varieties": [
+       "Tomatoes"
+      ],
+      "impliedRate": 1515.151515151515,
+      "unchangedSince": null,
+      "usd": 0.862760969422357,
+      "series": 18
+     }
+    ]
+   },
+   {
     "iso3": "MWI",
     "verdict": "single-source",
     "spread": null,
@@ -32178,71 +32245,6 @@
       "unchangedSince": null,
       "usd": 0.6960178214779537,
       "series": 50
-     }
-    ]
-   },
-   {
-    "iso3": "IRQ",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "WFP"
-     ],
-     "date": "2026-11-01",
-     "currency": "IQD",
-     "price": 1000,
-     "low": 1000,
-     "high": 1000,
-     "prices": 1,
-     "varieties": [
-      "Tomatoes"
-     ],
-     "impliedRate": 1515.151515151515,
-     "unchangedSince": null,
-     "usd": 0.6606067011943769,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-01",
-      "currency": "IQD",
-      "price": 1000,
-      "low": 1000,
-      "high": 1000,
-      "prices": 1,
-      "varieties": [
-       "Tomatoes"
-      ],
-      "impliedRate": 1515.151515151515,
-      "unchangedSince": null,
-      "usd": 0.6606067011943769,
-      "series": 1
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-15",
-      "currency": "IQD",
-      "price": 1307.471111111111,
-      "low": 1000,
-      "high": 1750,
-      "prices": 18,
-      "varieties": [
-       "Tomatoes"
-      ],
-      "impliedRate": 1515.151515151515,
-      "unchangedSince": null,
-      "usd": 0.862760969422357,
-      "series": 18
      }
     ]
    },
@@ -33981,71 +33983,6 @@
     ]
    },
    {
-    "iso3": "IRQ",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "WFP"
-     ],
-     "date": "2026-11-01",
-     "currency": "IQD",
-     "price": 3200,
-     "low": 3200,
-     "high": 3200,
-     "prices": 1,
-     "varieties": [
-      "Beans (white)"
-     ],
-     "impliedRate": 1516.5876777251185,
-     "unchangedSince": null,
-     "usd": 2.1139414438220063,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-01",
-      "currency": "IQD",
-      "price": 3200,
-      "low": 3200,
-      "high": 3200,
-      "prices": 1,
-      "varieties": [
-       "Beans (white)"
-      ],
-      "impliedRate": 1516.5876777251185,
-      "unchangedSince": null,
-      "usd": 2.1139414438220063,
-      "series": 1
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-15",
-      "currency": "IQD",
-      "price": 2908.3333333333335,
-      "low": 2000,
-      "high": 3500,
-      "prices": 18,
-      "varieties": [
-       "Beans (white)"
-      ],
-      "impliedRate": 1515.1515151515152,
-      "unchangedSince": null,
-      "usd": 1.919121932979203,
-      "series": 18
-     }
-    ]
-   },
-   {
     "iso3": "SLV",
     "verdict": "single-source",
     "spread": null,
@@ -34221,6 +34158,71 @@
       "unchangedSince": null,
       "usd": 1.9403530319874553,
       "series": 29
+     }
+    ]
+   },
+   {
+    "iso3": "IRQ",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "WFP"
+     ],
+     "date": "2026-11-01",
+     "currency": "IQD",
+     "price": 2908.33,
+     "low": 2908.33,
+     "high": 2908.33,
+     "prices": 1,
+     "varieties": [
+      "Beans (white)"
+     ],
+     "impliedRate": 1514.7552083333333,
+     "unchangedSince": null,
+     "usd": 1.921262287284642,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-11-01",
+      "currency": "IQD",
+      "price": 2908.33,
+      "low": 2908.33,
+      "high": 2908.33,
+      "prices": 1,
+      "varieties": [
+       "Beans (white)"
+      ],
+      "impliedRate": 1514.7552083333333,
+      "unchangedSince": null,
+      "usd": 1.921262287284642,
+      "series": 1
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-11-15",
+      "currency": "IQD",
+      "price": 2908.3333333333335,
+      "low": 2000,
+      "high": 3500,
+      "prices": 18,
+      "varieties": [
+       "Beans (white)"
+      ],
+      "impliedRate": 1515.1515151515152,
+      "unchangedSince": null,
+      "usd": 1.919121932979203,
+      "series": 18
      }
     ]
    },
@@ -37055,7 +37057,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 4.052580140734949,
+     "usd": 4.052214571368434,
      "series": 1
     },
     "unusual": false,
@@ -37076,7 +37078,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 4.052580140734949,
+      "usd": 4.052214571368434,
       "series": 1
      }
     ]
@@ -41676,7 +41678,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.2355108160205615,
+     "usd": 2.234792848731399,
      "series": 1
     },
     "unusual": false,
@@ -41697,7 +41699,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.2355108160205615,
+      "usd": 2.234792848731399,
       "series": 1
      }
     ]
@@ -41768,7 +41770,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.2202291711287216,
+     "usd": 2.2195161117653357,
      "series": 1
     },
     "unusual": false,
@@ -41789,7 +41791,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.2202291711287216,
+      "usd": 2.2195161117653357,
       "series": 1
      }
     ]
@@ -41814,7 +41816,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.2017506493295005,
+     "usd": 2.2010435246160878,
      "series": 1
     },
     "unusual": false,
@@ -41835,7 +41837,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.2017506493295005,
+      "usd": 2.2010435246160878,
       "series": 1
      }
     ]
@@ -41843,7 +41845,7 @@
    {
     "iso3": "FRA",
     "verdict": "agrees",
-    "spread": 1.1060794383170605,
+    "spread": 1.1064347861768753,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -41860,7 +41862,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.071385735703577,
+     "usd": 2.070720479606038,
      "series": 1
     },
     "unusual": false,
@@ -41881,7 +41883,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.071385735703577,
+      "usd": 2.070720479606038,
       "series": 1
      },
      {
@@ -41925,7 +41927,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0389805097451275,
+     "usd": 2.0383256610641256,
      "series": 1
     },
     "unusual": false,
@@ -41946,7 +41948,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0389805097451275,
+      "usd": 2.0383256610641256,
       "series": 1
      }
     ]
@@ -41971,7 +41973,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.015420860998072,
+     "usd": 2.014773578845948,
      "series": 1
     },
     "unusual": false,
@@ -41992,7 +41994,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.015420860998072,
+      "usd": 2.014773578845948,
       "series": 1
      }
     ]
@@ -42017,7 +42019,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.000010708931249,
+     "usd": 1.999368375976876,
      "series": 1
     },
     "unusual": false,
@@ -42038,7 +42040,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.000010708931249,
+      "usd": 1.999368375976876,
       "series": 1
      }
     ]
@@ -42063,7 +42065,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9618762047547655,
+     "usd": 1.96124611925918,
      "series": 1
     },
     "unusual": false,
@@ -42084,7 +42086,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9618762047547655,
+      "usd": 1.96124611925918,
       "series": 1
      }
     ]
@@ -42249,7 +42251,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.8114906832298137,
+     "usd": 1.8109088962637832,
      "series": 1
     },
     "unusual": false,
@@ -42270,7 +42272,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.8114906832298137,
+      "usd": 1.8109088962637832,
       "series": 1
      }
     ]
@@ -42278,7 +42280,7 @@
    {
     "iso3": "IRL",
     "verdict": "disputed",
-    "spread": 1.210867431060043,
+    "spread": 1.2112564439421571,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -42295,7 +42297,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.809059755836368,
+     "usd": 1.8084787495985442,
      "series": 1
     },
     "unusual": false,
@@ -42316,7 +42318,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.809059755836368,
+      "usd": 1.8084787495985442,
       "series": 1
      },
      {
@@ -42360,7 +42362,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7908449144941656,
+     "usd": 1.7902697582214449,
      "series": 1
     },
     "unusual": false,
@@ -42381,7 +42383,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7908449144941656,
+      "usd": 1.7902697582214449,
       "series": 1
      }
     ]
@@ -42406,7 +42408,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7665560077104303,
+     "usd": 1.7659886521785673,
      "series": 1
     },
     "unusual": false,
@@ -42427,7 +42429,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7665560077104303,
+      "usd": 1.7659886521785673,
       "series": 1
      }
     ]
@@ -42435,7 +42437,7 @@
    {
     "iso3": "LVA",
     "verdict": "agrees",
-    "spread": 1.1275642401164063,
+    "spread": 1.1279264903541821,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -42452,7 +42454,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7603341186549581,
+     "usd": 1.759768761374585,
      "series": 1
     },
     "unusual": false,
@@ -42473,7 +42475,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7603341186549581,
+      "usd": 1.759768761374585,
       "series": 1
      },
      {
@@ -42517,7 +42519,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7519811522810023,
+     "usd": 1.7514184776790491,
      "series": 1
     },
     "unusual": false,
@@ -42538,7 +42540,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7519811522810023,
+      "usd": 1.7514184776790491,
       "series": 1
      }
     ]
@@ -42563,7 +42565,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.748768472906404,
+     "usd": 1.7482068301038431,
      "series": 1
     },
     "unusual": false,
@@ -42584,7 +42586,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.748768472906404,
+      "usd": 1.7482068301038431,
       "series": 1
      }
     ]
@@ -42592,7 +42594,7 @@
    {
     "iso3": "KEN",
     "verdict": "agrees",
-    "spread": 1.0103357532052442,
+    "spread": 1.010335753205244,
     "headline": {
      "source": "epra",
      "origins": [
@@ -42600,7 +42602,7 @@
      ],
      "date": "2026-12-15",
      "currency": "KES",
-     "price": 226.14475982532755,
+     "price": 226.14475982532758,
      "low": 220.72,
      "high": 244.62,
      "prices": 229,
@@ -42609,7 +42611,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7379707948457388,
+     "usd": 1.737970794845739,
      "series": 229
     },
     "unusual": false,
@@ -42621,7 +42623,7 @@
       ],
       "date": "2026-12-15",
       "currency": "KES",
-      "price": 226.14475982532755,
+      "price": 226.14475982532758,
       "low": 220.72,
       "high": 244.62,
       "prices": 229,
@@ -42630,7 +42632,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7379707948457388,
+      "usd": 1.737970794845739,
       "series": 229
      },
      {
@@ -42674,7 +42676,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.737291162866909,
+     "usd": 1.7367332061718441,
      "series": 1
     },
     "unusual": false,
@@ -42695,7 +42697,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.737291162866909,
+      "usd": 1.7367332061718441,
       "series": 1
      }
     ]
@@ -42720,7 +42722,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7296744484900408,
+     "usd": 1.7291189380152017,
      "series": 1
     },
     "unusual": false,
@@ -42741,7 +42743,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7296744484900408,
+      "usd": 1.7291189380152017,
       "series": 1
      }
     ]
@@ -42812,7 +42814,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6860327035329614,
+     "usd": 1.6854912092485594,
      "series": 1
     },
     "unusual": false,
@@ -42833,7 +42835,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6860327035329614,
+      "usd": 1.6854912092485594,
       "series": 1
      }
     ]
@@ -42858,7 +42860,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6684514885414437,
+     "usd": 1.6679156407236913,
      "series": 1
     },
     "unusual": false,
@@ -42879,7 +42881,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6684514885414437,
+      "usd": 1.6679156407236913,
       "series": 1
      }
     ]
@@ -42950,7 +42952,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6523880916684515,
+     "usd": 1.6518574028476607,
      "series": 1
     },
     "unusual": false,
@@ -42971,7 +42973,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6523880916684515,
+      "usd": 1.6518574028476607,
       "series": 1
      }
     ]
@@ -42996,7 +42998,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6352644270852086,
+     "usd": 1.6347392377820016,
      "series": 1
     },
     "unusual": false,
@@ -43017,7 +43019,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6352644270852086,
+      "usd": 1.6347392377820016,
       "series": 1
      }
     ]
@@ -43134,7 +43136,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.5692760762475908,
+     "usd": 1.5687720800770797,
      "series": 1
     },
     "unusual": false,
@@ -43155,7 +43157,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.5692760762475908,
+      "usd": 1.5687720800770797,
       "series": 1
      }
     ]
@@ -43180,7 +43182,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.562593703148426,
+     "usd": 1.562091853120651,
      "series": 1
     },
     "unusual": false,
@@ -43201,7 +43203,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.562593703148426,
+      "usd": 1.562091853120651,
       "series": 1
      }
     ]
@@ -43272,7 +43274,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.5291122349539517,
+     "usd": 1.5286211379937908,
      "series": 1
     },
     "unusual": false,
@@ -43293,7 +43295,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.5291122349539517,
+      "usd": 1.5286211379937908,
       "series": 1
      }
     ]
@@ -43318,7 +43320,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.503319768687085,
+     "usd": 1.5028369553580985,
      "series": 1
     },
     "unusual": false,
@@ -43339,7 +43341,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.503319768687085,
+      "usd": 1.5028369553580985,
       "series": 1
      }
     ]
@@ -43548,7 +43550,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.4349967873206255,
+     "usd": 1.4345359169253828,
      "series": 1
     },
     "unusual": false,
@@ -43569,7 +43571,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.4349967873206255,
+      "usd": 1.4345359169253828,
       "series": 1
      }
     ]
@@ -43640,7 +43642,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.4040974212677246,
+     "usd": 1.4036464746598878,
      "series": 1
     },
     "unusual": false,
@@ -43661,7 +43663,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.4040974212677246,
+      "usd": 1.4036464746598878,
       "series": 1
      }
     ]
@@ -44194,7 +44196,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.8090653734424891,
+     "usd": 0.8092207948133029,
      "series": 1
     },
     "unusual": false,
@@ -44215,7 +44217,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.8090653734424891,
+      "usd": 0.8092207948133029,
       "series": 1
      }
     ]
@@ -44702,7 +44704,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.62014082244592,
+     "usd": 2.619299325554009,
      "series": 1
     },
     "unusual": false,
@@ -44723,7 +44725,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.62014082244592,
+      "usd": 2.619299325554009,
       "series": 1
      }
     ]
@@ -44794,7 +44796,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.282758620689655,
+     "usd": 2.282025479070763,
      "series": 1
     },
     "unusual": false,
@@ -44815,7 +44817,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.282758620689655,
+      "usd": 2.282025479070763,
       "series": 1
      }
     ]
@@ -44886,7 +44888,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.225315913471835,
+     "usd": 2.224601220426078,
      "series": 1
     },
     "unusual": false,
@@ -44907,7 +44909,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.225315913471835,
+      "usd": 2.224601220426078,
       "series": 1
      }
     ]
@@ -44932,7 +44934,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.194292139644464,
+     "usd": 2.193587410341505,
      "series": 1
     },
     "unusual": false,
@@ -44953,7 +44955,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.194292139644464,
+      "usd": 2.193587410341505,
       "series": 1
      }
     ]
@@ -44978,7 +44980,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.1812379524523453,
+     "usd": 2.1805374156942507,
      "series": 1
     },
     "unusual": false,
@@ -44999,7 +45001,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.1812379524523453,
+      "usd": 2.1805374156942507,
       "series": 1
      }
     ]
@@ -45024,7 +45026,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.1392153063835564,
+     "usd": 2.138528265818397,
      "series": 1
     },
     "unusual": false,
@@ -45045,7 +45047,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.1392153063835564,
+      "usd": 2.138528265818397,
       "series": 1
      }
     ]
@@ -45070,7 +45072,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.1210858856286143,
+     "usd": 2.120404667594476,
      "series": 1
     },
     "unusual": false,
@@ -45091,7 +45093,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.1210858856286143,
+      "usd": 2.120404667594476,
       "series": 1
      }
     ]
@@ -45162,7 +45164,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.05563577214563,
+     "usd": 2.0549755743813183,
      "series": 1
     },
     "unusual": false,
@@ -45183,7 +45185,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.05563577214563,
+      "usd": 2.0549755743813183,
       "series": 1
      }
     ]
@@ -45208,7 +45210,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.04112229599486,
+     "usd": 2.0404667594475963,
      "series": 1
     },
     "unusual": false,
@@ -45229,7 +45231,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.04112229599486,
+      "usd": 2.0404667594475963,
       "series": 1
      }
     ]
@@ -45254,7 +45256,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.034726969022647,
+     "usd": 2.03407348642902,
      "series": 1
     },
     "unusual": false,
@@ -45275,7 +45277,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.034726969022647,
+      "usd": 2.03407348642902,
       "series": 1
      }
     ]
@@ -45300,7 +45302,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0272006853716,
+     "usd": 2.026549619955037,
      "series": 1
     },
     "unusual": false,
@@ -45321,7 +45323,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0272006853716,
+      "usd": 2.026549619955037,
       "series": 1
      }
     ]
@@ -45329,7 +45331,7 @@
    {
     "iso3": "FRA",
     "verdict": "disputed",
-    "spread": 1.1860141950892542,
+    "spread": 1.1863952234235084,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -45346,7 +45348,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0260119940029986,
+     "usd": 2.025361310352211,
      "series": 1
     },
     "unusual": false,
@@ -45367,7 +45369,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0260119940029986,
+      "usd": 2.025361310352211,
       "series": 1
      },
      {
@@ -45394,7 +45396,7 @@
    {
     "iso3": "IRL",
     "verdict": "disputed",
-    "spread": 1.2043625118382892,
+    "spread": 1.2047494348984216,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -45411,7 +45413,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.999785821375027,
+     "usd": 1.999143560646612,
      "series": 1
     },
     "unusual": false,
@@ -45432,7 +45434,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.999785821375027,
+      "usd": 1.999143560646612,
       "series": 1
      },
      {
@@ -45522,7 +45524,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9546476761619191,
+     "usd": 1.9540199122149662,
      "series": 1
     },
     "unusual": false,
@@ -45543,7 +45545,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9546476761619191,
+      "usd": 1.9540199122149662,
       "series": 1
      }
     ]
@@ -45551,7 +45553,7 @@
    {
     "iso3": "LVA",
     "verdict": "disputed",
-    "spread": 1.1519797097717812,
+    "spread": 1.1523498039171354,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -45568,7 +45570,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9529556650246307,
+     "usd": 1.9523284444920244,
      "series": 1
     },
     "unusual": false,
@@ -45589,7 +45591,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9529556650246307,
+      "usd": 1.9523284444920244,
       "series": 1
      },
      {
@@ -45633,7 +45635,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9511672735061043,
+     "usd": 1.9505406273418264,
      "series": 1
     },
     "unusual": false,
@@ -45654,7 +45656,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9511672735061043,
+      "usd": 1.9505406273418264,
       "series": 1
      }
     ]
@@ -45679,7 +45681,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.947376311844078,
+     "usd": 1.946750883203083,
      "series": 1
     },
     "unusual": false,
@@ -45700,7 +45702,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.947376311844078,
+      "usd": 1.946750883203083,
       "series": 1
      }
     ]
@@ -45725,7 +45727,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9254658385093169,
+     "usd": 1.9248474467401777,
      "series": 1
     },
     "unusual": false,
@@ -45746,7 +45748,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9254658385093169,
+      "usd": 1.9248474467401777,
       "series": 1
      }
     ]
@@ -45771,7 +45773,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9178913999508787,
+     "usd": 1.9172754408244623,
      "series": 1
     },
     "unusual": false,
@@ -45792,7 +45794,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9178913999508787,
+      "usd": 1.9172754408244623,
       "series": 1
      }
     ]
@@ -45863,7 +45865,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.8687085028914117,
+     "usd": 1.8681083395782037,
      "series": 1
     },
     "unusual": false,
@@ -45884,7 +45886,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.8687085028914117,
+      "usd": 1.8681083395782037,
       "series": 1
      }
     ]
@@ -45909,7 +45911,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.8397943885200256,
+     "usd": 1.8392035114013487,
      "series": 1
     },
     "unusual": false,
@@ -45930,7 +45932,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.8397943885200256,
+      "usd": 1.8392035114013487,
       "series": 1
      }
     ]
@@ -45955,7 +45957,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.8023238380809594,
+     "usd": 1.8017449951825284,
      "series": 1
     },
     "unusual": false,
@@ -45976,53 +45978,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.8023238380809594,
-      "series": 1
-     }
-    ]
-   },
-   {
-    "iso3": "BGR",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "eu-oil",
-     "origins": [
-      "National ministries via European Commission"
-     ],
-     "date": "2026-12-21",
-     "currency": "EUR",
-     "price": 1.668,
-     "low": 1.668,
-     "high": 1.668,
-     "prices": 1,
-     "varieties": [
-      "Automotive diesel"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.7862497322767188,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "eu-oil",
-      "origins": [
-       "National ministries via European Commission"
-      ],
-      "date": "2026-12-21",
-      "currency": "EUR",
-      "price": 1.668,
-      "low": 1.668,
-      "high": 1.668,
-      "prices": 1,
-      "varieties": [
-       "Automotive diesel"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.7862497322767188,
+      "usd": 1.8017449951825284,
       "series": 1
      }
     ]
@@ -46070,6 +46026,52 @@
       "unchangedSince": null,
       "usd": 1.7858924412024921,
       "series": 23
+     }
+    ]
+   },
+   {
+    "iso3": "BGR",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "eu-oil",
+     "origins": [
+      "National ministries via European Commission"
+     ],
+     "date": "2026-12-21",
+     "currency": "EUR",
+     "price": 1.668,
+     "low": 1.668,
+     "high": 1.668,
+     "prices": 1,
+     "varieties": [
+      "Automotive diesel"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.7856760518145807,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "eu-oil",
+      "origins": [
+       "National ministries via European Commission"
+      ],
+      "date": "2026-12-21",
+      "currency": "EUR",
+      "price": 1.668,
+      "low": 1.668,
+      "high": 1.668,
+      "prices": 1,
+      "varieties": [
+       "Automotive diesel"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.7856760518145807,
+      "series": 1
      }
     ]
    },
@@ -46130,7 +46132,7 @@
      ],
      "date": "2026-12-15",
      "currency": "KES",
-     "price": 227.20685589519655,
+     "price": 227.20685589519653,
      "low": 221.52,
      "high": 245.41,
      "prices": 229,
@@ -46139,7 +46141,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7461332300583812,
+     "usd": 1.746133230058381,
      "series": 229
     },
     "unusual": false,
@@ -46151,7 +46153,7 @@
       ],
       "date": "2026-12-15",
       "currency": "KES",
-      "price": 227.20685589519655,
+      "price": 227.20685589519653,
       "low": 221.52,
       "high": 245.41,
       "prices": 229,
@@ -46160,7 +46162,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7461332300583812,
+      "usd": 1.746133230058381,
       "series": 229
      },
      {
@@ -46204,7 +46206,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.720032717926751,
+     "usd": 1.7194803040359703,
      "series": 1
     },
     "unusual": false,
@@ -46225,7 +46227,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.720032717926751,
+      "usd": 1.7194803040359703,
       "series": 1
      }
     ]
@@ -46250,7 +46252,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7058381686038868,
+     "usd": 1.7052903135020976,
      "series": 1
     },
     "unusual": false,
@@ -46271,7 +46273,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7058381686038868,
+      "usd": 1.7052903135020976,
       "series": 1
      }
     ]
@@ -46480,7 +46482,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.623789197635805,
+     "usd": 1.6232676937718817,
      "series": 1
     },
     "unusual": false,
@@ -46501,7 +46503,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.623789197635805,
+      "usd": 1.6232676937718817,
       "series": 1
      }
     ]
@@ -46848,7 +46850,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.2957806810880275,
+     "usd": 1.2953645219997858,
      "series": 1
     },
     "unusual": false,
@@ -46869,7 +46871,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.2957806810880275,
+      "usd": 1.2953645219997858,
       "series": 1
      }
     ]
@@ -47124,7 +47126,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.0131323073968261,
+     "usd": 1.0133269300036016,
      "series": 1
     },
     "unusual": false,
@@ -47145,7 +47147,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.0131323073968261,
+      "usd": 1.0133269300036016,
       "series": 1
      }
     ]
