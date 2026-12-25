@@ -1,7 +1,9 @@
 {
  "checked": "2026-12-25",
  "sources": 25,
- "failed": [],
+ "failed": [
+  "epra: https://www.epra.go.ke/pump-prices answered 403"
+ ],
  "crude": [
   {
    "name": "Brent",
@@ -42500,6 +42502,52 @@
     ]
    },
    {
+    "iso3": "KEN",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "knbs",
+     "origins": [
+      "Kenya National Bureau of Statistics (KNBS)"
+     ],
+     "date": "2026-11-01",
+     "currency": "KES",
+     "price": 227.85,
+     "low": 227.85,
+     "high": 227.85,
+     "prices": 1,
+     "varieties": [
+      "Petrol"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.7559340320591863,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "knbs",
+      "origins": [
+       "Kenya National Bureau of Statistics (KNBS)"
+      ],
+      "date": "2026-11-01",
+      "currency": "KES",
+      "price": 227.85,
+      "low": 227.85,
+      "high": 227.85,
+      "prices": 1,
+      "varieties": [
+       "Petrol"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.7559340320591863,
+      "series": 1
+     }
+    ]
+   },
+   {
     "iso3": "AUT",
     "verdict": "single-source",
     "spread": null,
@@ -42587,71 +42635,6 @@
       "impliedRate": null,
       "unchangedSince": null,
       "usd": 1.7482629781493892,
-      "series": 1
-     }
-    ]
-   },
-   {
-    "iso3": "KEN",
-    "verdict": "agrees",
-    "spread": 1.010335753205244,
-    "headline": {
-     "source": "epra",
-     "origins": [
-      "Energy and Petroleum Regulatory Authority, Kenya"
-     ],
-     "date": "2026-12-15",
-     "currency": "KES",
-     "price": 226.14475982532758,
-     "low": 220.72,
-     "high": 244.62,
-     "prices": 229,
-     "varieties": [
-      "Super petrol, highest allowed price"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.737970794845739,
-     "series": 229
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "epra",
-      "origins": [
-       "Energy and Petroleum Regulatory Authority, Kenya"
-      ],
-      "date": "2026-12-15",
-      "currency": "KES",
-      "price": 226.14475982532758,
-      "low": 220.72,
-      "high": 244.62,
-      "prices": 229,
-      "varieties": [
-       "Super petrol, highest allowed price"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.737970794845739,
-      "series": 229
-     },
-     {
-      "source": "knbs",
-      "origins": [
-       "Kenya National Bureau of Statistics (KNBS)"
-      ],
-      "date": "2026-11-01",
-      "currency": "KES",
-      "price": 227.85,
-      "low": 227.85,
-      "high": 227.85,
-      "prices": 1,
-      "varieties": [
-       "Petrol"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.7559340320591863,
       "series": 1
      }
     ]
@@ -46123,48 +46106,29 @@
    },
    {
     "iso3": "KEN",
-    "verdict": "agrees",
-    "spread": 1.0096732677899365,
+    "verdict": "single-source",
+    "spread": null,
     "headline": {
-     "source": "epra",
+     "source": "knbs",
      "origins": [
-      "Energy and Petroleum Regulatory Authority, Kenya"
+      "Kenya National Bureau of Statistics (KNBS)"
      ],
-     "date": "2026-12-15",
+     "date": "2026-11-01",
      "currency": "KES",
-     "price": 227.20685589519653,
-     "low": 221.52,
-     "high": 245.41,
-     "prices": 229,
+     "price": 228.77,
+     "low": 228.77,
+     "high": 228.77,
+     "prices": 1,
      "varieties": [
-      "Diesel, highest allowed price"
+      "Diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.746133230058381,
-     "series": 229
+     "usd": 1.7630240443896426,
+     "series": 1
     },
     "unusual": false,
     "sources": [
-     {
-      "source": "epra",
-      "origins": [
-       "Energy and Petroleum Regulatory Authority, Kenya"
-      ],
-      "date": "2026-12-15",
-      "currency": "KES",
-      "price": 227.20685589519653,
-      "low": 221.52,
-      "high": 245.41,
-      "prices": 229,
-      "varieties": [
-       "Diesel, highest allowed price"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.746133230058381,
-      "series": 229
-     },
      {
       "source": "knbs",
       "origins": [
