@@ -1,9 +1,7 @@
 {
- "checked": "2026-12-25",
+ "checked": "2026-12-26",
  "sources": 25,
- "failed": [
-  "epra: https://www.epra.go.ke/pump-prices answered 403"
- ],
+ "failed": [],
  "crude": [
   {
    "name": "Brent",
@@ -1702,7 +1700,7 @@
      ],
      "date": "2026-11-30",
      "currency": "KGS",
-     "price": 142.36846153846153,
+     "price": 142.36846153846156,
      "low": 142.03,
      "high": 142.61,
      "prices": 26,
@@ -1711,7 +1709,7 @@
      ],
      "impliedRate": 87.3957055214724,
      "unchangedSince": null,
-     "usd": 1.6266963155674308,
+     "usd": 1.626696315567431,
      "series": 1
     },
     "unusual": false,
@@ -1723,7 +1721,7 @@
       ],
       "date": "2026-11-30",
       "currency": "KGS",
-      "price": 142.36846153846153,
+      "price": 142.36846153846156,
       "low": 142.03,
       "high": 142.61,
       "prices": 26,
@@ -1732,7 +1730,7 @@
       ],
       "impliedRate": 87.3957055214724,
       "unchangedSince": null,
-      "usd": 1.6266963155674308,
+      "usd": 1.626696315567431,
       "series": 1
      },
      {
@@ -42502,52 +42500,6 @@
     ]
    },
    {
-    "iso3": "KEN",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "knbs",
-     "origins": [
-      "Kenya National Bureau of Statistics (KNBS)"
-     ],
-     "date": "2026-11-01",
-     "currency": "KES",
-     "price": 227.85,
-     "low": 227.85,
-     "high": 227.85,
-     "prices": 1,
-     "varieties": [
-      "Petrol"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.7559340320591863,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "knbs",
-      "origins": [
-       "Kenya National Bureau of Statistics (KNBS)"
-      ],
-      "date": "2026-11-01",
-      "currency": "KES",
-      "price": 227.85,
-      "low": 227.85,
-      "high": 227.85,
-      "prices": 1,
-      "varieties": [
-       "Petrol"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.7559340320591863,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "AUT",
     "verdict": "single-source",
     "spread": null,
@@ -42635,6 +42587,71 @@
       "impliedRate": null,
       "unchangedSince": null,
       "usd": 1.7482629781493892,
+      "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "KEN",
+    "verdict": "agrees",
+    "spread": 1.0103357532052442,
+    "headline": {
+     "source": "epra",
+     "origins": [
+      "Energy and Petroleum Regulatory Authority, Kenya"
+     ],
+     "date": "2026-12-15",
+     "currency": "KES",
+     "price": 226.14475982532755,
+     "low": 220.72,
+     "high": 244.62,
+     "prices": 229,
+     "varieties": [
+      "Super petrol, highest allowed price"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.7379707948457388,
+     "series": 229
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "epra",
+      "origins": [
+       "Energy and Petroleum Regulatory Authority, Kenya"
+      ],
+      "date": "2026-12-15",
+      "currency": "KES",
+      "price": 226.14475982532755,
+      "low": 220.72,
+      "high": 244.62,
+      "prices": 229,
+      "varieties": [
+       "Super petrol, highest allowed price"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.7379707948457388,
+      "series": 229
+     },
+     {
+      "source": "knbs",
+      "origins": [
+       "Kenya National Bureau of Statistics (KNBS)"
+      ],
+      "date": "2026-11-01",
+      "currency": "KES",
+      "price": 227.85,
+      "low": 227.85,
+      "high": 227.85,
+      "prices": 1,
+      "varieties": [
+       "Petrol"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.7559340320591863,
       "series": 1
      }
     ]
@@ -46106,29 +46123,48 @@
    },
    {
     "iso3": "KEN",
-    "verdict": "single-source",
-    "spread": null,
+    "verdict": "agrees",
+    "spread": 1.0096732677899365,
     "headline": {
-     "source": "knbs",
+     "source": "epra",
      "origins": [
-      "Kenya National Bureau of Statistics (KNBS)"
+      "Energy and Petroleum Regulatory Authority, Kenya"
      ],
-     "date": "2026-11-01",
+     "date": "2026-12-15",
      "currency": "KES",
-     "price": 228.77,
-     "low": 228.77,
-     "high": 228.77,
-     "prices": 1,
+     "price": 227.20685589519655,
+     "low": 221.52,
+     "high": 245.41,
+     "prices": 229,
      "varieties": [
-      "Diesel"
+      "Diesel, highest allowed price"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7630240443896426,
-     "series": 1
+     "usd": 1.7461332300583812,
+     "series": 229
     },
     "unusual": false,
     "sources": [
+     {
+      "source": "epra",
+      "origins": [
+       "Energy and Petroleum Regulatory Authority, Kenya"
+      ],
+      "date": "2026-12-15",
+      "currency": "KES",
+      "price": 227.20685589519655,
+      "low": 221.52,
+      "high": 245.41,
+      "prices": 229,
+      "varieties": [
+       "Diesel, highest allowed price"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.7461332300583812,
+      "series": 229
+     },
      {
       "source": "knbs",
       "origins": [

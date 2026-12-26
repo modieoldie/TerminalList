@@ -1,6 +1,6 @@
 # Gaps
 
-Run on 2026-12-25. A country is grey on the map for every good listed here. Prices we do have are in `report.md`.
+Run on 2026-12-26. A country is grey on the map for every good listed here. Prices we do have are in `report.md`.
 
 "Missing" means none of our free sources has a current price. "Held back" means we have a price but do not trust it, with the reason.
 
