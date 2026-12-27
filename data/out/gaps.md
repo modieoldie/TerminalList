@@ -1,6 +1,6 @@
 # Gaps
 
-Run on 2026-12-26. A country is grey on the map for every good listed here. Prices we do have are in `report.md`.
+Run on 2026-12-27. A country is grey on the map for every good listed here. Prices we do have are in `report.md`.
 
 "Missing" means none of our free sources has a current price. "Held back" means we have a price but do not trust it, with the reason.
 
@@ -35,7 +35,7 @@ Run on 2026-12-26. A country is grey on the map for every good listed here. Pric
 | Tanzania | 0 of 17 | Everything | - |
 | South Korea | 1 of 17 | Wheat flour, Maize, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
 | Colombia | 1 of 17 | Wheat flour, Maize, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
-| Kenya | 13 of 17 | Eggs, Chicken, Natural gas (household) | Rice (too old, 2026-06) |
+| Kenya | 14 of 17 | Eggs, Chicken, Natural gas (household) | - |
 | Spain | 12 of 17 | Rice, Wheat flour, Maize, Eggs, Dry beans | - |
 | Argentina | 9 of 17 | Maize, Onions, Tomatoes, Dry beans, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
 | Algeria | 8 of 17 | Maize, Cooking oil, Milk, Dry beans, Petrol, Diesel, Electricity (household), Natural gas (household) | Beef (unchanged since 2026-07, probably not collected again) |
@@ -121,7 +121,7 @@ Run on 2026-12-26. A country is grey on the map for every good listed here. Pric
 | Japan | 13 of 17 | Maize, Dry beans, Chicken, Diesel | - |
 | Jordan | 13 of 17 | Maize, Eggs, Electricity (household), Natural gas (household) | - |
 | Kazakhstan | 5 of 17 | Wheat flour, Maize, Sugar, Milk, Eggs, Onions, Tomatoes, Dry beans, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
-| Kenya | 13 of 17 | Eggs, Chicken, Natural gas (household) | Rice (too old, 2026-06) |
+| Kenya | 14 of 17 | Eggs, Chicken, Natural gas (household) | - |
 | Kosovo | 1 of 17 | Rice, Wheat flour, Maize, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef, Petrol, Diesel, Natural gas (household) | - |
 | Kyrgyzstan | 14 of 17 | Maize, Electricity (household), Natural gas (household) | - |
 | Laos | 6 of 17 | Wheat flour, Maize, Milk, Potatoes, Onions, Tomatoes, Dry beans, Electricity (household), Natural gas (household) | Petrol (too old, 2026-08), Diesel (too old, 2026-08) |
@@ -138,7 +138,7 @@ Run on 2026-12-26. A country is grey on the map for every good listed here. Pric
 | Malaysia | 12 of 17 | Wheat flour, Maize, Dry beans, Electricity (household), Natural gas (household) | - |
 | Mali | 9 of 17 | Milk, Chicken, Petrol, Diesel, Electricity (household), Natural gas (household) | Potatoes (too old, 2026-06), Tomatoes (too old, 2026-06) |
 | Malta | 3 of 17 | Rice, Wheat flour, Maize, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef, Natural gas (household) | - |
-| Mauritania | 11 of 17 | Eggs, Chicken, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
+| Mauritania | 7 of 17 | Eggs, Chicken, Petrol, Diesel, Electricity (household), Natural gas (household) | Maize (unusually high or low), Milk (unusually high or low), Dry beans (unusually high or low), Beef (sources disagree) |
 | Mauritius | 4 of 17 | Maize, Sugar, Milk, Eggs, Onions, Tomatoes, Dry beans, Beef, Petrol, Diesel, Electricity (household), Natural gas (household) | Potatoes (unchanged since 2026-07, probably not collected again) |
 | Moldova | 11 of 17 | Maize, Eggs, Onions, Chicken, Petrol, Diesel | - |
 | Mongolia | 12 of 17 | Maize, Dry beans, Chicken, Electricity (household), Natural gas (household) | - |
@@ -155,7 +155,7 @@ Run on 2026-12-26. A country is grey on the map for every good listed here. Pric
 | North Macedonia | 2 of 17 | Rice, Wheat flour, Maize, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef, Petrol, Diesel | - |
 | Norway | 1 of 17 | Rice, Wheat flour, Maize, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef, Petrol, Diesel, Natural gas (household) | - |
 | Pakistan | 10 of 17 | Maize, Potatoes, Onions, Tomatoes, Beef, Electricity (household), Natural gas (household) | - |
-| Palestinian Territories | 10 of 17 | Maize, Cooking oil, Eggs, Electricity (household), Natural gas (household) | Petrol (unusually high or low), Diesel (markets too far apart) |
+| Palestinian Territories | 12 of 17 | Maize, Cooking oil, Eggs, Electricity (household), Natural gas (household) | - |
 | Panama | 2 of 17 | Rice, Wheat flour, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Chicken, Beef, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
 | Peru | 1 of 17 | Rice, Wheat flour, Maize, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Beef, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
 | Philippines | 9 of 17 | Wheat flour, Sugar, Cooking oil, Milk, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
