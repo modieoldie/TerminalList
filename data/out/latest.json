@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "sources": 25,
  "failed": [
   "epra: https://www.epra.go.ke/pump-prices answered 403"
@@ -339,7 +339,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 3.3546662915816863,
+     "usd": 3.354430379746835,
      "series": 1
     },
     "unusual": false,
@@ -360,7 +360,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 3.3546662915816863,
+      "usd": 3.354430379746835,
       "series": 1
      }
     ]
@@ -498,7 +498,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.8611024185256384,
+     "usd": 2.861038467556271,
      "series": 1
     },
     "unusual": false,
@@ -519,7 +519,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.8611024185256384,
+      "usd": 2.861038467556271,
       "series": 1
      }
     ]
@@ -655,7 +655,7 @@
      ],
      "impliedRate": 17.001824817518248,
      "unchangedSince": null,
-     "usd": 2.4819375435059166,
+     "usd": 2.485576923076923,
      "series": 8
     },
     "unusual": false,
@@ -676,7 +676,7 @@
       ],
       "impliedRate": 17.001824817518248,
       "unchangedSince": null,
-      "usd": 2.4819375435059166,
+      "usd": 2.485576923076923,
       "series": 8
      }
     ]
@@ -1398,7 +1398,7 @@
       ],
       "impliedRate": 595.2380952380952,
       "unchangedSince": null,
-      "usd": 1.431320049112971,
+      "usd": 1.4312717622210909,
       "series": 33
      }
     ]
@@ -2144,7 +2144,7 @@
      ],
      "impliedRate": 16.2,
      "unchangedSince": null,
-     "usd": 1.4406354359638416,
+     "usd": 1.4431479642502483,
      "series": 5
     },
     "unusual": false,
@@ -2165,7 +2165,7 @@
       ],
       "impliedRate": 16.2,
       "unchangedSince": null,
-      "usd": 1.4406354359638416,
+      "usd": 1.4431479642502483,
       "series": 5
      }
     ]
@@ -2173,7 +2173,7 @@
    {
     "iso3": "CMR",
     "verdict": "settled",
-    "spread": 1.630103103822749,
+    "spread": 1.6300753309140386,
     "headline": {
      "source": "fao",
      "origins": [
@@ -2190,7 +2190,7 @@
      ],
      "impliedRate": 592.27868852459,
      "unchangedSince": null,
-     "usd": 1.3964731739730463,
+     "usd": 1.3964493815381467,
      "series": 5
     },
     "note": "National Institute of Statistics ($1.40) used over WFP ($0.86)",
@@ -2212,7 +2212,7 @@
       ],
       "impliedRate": 592.27868852459,
       "unchangedSince": null,
-      "usd": 1.3964731739730463,
+      "usd": 1.3964493815381467,
       "series": 5
      },
      {
@@ -3300,7 +3300,7 @@
      ],
      "impliedRate": 16.99009900990099,
      "unchangedSince": null,
-     "usd": 1.030717297550545,
+     "usd": 1.03125,
      "series": 1
     },
     "unusual": false,
@@ -3321,7 +3321,7 @@
       ],
       "impliedRate": 16.99009900990099,
       "unchangedSince": null,
-      "usd": 1.030717297550545,
+      "usd": 1.03125,
       "series": 1
      },
      {
@@ -3340,7 +3340,7 @@
       ],
       "impliedRate": 16.310679611650485,
       "unchangedSince": null,
-      "usd": 0.9712261191551133,
+      "usd": 0.9715906643612668,
       "series": 3
      }
     ]
@@ -3570,7 +3570,7 @@
    {
     "iso3": "BEN",
     "verdict": "agrees",
-    "spread": 1.1222503078671562,
+    "spread": 1.1222690482824,
     "headline": {
      "source": "fao",
      "origins": [
@@ -3587,7 +3587,7 @@
      ],
      "impliedRate": 596.1538461538462,
      "unchangedSince": null,
-     "usd": 0.9495737708642145,
+     "usd": 0.9495575924853193,
      "series": 3
     },
     "unusual": false,
@@ -3608,7 +3608,7 @@
       ],
       "impliedRate": 596.1538461538462,
       "unchangedSince": null,
-      "usd": 0.9495737708642145,
+      "usd": 0.9495575924853193,
       "series": 3
      },
      {
@@ -3630,7 +3630,7 @@
       ],
       "impliedRate": 595.6521739130435,
       "unchangedSince": null,
-      "usd": 0.8461336692960106,
+      "usd": 0.8461051242022486,
       "series": 131
      }
     ]
@@ -3696,7 +3696,7 @@
       ],
       "impliedRate": 595.2380952380953,
       "unchangedSince": null,
-      "usd": 0.7492898853796198,
+      "usd": 0.749264607399545,
       "series": 67
      }
     ]
@@ -3704,7 +3704,7 @@
    {
     "iso3": "CIV",
     "verdict": "agrees",
-    "spread": 1.17571496320467,
+    "spread": 1.1757345964241614,
     "headline": {
      "source": "fao",
      "origins": [
@@ -3721,7 +3721,7 @@
      ],
      "impliedRate": 593.75,
      "unchangedSince": null,
-     "usd": 0.9395133515556736,
+     "usd": 0.9394973445813395,
      "series": 7
     },
     "unusual": false,
@@ -3742,7 +3742,7 @@
       ],
       "impliedRate": 593.75,
       "unchangedSince": null,
-      "usd": 0.9395133515556736,
+      "usd": 0.9394973445813395,
       "series": 7
      },
      {
@@ -3762,7 +3762,7 @@
       ],
       "impliedRate": 594.7501951600312,
       "unchangedSince": null,
-      "usd": 0.7990995955302153,
+      "usd": 0.7990726371739798,
       "series": 18
      }
     ]
@@ -3816,7 +3816,7 @@
    {
     "iso3": "TGO",
     "verdict": "agrees",
-    "spread": 1.1010414110844267,
+    "spread": 1.101059797333109,
     "headline": {
      "source": "fao",
      "origins": [
@@ -3833,7 +3833,7 @@
      ],
      "impliedRate": 592.1379709027844,
      "unchangedSince": null,
-     "usd": 0.8991702588042868,
+     "usd": 0.8991549391760656,
      "series": 4
     },
     "unusual": false,
@@ -3854,7 +3854,7 @@
       ],
       "impliedRate": 592.1379709027844,
       "unchangedSince": null,
-      "usd": 0.8991702588042868,
+      "usd": 0.8991549391760656,
       "series": 4
      },
      {
@@ -3873,7 +3873,7 @@
       ],
       "impliedRate": 594.988491316175,
       "unchangedSince": null,
-      "usd": 0.8166543508283535,
+      "usd": 0.8166268002463809,
       "series": 62
      }
     ]
@@ -4287,7 +4287,7 @@
    {
     "iso3": "TCD",
     "verdict": "agrees",
-    "spread": 1.1611111929239457,
+    "spread": 1.1611310138729543,
     "headline": {
      "source": "fao",
      "origins": [
@@ -4345,7 +4345,7 @@
       ],
       "impliedRate": 585.4606060606061,
       "unchangedSince": null,
-      "usd": 0.9580645538592657,
+      "usd": 0.9580809086655795,
       "series": 108
      }
     ]
@@ -4371,7 +4371,7 @@
      ],
      "impliedRate": 584.2105263157895,
      "unchangedSince": null,
-     "usd": 0.8232545013305689,
+     "usd": 0.8232685548386147,
      "series": 139
     },
     "unusual": false,
@@ -4393,7 +4393,7 @@
       ],
       "impliedRate": 584.2105263157895,
       "unchangedSince": null,
-      "usd": 0.8232545013305689,
+      "usd": 0.8232685548386147,
       "series": 139
      }
     ]
@@ -4547,7 +4547,7 @@
    {
     "iso3": "NER",
     "verdict": "agrees",
-    "spread": 1.0836602282097059,
+    "spread": 1.0836421325109151,
     "headline": {
      "source": "fao",
      "origins": [
@@ -4564,7 +4564,7 @@
      ],
      "impliedRate": 593.6754795230689,
      "unchangedSince": null,
-     "usd": 0.7804678581772955,
+     "usd": 0.7804545609431969,
      "series": 1
     },
     "unusual": false,
@@ -4585,7 +4585,7 @@
       ],
       "impliedRate": 593.6754795230689,
       "unchangedSince": null,
-      "usd": 0.7804678581772955,
+      "usd": 0.7804545609431969,
       "series": 1
      },
      {
@@ -4605,7 +4605,7 @@
       ],
       "impliedRate": 595.2380952380953,
       "unchangedSince": null,
-      "usd": 0.8457619773027484,
+      "usd": 0.8457334447483559,
       "series": 65
      }
     ]
@@ -4841,7 +4841,7 @@
      ],
      "impliedRate": 178.2608695652174,
      "unchangedSince": null,
-     "usd": 0.6917496203813058,
+     "usd": 0.6920999324780553,
      "series": 1
     },
     "unusual": false,
@@ -4862,7 +4862,7 @@
       ],
       "impliedRate": 178.2608695652174,
       "unchangedSince": null,
-      "usd": 0.6917496203813058,
+      "usd": 0.6920999324780553,
       "series": 1
      },
      {
@@ -4881,7 +4881,7 @@
       ],
       "impliedRate": 179.1044776119403,
       "unchangedSince": null,
-      "usd": 0.6921388779472173,
+      "usd": 0.6920999324780553,
       "series": 5
      }
     ]
@@ -4974,7 +4974,7 @@
      ],
      "impliedRate": 590.3866248693835,
      "unchangedSince": null,
-     "usd": 0.6235837323019782,
+     "usd": 0.6235731079837802,
      "series": 2
     },
     "unusual": false,
@@ -4996,7 +4996,7 @@
       ],
       "impliedRate": 590.3866248693835,
       "unchangedSince": null,
-      "usd": 0.6235837323019782,
+      "usd": 0.6235731079837802,
       "series": 2
      },
      {
@@ -5017,7 +5017,7 @@
       ],
       "impliedRate": 583.3333333333334,
       "unchangedSince": null,
-      "usd": 0.6979777623140208,
+      "usd": 0.6979896772638725,
       "series": 85
      }
     ]
@@ -6025,7 +6025,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.4318869118784725,
+     "usd": 1.4317862165963433,
      "series": 1
     },
     "unusual": false,
@@ -6046,7 +6046,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.4318869118784725,
+      "usd": 1.4317862165963433,
       "series": 1
      }
     ]
@@ -6182,7 +6182,7 @@
      ],
      "impliedRate": 584.7291111992297,
      "unchangedSince": null,
-     "usd": 1.3966146589053334,
+     "usd": 1.3966385000569022,
      "series": 60
     },
     "unusual": false,
@@ -6203,7 +6203,7 @@
       ],
       "impliedRate": 584.7291111992297,
       "unchangedSince": null,
-      "usd": 1.3966146589053334,
+      "usd": 1.3966385000569022,
       "series": 60
      }
     ]
@@ -6228,7 +6228,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.3456122312128391,
+     "usd": 1.3455821542725586,
      "series": 1
     },
     "unusual": false,
@@ -6249,7 +6249,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.3456122312128391,
+      "usd": 1.3455821542725586,
       "series": 1
      }
     ]
@@ -6274,7 +6274,7 @@
      ],
      "impliedRate": 17.007175925925925,
      "unchangedSince": null,
-     "usd": 1.3099031468279685,
+     "usd": 1.3118239182692306,
      "series": 8
     },
     "unusual": false,
@@ -6295,7 +6295,7 @@
       ],
       "impliedRate": 17.007175925925925,
       "unchangedSince": null,
-      "usd": 1.3099031468279685,
+      "usd": 1.3118239182692306,
       "series": 8
      },
      {
@@ -6314,7 +6314,7 @@
       ],
       "impliedRate": 16.192307692307693,
       "unchangedSince": null,
-      "usd": 1.2874849074735728,
+      "usd": 1.2903305468778943,
       "series": 3
      }
     ]
@@ -6339,7 +6339,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.2740846707496982,
+     "usd": 1.2740561925836518,
      "series": 1
     },
     "unusual": false,
@@ -6360,7 +6360,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.2740846707496982,
+      "usd": 1.2740561925836518,
       "series": 1
      }
     ]
@@ -6477,7 +6477,7 @@
      ],
      "impliedRate": 16.978723404255323,
      "unchangedSince": null,
-     "usd": 1.1503669978256432,
+     "usd": 1.1509615384615386,
      "series": 1
     },
     "unusual": false,
@@ -6498,7 +6498,7 @@
       ],
       "impliedRate": 16.978723404255323,
       "unchangedSince": null,
-      "usd": 1.1503669978256432,
+      "usd": 1.1509615384615386,
       "series": 1
      },
      {
@@ -6517,7 +6517,7 @@
       ],
       "impliedRate": 16.26923076923077,
       "unchangedSince": null,
-      "usd": 1.1899929059692373,
+      "usd": 1.190439564271225,
       "series": 3
      }
     ]
@@ -6795,7 +6795,7 @@
    {
     "iso3": "CMR",
     "verdict": "agrees",
-    "spread": 1.0735181902008177,
+    "spread": 1.0734999001168193,
     "headline": {
      "source": "fao",
      "origins": [
@@ -6812,7 +6812,7 @@
      ],
      "impliedRate": 592.6701030927835,
      "unchangedSince": null,
-     "usd": 0.97948648050023,
+     "usd": 0.9794697924830476,
      "series": 2
     },
     "unusual": false,
@@ -6833,7 +6833,7 @@
       ],
       "impliedRate": 592.6701030927835,
       "unchangedSince": null,
-      "usd": 0.97948648050023,
+      "usd": 0.9794697924830476,
       "series": 2
      },
      {
@@ -6877,7 +6877,7 @@
      ],
      "impliedRate": 595.2380952380953,
      "unchangedSince": null,
-     "usd": 0.9729185611068263,
+     "usd": 0.9728857388086984,
      "series": 43
     },
     "unusual": false,
@@ -6898,7 +6898,7 @@
       ],
       "impliedRate": 595.2380952380953,
       "unchangedSince": null,
-      "usd": 0.9729185611068263,
+      "usd": 0.9728857388086984,
       "series": 43
      }
     ]
@@ -6988,7 +6988,7 @@
      ],
      "impliedRate": 583.3333333333333,
      "unchangedSince": null,
-     "usd": 0.9447315682559192,
+     "usd": 0.9447476954592011,
      "series": 25
     },
     "unusual": false,
@@ -7009,7 +7009,7 @@
       ],
       "impliedRate": 583.3333333333333,
       "unchangedSince": null,
-      "usd": 0.9447315682559192,
+      "usd": 0.9447476954592011,
       "series": 25
      }
     ]
@@ -7438,7 +7438,7 @@
      ],
      "impliedRate": 592.8571428571429,
      "unchangedSince": null,
-     "usd": 0.8484827832961342,
+     "usd": 0.848468327256619,
      "series": 1
     },
     "unusual": false,
@@ -7459,7 +7459,7 @@
       ],
       "impliedRate": 592.8571428571429,
       "unchangedSince": null,
-      "usd": 0.8484827832961342,
+      "usd": 0.848468327256619,
       "series": 1
      }
     ]
@@ -8264,7 +8264,7 @@
      ],
      "impliedRate": 176.47058823529412,
      "unchangedSince": null,
-     "usd": 0.6748776784207863,
+     "usd": 0.675219446320054,
      "series": 1
     },
     "unusual": false,
@@ -8285,7 +8285,7 @@
       ],
       "impliedRate": 176.47058823529412,
       "unchangedSince": null,
-      "usd": 0.6748776784207863,
+      "usd": 0.675219446320054,
       "series": 1
      },
      {
@@ -8304,7 +8304,7 @@
       ],
       "impliedRate": 179.1044776119403,
       "unchangedSince": null,
-      "usd": 0.6752574418997243,
+      "usd": 0.675219446320054,
       "series": 6
      }
     ]
@@ -8329,7 +8329,7 @@
      ],
      "impliedRate": 16.51408974690454,
      "unchangedSince": null,
-     "usd": 0.6720495466889239,
+     "usd": 0.6729205147615442,
      "series": 10
     },
     "unusual": false,
@@ -8350,7 +8350,7 @@
       ],
       "impliedRate": 16.51408974690454,
       "unchangedSince": null,
-      "usd": 0.6720495466889239,
+      "usd": 0.6729205147615442,
       "series": 10
      }
     ]
@@ -10119,7 +10119,7 @@
    {
     "iso3": "CMR",
     "verdict": "disputed",
-    "spread": 2.2377937707363182,
+    "spread": 2.2377556442877755,
     "headline": {
      "source": "fao",
      "origins": [
@@ -10136,7 +10136,7 @@
      ],
      "impliedRate": 592.0763888888889,
      "unchangedSince": null,
-     "usd": 0.7809823999454792,
+     "usd": 0.7809690939448666,
      "series": 5
     },
     "unusual": false,
@@ -10157,7 +10157,7 @@
       ],
       "impliedRate": 592.0763888888889,
       "unchangedSince": null,
-      "usd": 0.7809823999454792,
+      "usd": 0.7809690939448666,
       "series": 5
      },
      {
@@ -10624,7 +10624,7 @@
    {
     "iso3": "SEN",
     "verdict": "agrees",
-    "spread": 1.0092907663796713,
+    "spread": 1.0092563418869067,
     "headline": {
      "source": "fao",
      "origins": [
@@ -10641,7 +10641,7 @@
      ],
      "impliedRate": 588.4615384615385,
      "unchangedSince": null,
-     "usd": 0.5213568909409981,
+     "usd": 0.521348008314308,
      "series": 1
     },
     "unusual": false,
@@ -10662,7 +10662,7 @@
       ],
       "impliedRate": 588.4615384615385,
       "unchangedSince": null,
-      "usd": 0.5213568909409981,
+      "usd": 0.521348008314308,
       "series": 1
      },
      {
@@ -10682,7 +10682,7 @@
       ],
       "impliedRate": 585.1063829787234,
       "unchangedSince": null,
-      "usd": 0.5165576742677501,
+      "usd": 0.5165664922546785,
       "series": 43
      }
     ]
@@ -10883,7 +10883,7 @@
      ],
      "impliedRate": 583.3333333333334,
      "unchangedSince": null,
-     "usd": 0.4448060046014161,
+     "usd": 0.4448135977390843,
      "series": 72
     },
     "unusual": false,
@@ -10904,7 +10904,7 @@
       ],
       "impliedRate": 583.3333333333334,
       "unchangedSince": null,
-      "usd": 0.4448060046014161,
+      "usd": 0.4448135977390843,
       "series": 72
      }
     ]
@@ -11023,7 +11023,7 @@
    {
     "iso3": "TCD",
     "verdict": "agrees",
-    "spread": 1.0169462593032512,
+    "spread": 1.0169288996429637,
     "headline": {
      "source": "fao",
      "origins": [
@@ -11080,7 +11080,7 @@
       ],
       "impliedRate": 583.4583333333334,
       "unchangedSince": null,
-      "usd": 0.3880171721593035,
+      "usd": 0.3880237958734066,
       "series": 53
      }
     ]
@@ -11088,7 +11088,7 @@
    {
     "iso3": "NER",
     "verdict": "agrees",
-    "spread": 1.1041420272269404,
+    "spread": 1.1041235895090777,
     "headline": {
      "source": "fao",
      "origins": [
@@ -11105,7 +11105,7 @@
      ],
      "impliedRate": 593.5019973368843,
      "unchangedSince": null,
-     "usd": 0.37970456442846684,
+     "usd": 0.3796980952056428,
      "series": 1
     },
     "unusual": false,
@@ -11126,7 +11126,7 @@
       ],
       "impliedRate": 593.5019973368843,
       "unchangedSince": null,
-      "usd": 0.37970456442846684,
+      "usd": 0.3796980952056428,
       "series": 1
      },
      {
@@ -11145,7 +11145,7 @@
       ],
       "impliedRate": 596.190130624093,
       "unchangedSince": null,
-      "usd": 0.4192477675153698,
+      "usd": 0.4192336238082139,
       "series": 52
      }
     ]
@@ -11170,7 +11170,7 @@
      ],
      "impliedRate": 595.2380952380953,
      "unchangedSince": null,
-     "usd": 0.34557051231589875,
+     "usd": 0.3455588541783805,
      "series": 9
     },
     "unusual": false,
@@ -11191,7 +11191,7 @@
       ],
       "impliedRate": 595.2380952380953,
       "unchangedSince": null,
-      "usd": 0.34557051231589875,
+      "usd": 0.3455588541783805,
       "series": 9
      }
     ]
@@ -11216,7 +11216,7 @@
      ],
      "impliedRate": 590.9090909090909,
      "unchangedSince": null,
-     "usd": 0.33962028407703365,
+     "usd": 0.339614497790802,
      "series": 3
     },
     "unusual": false,
@@ -11237,7 +11237,7 @@
       ],
       "impliedRate": 590.9090909090909,
       "unchangedSince": null,
-      "usd": 0.33962028407703365,
+      "usd": 0.339614497790802,
       "series": 3
      },
      {
@@ -11257,7 +11257,7 @@
       ],
       "impliedRate": 593.1818181818181,
       "unchangedSince": null,
-      "usd": 0.2992558316272446,
+      "usd": 0.29924573595786913,
       "series": 95
      }
     ]
@@ -11282,7 +11282,7 @@
      ],
      "impliedRate": 594.9358974358975,
      "unchangedSince": null,
-     "usd": 0.3270307519489396,
+     "usd": 0.32701971926720597,
      "series": 54
     },
     "unusual": false,
@@ -11303,7 +11303,7 @@
       ],
       "impliedRate": 594.9358974358975,
       "unchangedSince": null,
-      "usd": 0.3270307519489396,
+      "usd": 0.32701971926720597,
       "series": 54
      }
     ]
@@ -11368,7 +11368,7 @@
       ],
       "impliedRate": 593.9338235294117,
       "unchangedSince": null,
-      "usd": 0.28971694612192567,
+      "usd": 0.2897071722555833,
       "series": 32
      }
     ]
@@ -11393,7 +11393,7 @@
      ],
      "impliedRate": 591.1538461538462,
      "unchangedSince": null,
-     "usd": 0.314773482357351,
+     "usd": 0.31476811939891636,
      "series": 4
     },
     "unusual": false,
@@ -11414,7 +11414,7 @@
       ],
       "impliedRate": 591.1538461538462,
       "unchangedSince": null,
-      "usd": 0.314773482357351,
+      "usd": 0.31476811939891636,
       "series": 4
      },
      {
@@ -11433,7 +11433,7 @@
       ],
       "impliedRate": 593.1818181818181,
       "unchangedSince": null,
-      "usd": 0.35852732477767074,
+      "usd": 0.3585152295302253,
       "series": 83
      }
     ]
@@ -11847,7 +11847,7 @@
      ],
      "impliedRate": 595.2380952380953,
      "unchangedSince": null,
-     "usd": 2.053615334206407,
+     "usd": 2.0535460536135255,
      "series": 33
     },
     "unusual": false,
@@ -11868,7 +11868,7 @@
       ],
       "impliedRate": 595.2380952380953,
       "unchangedSince": null,
-      "usd": 2.053615334206407,
+      "usd": 2.0535460536135255,
       "series": 33
      }
     ]
@@ -11893,7 +11893,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0262416737449147,
+     "usd": 2.026196383468562,
      "series": 1
     },
     "unusual": false,
@@ -11914,7 +11914,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0262416737449147,
+      "usd": 2.026196383468562,
       "series": 1
      }
     ]
@@ -12797,7 +12797,7 @@
      ],
      "impliedRate": 16.24793388429752,
      "unchangedSince": null,
-     "usd": 1.2213624639660143,
+     "usd": 1.22182089668568,
      "series": 3
     },
     "unusual": false,
@@ -12818,7 +12818,7 @@
       ],
       "impliedRate": 16.24793388429752,
       "unchangedSince": null,
-      "usd": 1.2213624639660143,
+      "usd": 1.22182089668568,
       "series": 3
      }
     ]
@@ -13092,7 +13092,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.128794313558943,
+     "usd": 1.1287690829030599,
      "series": 1
     },
     "unusual": false,
@@ -13113,7 +13113,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.128794313558943,
+      "usd": 1.1287690829030599,
       "series": 1
      }
     ]
@@ -13230,7 +13230,7 @@
      ],
      "impliedRate": 595.3703703703703,
      "unchangedSince": null,
-     "usd": 1.0955309832518358,
+     "usd": 1.09551231812451,
      "series": 1
     },
     "unusual": false,
@@ -13251,7 +13251,7 @@
       ],
       "impliedRate": 595.3703703703703,
       "unchangedSince": null,
-      "usd": 1.0955309832518358,
+      "usd": 1.09551231812451,
       "series": 1
      }
     ]
@@ -13414,7 +13414,7 @@
      ],
      "impliedRate": 584.8976608187135,
      "unchangedSince": null,
-     "usd": 1.0630139990256753,
+     "usd": 1.0630321453896054,
      "series": 26
     },
     "unusual": false,
@@ -13435,7 +13435,7 @@
       ],
       "impliedRate": 584.8976608187135,
       "unchangedSince": null,
-      "usd": 1.0630139990256753,
+      "usd": 1.0630321453896054,
       "series": 26
      }
     ]
@@ -13663,7 +13663,7 @@
      ],
      "impliedRate": 594.1170816110737,
      "unchangedSince": null,
-     "usd": 1.0305033536083237,
+     "usd": 1.030485796390318,
      "series": 6
     },
     "unusual": false,
@@ -13684,7 +13684,7 @@
       ],
       "impliedRate": 594.1170816110737,
       "unchangedSince": null,
-      "usd": 1.0305033536083237,
+      "usd": 1.030485796390318,
       "series": 6
      }
     ]
@@ -14006,7 +14006,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.9388845910401575,
+     "usd": 0.9388185654008439,
      "series": 1
     },
     "unusual": false,
@@ -14027,7 +14027,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.9388845910401575,
+      "usd": 0.9388185654008439,
       "series": 1
      }
     ]
@@ -14301,7 +14301,7 @@
      ],
      "impliedRate": 178.57142857142858,
      "unchangedSince": null,
-     "usd": 0.8534503779565958,
+     "usd": 0.8534023557656237,
      "series": 6
     },
     "unusual": false,
@@ -14322,7 +14322,7 @@
       ],
       "impliedRate": 178.57142857142858,
       "unchangedSince": null,
-      "usd": 0.8534503779565958,
+      "usd": 0.8534023557656237,
       "series": 6
      }
     ]
@@ -15204,7 +15204,7 @@
      ],
      "impliedRate": 177.64705882352942,
      "unchangedSince": null,
-     "usd": 8.492210786794894,
+     "usd": 8.496511366194014,
      "series": 1
     },
     "unusual": false,
@@ -15225,7 +15225,7 @@
       ],
       "impliedRate": 177.64705882352942,
       "unchangedSince": null,
-      "usd": 8.492210786794894,
+      "usd": 8.496511366194014,
       "series": 1
      },
      {
@@ -15244,7 +15244,7 @@
       ],
       "impliedRate": 178.14726840855107,
       "unchangedSince": null,
-      "usd": 8.487610901656256,
+      "usd": 8.487133318328457,
       "series": 6
      }
     ]
@@ -15631,7 +15631,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 3.50373284456167,
+     "usd": 3.503654529605042,
      "series": 2
     },
     "unusual": false,
@@ -15653,7 +15653,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 3.50373284456167,
+      "usd": 3.503654529605042,
       "series": 2
      }
     ]
@@ -16030,7 +16030,7 @@
      ],
      "impliedRate": 16.24206349206349,
      "unchangedSince": null,
-     "usd": 2.91361001420173,
+     "usd": 2.9147036241678643,
      "series": 3
     },
     "unusual": false,
@@ -16051,7 +16051,7 @@
       ],
       "impliedRate": 16.24206349206349,
       "unchangedSince": null,
-      "usd": 2.91361001420173,
+      "usd": 2.9147036241678643,
       "series": 3
      }
     ]
@@ -16103,52 +16103,6 @@
     ]
    },
    {
-    "iso3": "LSO",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "wfp",
-     "origins": [
-      "WFP"
-     ],
-     "date": "2026-10-15",
-     "currency": "LSL",
-     "price": 46.35866666666667,
-     "low": 38.373333333333335,
-     "high": 51.093333333333334,
-     "prices": 10,
-     "varieties": [
-      "Oil (sunflower)"
-     ],
-     "impliedRate": 16.519984326018808,
-     "unchangedSince": null,
-     "usd": 2.8038555130166913,
-     "series": 10
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-10-15",
-      "currency": "LSL",
-      "price": 46.35866666666667,
-      "low": 38.373333333333335,
-      "high": 51.093333333333334,
-      "prices": 10,
-      "varieties": [
-       "Oil (sunflower)"
-      ],
-      "impliedRate": 16.519984326018808,
-      "unchangedSince": null,
-      "usd": 2.8038555130166913,
-      "series": 10
-     }
-    ]
-   },
-   {
     "iso3": "NAM",
     "verdict": "stale",
     "spread": null,
@@ -16168,7 +16122,7 @@
      ],
      "impliedRate": 16.233644859813083,
      "unchangedSince": null,
-     "usd": 2.801939509427867,
+     "usd": 2.808132443752976,
      "series": 3
     },
     "unusual": false,
@@ -16189,8 +16143,54 @@
       ],
       "impliedRate": 16.233644859813083,
       "unchangedSince": null,
-      "usd": 2.801939509427867,
+      "usd": 2.808132443752976,
       "series": 3
+     }
+    ]
+   },
+   {
+    "iso3": "LSO",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "wfp",
+     "origins": [
+      "WFP"
+     ],
+     "date": "2026-10-15",
+     "currency": "LSL",
+     "price": 46.35866666666667,
+     "low": 38.373333333333335,
+     "high": 51.093333333333334,
+     "prices": 10,
+     "varieties": [
+      "Oil (sunflower)"
+     ],
+     "impliedRate": 16.519984326018808,
+     "unchangedSince": null,
+     "usd": 2.8074892758011614,
+     "series": 10
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-10-15",
+      "currency": "LSL",
+      "price": 46.35866666666667,
+      "low": 38.373333333333335,
+      "high": 51.093333333333334,
+      "prices": 10,
+      "varieties": [
+       "Oil (sunflower)"
+      ],
+      "impliedRate": 16.519984326018808,
+      "unchangedSince": null,
+      "usd": 2.8074892758011614,
+      "series": 10
      }
     ]
    },
@@ -16550,7 +16550,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.3817896242117356,
+     "usd": 2.381622128457572,
      "series": 1
     },
     "unusual": false,
@@ -16571,7 +16571,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.3817896242117356,
+      "usd": 2.381622128457572,
       "series": 1
      }
     ]
@@ -17799,7 +17799,7 @@
      ],
      "impliedRate": 594.5945945945946,
      "unchangedSince": null,
-     "usd": 1.9609662292095407,
+     "usd": 1.9609000742190135,
      "series": 12
     },
     "unusual": false,
@@ -17821,7 +17821,7 @@
       ],
       "impliedRate": 594.5945945945946,
       "unchangedSince": null,
-      "usd": 1.9609662292095407,
+      "usd": 1.9609000742190135,
       "series": 12
      }
     ]
@@ -17846,7 +17846,7 @@
      ],
      "impliedRate": 593.1937172774869,
      "unchangedSince": null,
-     "usd": 1.9303835210331728,
+     "usd": 1.9303506320918662,
      "series": 1
     },
     "unusual": false,
@@ -17867,7 +17867,7 @@
       ],
       "impliedRate": 593.1937172774869,
       "unchangedSince": null,
-      "usd": 1.9303835210331728,
+      "usd": 1.9303506320918662,
       "series": 1
      },
      {
@@ -17886,7 +17886,7 @@
       ],
       "impliedRate": 594.5945945945946,
       "unchangedSince": null,
-      "usd": 1.953311737375499,
+      "usd": 1.9532458406162596,
       "series": 53
      }
     ]
@@ -18003,7 +18003,7 @@
      ],
      "impliedRate": 594.3842003247944,
      "unchangedSince": null,
-     "usd": 1.8659238182861104,
+     "usd": 1.8658920275780602,
      "series": 6
     },
     "unusual": false,
@@ -18024,7 +18024,7 @@
       ],
       "impliedRate": 594.3842003247944,
       "unchangedSince": null,
-      "usd": 1.8659238182861104,
+      "usd": 1.8658920275780602,
       "series": 6
      }
     ]
@@ -18274,7 +18274,7 @@
      ],
      "impliedRate": 584.7953216374269,
      "unchangedSince": null,
-     "usd": 1.7909672734530626,
+     "usd": 1.7909978464689973,
      "series": 26
     },
     "unusual": false,
@@ -18295,7 +18295,7 @@
       ],
       "impliedRate": 584.7953216374269,
       "unchangedSince": null,
-      "usd": 1.7909672734530626,
+      "usd": 1.7909978464689973,
       "series": 26
      }
     ]
@@ -18613,7 +18613,7 @@
      ],
      "impliedRate": 595.2380952380952,
      "unchangedSince": null,
-     "usd": 1.6188249384298776,
+     "usd": 1.6187703258889414,
      "series": 50
     },
     "unusual": false,
@@ -18634,7 +18634,7 @@
       ],
       "impliedRate": 595.2380952380952,
       "unchangedSince": null,
-      "usd": 1.6188249384298776,
+      "usd": 1.6187703258889414,
       "series": 50
      }
     ]
@@ -18757,7 +18757,7 @@
       ],
       "impliedRate": 595.2380952380952,
       "unchangedSince": null,
-      "usd": 1.4575461354205324,
+      "usd": 1.457496963767627,
       "series": 32
      }
     ]
@@ -18828,7 +18828,7 @@
      ],
      "impliedRate": 585.1964769647697,
      "unchangedSince": null,
-     "usd": 1.471364813300627,
+     "usd": 1.471339749595435,
      "series": 1
     },
     "unusual": false,
@@ -18849,7 +18849,7 @@
       ],
       "impliedRate": 585.1964769647697,
       "unchangedSince": null,
-      "usd": 1.471364813300627,
+      "usd": 1.471339749595435,
       "series": 1
      },
      {
@@ -19552,7 +19552,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9445811941768059,
+     "usd": 1.9444444444444446,
      "series": 1
     },
     "unusual": false,
@@ -19573,7 +19573,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9445811941768059,
+      "usd": 1.9444444444444446,
       "series": 1
      }
     ]
@@ -19979,7 +19979,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.3266127229648175,
+     "usd": 1.3265830706989428,
      "series": 1
     },
     "unusual": false,
@@ -20000,7 +20000,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.3266127229648175,
+      "usd": 1.3265830706989428,
       "series": 1
      }
     ]
@@ -20274,7 +20274,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.1176181322365775,
+     "usd": 1.1175931513891684,
      "series": 1
     },
     "unusual": false,
@@ -20295,7 +20295,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.1176181322365775,
+      "usd": 1.1175931513891684,
       "series": 1
      }
     ]
@@ -20820,7 +20820,7 @@
    {
     "iso3": "KGZ",
     "verdict": "agrees",
-    "spread": 1.1776079720664585,
+    "spread": 1.1776079720664587,
     "headline": {
      "source": "fao",
      "origins": [
@@ -20828,7 +20828,7 @@
      ],
      "date": "2026-11-30",
      "currency": "KGS",
-     "price": 74.8766423076923,
+     "price": 74.87664230769231,
      "low": 74.5411,
      "high": 75.2003,
      "prices": 26,
@@ -20837,7 +20837,7 @@
      ],
      "impliedRate": 87.51204819277109,
      "unchangedSince": null,
-     "usd": 0.8555375035156798,
+     "usd": 0.8555375035156799,
      "series": 1
     },
     "unusual": false,
@@ -20849,7 +20849,7 @@
       ],
       "date": "2026-11-30",
       "currency": "KGS",
-      "price": 74.8766423076923,
+      "price": 74.87664230769231,
       "low": 74.5411,
       "high": 75.2003,
       "prices": 26,
@@ -20858,7 +20858,7 @@
       ],
       "impliedRate": 87.51204819277109,
       "unchangedSince": null,
-      "usd": 0.8555375035156798,
+      "usd": 0.8555375035156799,
       "series": 1
      },
      {
@@ -21505,7 +21505,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 4.5952732203793945,
+     "usd": 4.5951705074617974,
      "series": 1
     },
     "unusual": false,
@@ -21526,7 +21526,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 4.5952732203793945,
+      "usd": 4.5951705074617974,
       "series": 1
      }
     ]
@@ -21735,7 +21735,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 3.1405069515847828,
+     "usd": 3.140436755403563,
      "series": 1
     },
     "unusual": false,
@@ -21756,7 +21756,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 3.1405069515847828,
+      "usd": 3.140436755403563,
       "series": 1
      }
     ]
@@ -21827,7 +21827,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.801415945800221,
+     "usd": 2.801218940459447,
      "series": 1
     },
     "unusual": false,
@@ -21848,7 +21848,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.801415945800221,
+      "usd": 2.801218940459447,
       "series": 1
      }
     ]
@@ -22398,7 +22398,7 @@
      ],
      "impliedRate": 173.6842105263158,
      "unchangedSince": null,
-     "usd": 1.855913615657162,
+     "usd": 1.8568534773801486,
      "series": 1
     },
     "unusual": false,
@@ -22419,7 +22419,7 @@
       ],
       "impliedRate": 173.6842105263158,
       "unchangedSince": null,
-      "usd": 1.855913615657162,
+      "usd": 1.8568534773801486,
       "series": 1
      },
      {
@@ -22438,7 +22438,7 @@
       ],
       "impliedRate": 175,
       "unchangedSince": null,
-      "usd": 1.8569579652242416,
+      "usd": 1.8568534773801486,
       "series": 5
      }
     ]
@@ -22463,7 +22463,7 @@
      ],
      "impliedRate": 584.6615443230886,
      "unchangedSince": null,
-     "usd": 1.8404512758484184,
+     "usd": 1.8404826935895562,
      "series": 14
     },
     "unusual": false,
@@ -22484,7 +22484,7 @@
       ],
       "impliedRate": 584.6615443230886,
       "unchangedSince": null,
-      "usd": 1.8404512758484184,
+      "usd": 1.8404826935895562,
       "series": 14
      }
     ]
@@ -24147,7 +24147,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.179355357861326,
+     "usd": 2.179306645208878,
      "series": 1
     },
     "unusual": false,
@@ -24168,7 +24168,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.179355357861326,
+      "usd": 2.179306645208878,
       "series": 1
      }
     ]
@@ -24331,7 +24331,7 @@
      ],
      "impliedRate": 595.2380952380953,
      "unchangedSince": null,
-     "usd": 1.864625175895202,
+     "usd": 1.8645622710582848,
      "series": 31
     },
     "unusual": false,
@@ -24352,7 +24352,7 @@
       ],
       "impliedRate": 595.2380952380953,
       "unchangedSince": null,
-      "usd": 1.864625175895202,
+      "usd": 1.8645622710582848,
       "series": 31
      }
     ]
@@ -24442,7 +24442,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6911797577003889,
+     "usd": 1.6911419566820893,
      "series": 1
     },
     "unusual": false,
@@ -24463,7 +24463,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6911797577003889,
+      "usd": 1.6911419566820893,
       "series": 1
      }
     ]
@@ -24655,7 +24655,7 @@
    {
     "iso3": "SEN",
     "verdict": "agrees",
-    "spread": 1.2077844218032316,
+    "spread": 1.2077432271668849,
     "headline": {
      "source": "fao",
      "origins": [
@@ -24673,7 +24673,7 @@
      ],
      "impliedRate": 592.3829039812647,
      "unchangedSince": null,
-     "usd": 1.3221338149353417,
+     "usd": 1.3221112890585067,
      "series": 2
     },
     "unusual": false,
@@ -24695,7 +24695,7 @@
       ],
       "impliedRate": 592.3829039812647,
       "unchangedSince": null,
-      "usd": 1.3221338149353417,
+      "usd": 1.3221112890585067,
       "series": 2
      },
      {
@@ -24715,7 +24715,7 @@
       ],
       "impliedRate": 583.3333333333334,
       "unchangedSince": null,
-      "usd": 1.0946769895917232,
+      "usd": 1.0946956764641982,
       "series": 44
      }
     ]
@@ -25102,7 +25102,7 @@
    {
     "iso3": "CMR",
     "verdict": "settled",
-    "spread": 1.4565313820130918,
+    "spread": 1.4565065663354753,
     "headline": {
      "source": "fao",
      "origins": [
@@ -25119,7 +25119,7 @@
      ],
      "impliedRate": 593.2066951566951,
      "unchangedSince": null,
-     "usd": 0.9125108616018948,
+     "usd": 0.9124953146829318,
      "series": 4
     },
     "note": "National Institute of Statistics ($0.91) used over WFP ($0.63)",
@@ -25141,7 +25141,7 @@
       ],
       "impliedRate": 593.2066951566951,
       "unchangedSince": null,
-      "usd": 0.9125108616018948,
+      "usd": 0.9124953146829318,
       "series": 4
      },
      {
@@ -25792,7 +25792,7 @@
      ],
      "impliedRate": 16.24629080118694,
      "unchangedSince": null,
-     "usd": 0.7220124084029411,
+     "usd": 0.7222834124019848,
      "series": 3
     },
     "unusual": false,
@@ -25813,7 +25813,7 @@
       ],
       "impliedRate": 16.24629080118694,
       "unchangedSince": null,
-      "usd": 0.7220124084029411,
+      "usd": 0.7222834124019848,
       "series": 3
      }
     ]
@@ -25884,7 +25884,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.7152756046314096,
+     "usd": 0.7152596168890677,
      "series": 1
     },
     "unusual": false,
@@ -25905,7 +25905,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.7152756046314096,
+      "usd": 0.7152596168890677,
       "series": 1
      }
     ]
@@ -25930,7 +25930,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.7079315911916582,
+     "usd": 0.7078818069728683,
      "series": 1
     },
     "unusual": false,
@@ -25951,7 +25951,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.7079315911916582,
+      "usd": 0.7078818069728683,
       "series": 1
      }
     ]
@@ -26466,7 +26466,7 @@
      ],
      "impliedRate": 178.57142857142856,
      "unchangedSince": null,
-     "usd": 0.5623980653506552,
+     "usd": 0.5626828719333784,
      "series": 1
     },
     "unusual": false,
@@ -26487,7 +26487,7 @@
       ],
       "impliedRate": 178.57142857142856,
       "unchangedSince": null,
-      "usd": 0.5623980653506552,
+      "usd": 0.5626828719333784,
       "series": 1
      },
      {
@@ -26506,7 +26506,7 @@
       ],
       "impliedRate": 178.57142857142856,
       "unchangedSince": null,
-      "usd": 0.5627145349164369,
+      "usd": 0.5626828719333784,
       "series": 6
      }
     ]
@@ -27477,7 +27477,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 3.151683132907148,
+     "usd": 3.151612686917454,
      "series": 1
     },
     "unusual": false,
@@ -27498,7 +27498,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 3.151683132907148,
+      "usd": 3.151612686917454,
       "series": 1
      }
     ]
@@ -27663,7 +27663,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.249475639471626,
+     "usd": 2.2493174484983864,
      "series": 1
     },
     "unusual": false,
@@ -27684,7 +27684,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.249475639471626,
+      "usd": 2.2493174484983864,
       "series": 1
      }
     ]
@@ -27893,7 +27893,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9379498412982252,
+     "usd": 1.9379065245088178,
      "series": 1
     },
     "unusual": false,
@@ -27914,7 +27914,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9379498412982252,
+      "usd": 1.9379065245088178,
       "series": 1
      }
     ]
@@ -28077,7 +28077,7 @@
      ],
      "impliedRate": 584.7953216374269,
      "unchangedSince": null,
-     "usd": 1.6730751722685968,
+     "usd": 1.673103732787072,
      "series": 24
     },
     "unusual": false,
@@ -28098,7 +28098,7 @@
       ],
       "impliedRate": 584.7953216374269,
       "unchangedSince": null,
-      "usd": 1.6730751722685968,
+      "usd": 1.673103732787072,
       "series": 24
      }
     ]
@@ -28355,7 +28355,7 @@
      ],
      "impliedRate": 595.005639260823,
      "unchangedSince": null,
-     "usd": 1.355968084747478,
+     "usd": 1.355922339923082,
      "series": 50
     },
     "unusual": false,
@@ -28376,7 +28376,7 @@
       ],
       "impliedRate": 595.005639260823,
       "unchangedSince": null,
-      "usd": 1.355968084747478,
+      "usd": 1.355922339923082,
       "series": 50
      }
     ]
@@ -28524,7 +28524,7 @@
    {
     "iso3": "SEN",
     "verdict": "agrees",
-    "spread": 1.082025803015157,
+    "spread": 1.0819888977043508,
     "headline": {
      "source": "fao",
      "origins": [
@@ -28541,7 +28541,7 @@
      ],
      "impliedRate": 594.308943089431,
      "unchangedSince": null,
-     "usd": 1.2454636839146067,
+     "usd": 1.2454424643064026,
      "series": 1
     },
     "unusual": false,
@@ -28562,7 +28562,7 @@
       ],
       "impliedRate": 594.308943089431,
       "unchangedSince": null,
-      "usd": 1.2454636839146067,
+      "usd": 1.2454424643064026,
       "series": 1
      },
      {
@@ -28582,7 +28582,7 @@
       ],
       "impliedRate": 583.941605839416,
       "unchangedSince": null,
-      "usd": 1.1510480438119093,
+      "usd": 1.1510676929761943,
       "series": 44
      }
     ]
@@ -28653,7 +28653,7 @@
      ],
      "impliedRate": 584.8575,
      "unchangedSince": null,
-     "usd": 1.0657130013713207,
+     "usd": 1.0657311938090361,
      "series": 60
     },
     "unusual": false,
@@ -28674,7 +28674,7 @@
       ],
       "impliedRate": 584.8575,
       "unchangedSince": null,
-      "usd": 1.0657130013713207,
+      "usd": 1.0657311938090361,
       "series": 60
      }
     ]
@@ -28889,7 +28889,7 @@
      ],
      "impliedRate": 178.57142857142858,
      "unchangedSince": null,
-     "usd": 0.9378575581940614,
+     "usd": 0.9378047865556305,
      "series": 6
     },
     "unusual": false,
@@ -28910,7 +28910,7 @@
       ],
       "impliedRate": 178.57142857142858,
       "unchangedSince": null,
-      "usd": 0.9378575581940614,
+      "usd": 0.9378047865556305,
       "series": 6
      }
     ]
@@ -28935,7 +28935,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.9276230497563592,
+     "usd": 0.9276023156530097,
      "series": 1
     },
     "unusual": false,
@@ -28956,7 +28956,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.9276230497563592,
+      "usd": 0.9276023156530097,
       "series": 1
      }
     ]
@@ -30111,7 +30111,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 4.738700880683089,
+     "usd": 4.738594961890073,
      "series": 1
     },
     "unusual": false,
@@ -30132,7 +30132,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 4.738700880683089,
+      "usd": 4.738594961890073,
       "series": 1
      }
     ]
@@ -30157,7 +30157,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 4.159774688184541,
+     "usd": 4.159681709470484,
      "series": 1
     },
     "unusual": false,
@@ -30178,7 +30178,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 4.159774688184541,
+      "usd": 4.159681709470484,
       "series": 1
      }
     ]
@@ -30314,7 +30314,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 3.8334301935714605,
+     "usd": 3.8333445092648475,
      "series": 1
     },
     "unusual": false,
@@ -30335,7 +30335,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 3.8334301935714605,
+      "usd": 3.8333445092648475,
       "series": 1
      }
     ]
@@ -30360,7 +30360,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 3.6992756171320065,
+     "usd": 3.6990154711673697,
      "series": 1
     },
     "unusual": false,
@@ -30381,7 +30381,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 3.6992756171320065,
+      "usd": 3.6990154711673697,
       "series": 1
      }
     ]
@@ -30793,7 +30793,7 @@
      ],
      "impliedRate": 584.4155844155844,
      "unchangedSince": null,
-     "usd": 2.3648168063592863,
+     "usd": 2.36485717537271,
      "series": 30
     },
     "unusual": false,
@@ -30814,7 +30814,7 @@
       ],
       "impliedRate": 584.4155844155844,
       "unchangedSince": null,
-      "usd": 2.3648168063592863,
+      "usd": 2.36485717537271,
       "series": 30
      }
     ]
@@ -31789,7 +31789,7 @@
      ],
      "impliedRate": 178.57142857142856,
      "unchangedSince": null,
-     "usd": 1.0785361919231706,
+     "usd": 1.0784755045389751,
      "series": 6
     },
     "unusual": false,
@@ -31810,7 +31810,7 @@
       ],
       "impliedRate": 178.57142857142856,
       "unchangedSince": null,
-      "usd": 1.0785361919231706,
+      "usd": 1.0784755045389751,
       "series": 6
      }
     ]
@@ -31881,7 +31881,7 @@
      ],
      "impliedRate": 594.4607843137255,
      "unchangedSince": null,
-     "usd": 1.0103419487843526,
+     "usd": 1.0103247350666167,
      "series": 4
     },
     "unusual": false,
@@ -31902,7 +31902,7 @@
       ],
       "impliedRate": 594.4607843137255,
       "unchangedSince": null,
-      "usd": 1.0103419487843526,
+      "usd": 1.0103247350666167,
       "series": 4
      }
     ]
@@ -32176,7 +32176,7 @@
      ],
      "impliedRate": 594.989539748954,
      "unchangedSince": null,
-     "usd": 0.7740302283998517,
+     "usd": 0.7740041157816614,
      "series": 50
     },
     "unusual": false,
@@ -32197,7 +32197,7 @@
       ],
       "impliedRate": 594.989539748954,
       "unchangedSince": null,
-      "usd": 0.7740302283998517,
+      "usd": 0.7740041157816614,
       "series": 50
      }
     ]
@@ -33057,7 +33057,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 3.956368188117484,
+     "usd": 3.956279755917656,
      "series": 1
     },
     "unusual": false,
@@ -33078,7 +33078,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 3.956368188117484,
+      "usd": 3.956279755917656,
       "series": 1
      }
     ]
@@ -33566,7 +33566,7 @@
      ],
      "impliedRate": 16.503529704200844,
      "unchangedSince": null,
-     "usd": 2.7978879756137394,
+     "usd": 2.801514004542014,
      "series": 10
     },
     "unusual": false,
@@ -33587,7 +33587,7 @@
       ],
       "impliedRate": 16.503529704200844,
       "unchangedSince": null,
-      "usd": 2.7978879756137394,
+      "usd": 2.801514004542014,
       "series": 10
      }
     ]
@@ -33658,7 +33658,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.742808917645404,
+     "usd": 2.742616033755274,
      "series": 1
     },
     "unusual": false,
@@ -33679,7 +33679,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.742808917645404,
+      "usd": 2.742616033755274,
       "series": 1
      }
     ]
@@ -33816,7 +33816,7 @@
      ],
      "impliedRate": 16.2751677852349,
      "unchangedSince": null,
-     "usd": 2.5292474996617007,
+     "usd": 2.5301968409458704,
      "series": 3
     },
     "unusual": false,
@@ -33837,7 +33837,7 @@
       ],
       "impliedRate": 16.2751677852349,
       "unchangedSince": null,
-      "usd": 2.5292474996617007,
+      "usd": 2.5301968409458704,
       "series": 3
      }
     ]
@@ -34765,7 +34765,7 @@
      ],
      "impliedRate": 177.27272727272728,
      "unchangedSince": null,
-     "usd": 1.6450143411506664,
+     "usd": 1.6458474004051318,
      "series": 1
     },
     "unusual": false,
@@ -34786,7 +34786,7 @@
       ],
       "impliedRate": 177.27272727272728,
       "unchangedSince": null,
-      "usd": 1.6450143411506664,
+      "usd": 1.6458474004051318,
       "series": 1
      },
      {
@@ -34805,7 +34805,7 @@
       ],
       "impliedRate": 178.57142857142858,
       "unchangedSince": null,
-      "usd": 1.6459400146305778,
+      "usd": 1.6458474004051318,
       "series": 6
      }
     ]
@@ -35186,7 +35186,7 @@
    {
     "iso3": "CMR",
     "verdict": "settled",
-    "spread": 1.6450558639472745,
+    "spread": 1.6450278362806654,
     "headline": {
      "source": "fao",
      "origins": [
@@ -35203,7 +35203,7 @@
      ],
      "impliedRate": 592.9593636883217,
      "unchangedSince": null,
-     "usd": 1.4478004191300498,
+     "usd": 1.4477757522063583,
      "series": 4
     },
     "note": "National Institute of Statistics ($1.45) used over WFP ($0.88)",
@@ -35225,7 +35225,7 @@
       ],
       "impliedRate": 592.9593636883217,
       "unchangedSince": null,
-      "usd": 1.4478004191300498,
+      "usd": 1.4477757522063583,
       "series": 4
      },
      {
@@ -35270,7 +35270,7 @@
      ],
      "impliedRate": 584.4827586206897,
      "unchangedSince": null,
-     "usd": 1.4126034744700677,
+     "usd": 1.4126275885614723,
      "series": 29
     },
     "unusual": false,
@@ -35291,7 +35291,7 @@
       ],
       "impliedRate": 584.4827586206897,
       "unchangedSince": null,
-      "usd": 1.4126034744700677,
+      "usd": 1.4126275885614723,
       "series": 29
      }
     ]
@@ -35575,7 +35575,7 @@
      ],
      "impliedRate": 583.6768950401419,
      "unchangedSince": null,
-     "usd": 1.1984471205549714,
+     "usd": 1.1984675788533763,
      "series": 26
     },
     "unusual": false,
@@ -35596,7 +35596,7 @@
       ],
       "impliedRate": 583.6768950401419,
       "unchangedSince": null,
-      "usd": 1.1984471205549714,
+      "usd": 1.1984675788533763,
       "series": 26
      }
     ]
@@ -35686,7 +35686,7 @@
      ],
      "impliedRate": 596.242060691602,
      "unchangedSince": null,
-     "usd": 1.124568446858518,
+     "usd": 1.1245305085126958,
      "series": 6
     },
     "unusual": false,
@@ -35707,7 +35707,7 @@
       ],
       "impliedRate": 596.242060691602,
       "unchangedSince": null,
-      "usd": 1.124568446858518,
+      "usd": 1.1245305085126958,
       "series": 6
      }
     ]
@@ -35733,7 +35733,7 @@
      ],
      "impliedRate": 595.320197044335,
      "unchangedSince": null,
-     "usd": 0.9292186076718059,
+     "usd": 0.9291872596316038,
      "series": 128
     },
     "unusual": false,
@@ -35755,7 +35755,7 @@
       ],
       "impliedRate": 595.320197044335,
       "unchangedSince": null,
-      "usd": 0.9292186076718059,
+      "usd": 0.9291872596316038,
       "series": 128
      }
     ]
@@ -35782,7 +35782,7 @@
      ],
      "impliedRate": 594.9115044247789,
      "unchangedSince": null,
-     "usd": 0.9208827285095715,
+     "usd": 0.9208516616878824,
      "series": 113
     },
     "unusual": false,
@@ -35805,7 +35805,7 @@
       ],
       "impliedRate": 594.9115044247789,
       "unchangedSince": null,
-      "usd": 0.9208827285095715,
+      "usd": 0.9208516616878824,
       "series": 113
      }
     ]
@@ -35883,7 +35883,7 @@
      ],
      "impliedRate": 585.525334936448,
      "unchangedSince": null,
-     "usd": 0.849421883090649,
+     "usd": 0.8494363832935014,
      "series": 120
     },
     "unusual": false,
@@ -35905,7 +35905,7 @@
       ],
       "impliedRate": 585.525334936448,
       "unchangedSince": null,
-      "usd": 0.849421883090649,
+      "usd": 0.8494363832935014,
       "series": 120
      }
     ]
@@ -35978,7 +35978,7 @@
      ],
      "impliedRate": 594.9899631983942,
      "unchangedSince": null,
-     "usd": 0.7104642545036245,
+     "usd": 0.7104402863417426,
      "series": 62
     },
     "unusual": false,
@@ -35999,7 +35999,7 @@
       ],
       "impliedRate": 594.9899631983942,
       "unchangedSince": null,
-      "usd": 0.7104642545036245,
+      "usd": 0.7104402863417426,
       "series": 62
      }
     ]
@@ -36064,7 +36064,7 @@
       ],
       "impliedRate": 597.0313179643324,
       "unchangedSince": null,
-      "usd": 0.6553422624068014,
+      "usd": 0.6553201538357736,
       "series": 32
      }
     ]
@@ -36089,7 +36089,7 @@
      ],
      "impliedRate": 595.8333333333334,
      "unchangedSince": null,
-     "usd": 0.6171971128720862,
+     "usd": 0.6171762911625905,
      "series": 53
     },
     "unusual": false,
@@ -36110,7 +36110,7 @@
       ],
       "impliedRate": 595.8333333333334,
       "unchangedSince": null,
-      "usd": 0.6171971128720862,
+      "usd": 0.6171762911625905,
       "series": 53
      }
     ]
@@ -36467,7 +36467,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 6.0341796188198895,
+     "usd": 6.033755274261604,
      "series": 1
     },
     "unusual": false,
@@ -36488,7 +36488,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 6.0341796188198895,
+      "usd": 6.033755274261604,
       "series": 1
      }
     ]
@@ -36965,7 +36965,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 4.302829809110823,
+     "usd": 4.302733632848298,
      "series": 1
     },
     "unusual": false,
@@ -36986,7 +36986,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 4.302829809110823,
+      "usd": 4.302733632848298,
       "series": 1
      }
     ]
@@ -37011,7 +37011,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 4.228089096517501,
+     "usd": 4.227994590849147,
      "series": 1
     },
     "unusual": false,
@@ -37032,7 +37032,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 4.228089096517501,
+      "usd": 4.227994590849147,
       "series": 1
      }
     ]
@@ -38930,7 +38930,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 15.645536233179847,
+     "usd": 15.645186526296968,
      "series": 1
     },
     "unusual": false,
@@ -38951,7 +38951,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 15.645536233179847,
+      "usd": 15.645186526296968,
       "series": 1
      }
     ]
@@ -39344,7 +39344,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 11.92770237006822,
+     "usd": 11.926863572433193,
      "series": 1
     },
     "unusual": false,
@@ -39365,7 +39365,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 11.92770237006822,
+      "usd": 11.926863572433193,
       "series": 1
      }
     ]
@@ -39436,7 +39436,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 11.120300415753944,
+     "usd": 11.120051856322224,
      "series": 1
     },
     "unusual": false,
@@ -39457,7 +39457,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 11.120300415753944,
+      "usd": 11.120051856322224,
       "series": 1
      }
     ]
@@ -40735,7 +40735,7 @@
      ],
      "impliedRate": 595.2380952380953,
      "unchangedSince": null,
-     "usd": 6.172347270825729,
+     "usd": 6.172139041041274,
      "series": 33
     },
     "unusual": false,
@@ -40756,7 +40756,7 @@
       ],
       "impliedRate": 595.2380952380953,
       "unchangedSince": null,
-      "usd": 6.172347270825729,
+      "usd": 6.172139041041274,
       "series": 33
      }
     ]
@@ -40856,7 +40856,7 @@
    {
     "iso3": "CIV",
     "verdict": "agrees",
-    "spread": 1.2432832555046465,
+    "spread": 1.2433040170444833,
     "headline": {
      "source": "fao",
      "origins": [
@@ -40873,7 +40873,7 @@
      ],
      "impliedRate": 593.6,
      "unchangedSince": null,
-     "usd": 5.714967226561455,
+     "usd": 5.714869857712396,
      "series": 7
     },
     "unusual": false,
@@ -40894,7 +40894,7 @@
       ],
       "impliedRate": 593.6,
       "unchangedSince": null,
-      "usd": 5.714967226561455,
+      "usd": 5.714869857712396,
       "series": 7
      },
      {
@@ -40913,7 +40913,7 @@
       ],
       "impliedRate": 595.2380952380952,
       "unchangedSince": null,
-      "usd": 4.596673526534192,
+      "usd": 4.596518453545644,
       "series": 9
      }
     ]
@@ -40938,7 +40938,7 @@
      ],
      "impliedRate": 584.7953216374269,
      "unchangedSince": null,
-     "usd": 5.522268312251413,
+     "usd": 5.522362581085695,
      "series": 21
     },
     "unusual": false,
@@ -40959,7 +40959,7 @@
       ],
       "impliedRate": 584.7953216374269,
       "unchangedSince": null,
-      "usd": 5.522268312251413,
+      "usd": 5.522362581085695,
       "series": 21
      }
     ]
@@ -41078,7 +41078,7 @@
      ],
      "impliedRate": 593.4421193729754,
      "unchangedSince": null,
-     "usd": 4.850237677406165,
+     "usd": 4.850155041401165,
      "series": 4
     },
     "unusual": false,
@@ -41099,7 +41099,7 @@
       ],
       "impliedRate": 593.4421193729754,
       "unchangedSince": null,
-      "usd": 4.850237677406165,
+      "usd": 4.850155041401165,
       "series": 4
      }
     ]
@@ -41586,7 +41586,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.4280389943062484,
+     "usd": 2.42800951779731,
      "series": 1
     },
     "unusual": false,
@@ -41607,7 +41607,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.4280389943062484,
+      "usd": 2.42800951779731,
       "series": 1
      }
     ]
@@ -41678,7 +41678,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.2347450006423157,
+     "usd": 2.2346732323502647,
      "series": 1
     },
     "unusual": false,
@@ -41699,7 +41699,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.2347450006423157,
+      "usd": 2.2346732323502647,
       "series": 1
      }
     ]
@@ -41770,7 +41770,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.2194685907592175,
+     "usd": 2.219397313065354,
      "series": 1
     },
     "unusual": false,
@@ -41791,7 +41791,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.2194685907592175,
+      "usd": 2.219397313065354,
       "series": 1
      }
     ]
@@ -41816,7 +41816,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.2009963991177663,
+     "usd": 2.200925714653843,
      "series": 1
     },
     "unusual": false,
@@ -41837,7 +41837,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.2009963991177663,
+      "usd": 2.200925714653843,
       "series": 1
      }
     ]
@@ -41845,7 +41845,7 @@
    {
     "iso3": "FRA",
     "verdict": "agrees",
-    "spread": 1.1064584760341964,
+    "spread": 1.106469278617607,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -41862,7 +41862,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0706761443925834,
+     "usd": 2.0706096451319382,
      "series": 1
     },
     "unusual": false,
@@ -41883,7 +41883,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0706761443925834,
+      "usd": 2.0706096451319382,
       "series": 1
      },
      {
@@ -41902,7 +41902,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.2911171710849834,
+      "usd": 2.2910659603477947,
       "series": 1
      }
     ]
@@ -41927,7 +41927,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.038282019440757,
+     "usd": 2.038216560509554,
      "series": 1
     },
     "unusual": false,
@@ -41948,7 +41948,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.038282019440757,
+      "usd": 2.038216560509554,
       "series": 1
      }
     ]
@@ -41973,7 +41973,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.014730441485034,
+     "usd": 2.0146657389070275,
      "series": 1
     },
     "unusual": false,
@@ -41994,7 +41994,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.014730441485034,
+      "usd": 2.0146657389070275,
       "series": 1
      }
     ]
@@ -42019,7 +42019,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9993255684494498,
+     "usd": 1.9992613605951934,
      "series": 1
     },
     "unusual": false,
@@ -42040,7 +42040,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9993255684494498,
+      "usd": 1.9992613605951934,
       "series": 1
      }
     ]
@@ -42065,7 +42065,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9612041279493,
+     "usd": 1.9611411443558315,
      "series": 1
     },
     "unusual": false,
@@ -42086,7 +42086,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9612041279493,
+      "usd": 1.9611411443558315,
       "series": 1
      }
     ]
@@ -42205,7 +42205,7 @@
      ],
      "impliedRate": 177.59562841530055,
      "unchangedSince": null,
-     "usd": 1.8231950931292555,
+     "usd": 1.8230925050641458,
      "series": 5
     },
     "unusual": false,
@@ -42226,7 +42226,7 @@
       ],
       "impliedRate": 177.59562841530055,
       "unchangedSince": null,
-      "usd": 1.8231950931292555,
+      "usd": 1.8230925050641458,
       "series": 5
      }
     ]
@@ -42251,7 +42251,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.810870123752837,
+     "usd": 1.8108119680993415,
      "series": 1
     },
     "unusual": false,
@@ -42272,7 +42272,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.810870123752837,
+      "usd": 1.8108119680993415,
       "series": 1
      }
     ]
@@ -42280,7 +42280,7 @@
    {
     "iso3": "IRL",
     "verdict": "disputed",
-    "spread": 1.2112823781342978,
+    "spread": 1.2112942041351893,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -42297,7 +42297,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.808440029118315,
+     "usd": 1.8083819515067174,
      "series": 1
     },
     "unusual": false,
@@ -42318,7 +42318,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.808440029118315,
+      "usd": 1.8083819515067174,
       "series": 1
      },
      {
@@ -42337,7 +42337,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.1905315391836915,
+      "usd": 2.19048257672277,
       "series": 1
      }
     ]
@@ -42362,7 +42362,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7902314276052882,
+     "usd": 1.7901739347584988,
      "series": 1
     },
     "unusual": false,
@@ -42383,7 +42383,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7902314276052882,
+      "usd": 1.7901739347584988,
       "series": 1
      }
     ]
@@ -42408,7 +42408,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7659508414336487,
+     "usd": 1.7658941283519773,
      "series": 1
     },
     "unusual": false,
@@ -42429,7 +42429,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7659508414336487,
+      "usd": 1.7658941283519773,
       "series": 1
      }
     ]
@@ -42437,7 +42437,7 @@
    {
     "iso3": "LVA",
     "verdict": "agrees",
-    "spread": 1.1279506403700337,
+    "spread": 1.1279616527858989,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -42454,7 +42454,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7597310838007965,
+     "usd": 1.7596745704651287,
      "series": 1
     },
     "unusual": false,
@@ -42475,7 +42475,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7597310838007965,
+      "usd": 1.7596745704651287,
       "series": 1
      },
      {
@@ -42494,7 +42494,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9848898028521618,
+      "usd": 1.984845436867163,
       "series": 1
      }
     ]
@@ -42565,7 +42565,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7513809788892218,
+     "usd": 1.7513247337151419,
      "series": 1
     },
     "unusual": false,
@@ -42586,7 +42586,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7513809788892218,
+      "usd": 1.7513247337151419,
       "series": 1
      }
     ]
@@ -42611,7 +42611,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.748169400077078,
+     "usd": 1.7481132580420702,
      "series": 1
     },
     "unusual": false,
@@ -42632,7 +42632,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.748169400077078,
+      "usd": 1.7481132580420702,
       "series": 1
      }
     ]
@@ -42657,7 +42657,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7366960218013956,
+     "usd": 1.73664024823114,
      "series": 1
     },
     "unusual": false,
@@ -42678,7 +42678,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7366960218013956,
+      "usd": 1.73664024823114,
       "series": 1
      }
     ]
@@ -42703,7 +42703,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7290819166702351,
+     "usd": 1.7290263876251137,
      "series": 1
     },
     "unusual": false,
@@ -42724,7 +42724,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7290819166702351,
+      "usd": 1.7290263876251137,
       "series": 1
      }
     ]
@@ -42795,7 +42795,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6854551219961884,
+     "usd": 1.6854009940149648,
      "series": 1
     },
     "unusual": false,
@@ -42816,7 +42816,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6854551219961884,
+      "usd": 1.6854009940149648,
       "series": 1
      }
     ]
@@ -42841,7 +42841,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6678799297734768,
+     "usd": 1.667826366215276,
      "series": 1
     },
     "unusual": false,
@@ -42862,7 +42862,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6678799297734768,
+      "usd": 1.667826366215276,
       "series": 1
      }
     ]
@@ -42933,7 +42933,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6518220357127564,
+     "usd": 1.6517689878499169,
      "series": 1
     },
     "unusual": false,
@@ -42954,7 +42954,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6518220357127564,
+      "usd": 1.6517689878499169,
       "series": 1
      }
     ]
@@ -42979,7 +42979,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6347042371560054,
+     "usd": 1.6346517390271025,
      "series": 1
     },
     "unusual": false,
@@ -43000,7 +43000,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6347042371560054,
+      "usd": 1.6346517390271025,
       "series": 1
      }
     ]
@@ -43117,7 +43117,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.5687384918425902,
+     "usd": 1.5686881121875502,
      "series": 1
     },
     "unusual": false,
@@ -43138,7 +43138,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.5687384918425902,
+      "usd": 1.5686881121875502,
       "series": 1
      }
     ]
@@ -43163,7 +43163,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.5620584079133304,
+     "usd": 1.562008242787561,
      "series": 1
     },
     "unusual": false,
@@ -43184,7 +43184,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.5620584079133304,
+      "usd": 1.562008242787561,
       "series": 1
      }
     ]
@@ -43255,7 +43255,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.5285884094120672,
+     "usd": 1.5285393191671572,
      "series": 1
     },
     "unusual": false,
@@ -43276,7 +43276,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.5285884094120672,
+      "usd": 1.5285393191671572,
       "series": 1
      }
     ]
@@ -43347,7 +43347,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.5028047788292724,
+     "usd": 1.5027565166193866,
      "series": 1
     },
     "unusual": false,
@@ -43368,7 +43368,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.5028047788292724,
+      "usd": 1.5027565166193866,
       "series": 1
      }
     ]
@@ -43393,7 +43393,7 @@
      ],
      "impliedRate": 16.195945945945944,
      "unchangedSince": null,
-     "usd": 1.4829690592941216,
+     "usd": 1.4862467638839156,
      "series": 3
     },
     "unusual": false,
@@ -43414,7 +43414,7 @@
       ],
       "impliedRate": 16.195945945945944,
       "unchangedSince": null,
-      "usd": 1.4829690592941216,
+      "usd": 1.4862467638839156,
       "series": 3
      }
     ]
@@ -43531,7 +43531,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.434505202757676,
+     "usd": 1.4344591339720603,
      "series": 1
     },
     "unusual": false,
@@ -43552,7 +43552,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.434505202757676,
+      "usd": 1.4344591339720603,
       "series": 1
      }
     ]
@@ -43623,7 +43623,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.4036164218513696,
+     "usd": 1.4035713450514384,
      "series": 1
     },
     "unusual": false,
@@ -43644,7 +43644,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.4036164218513696,
+      "usd": 1.4035713450514384,
       "series": 1
      }
     ]
@@ -43761,7 +43761,7 @@
      ],
      "impliedRate": 594.2622950819672,
      "unchangedSince": null,
-     "usd": 1.2257796070757845,
+     "usd": 1.2257382542788384,
      "series": 9
     },
     "unusual": false,
@@ -43782,7 +43782,7 @@
       ],
       "impliedRate": 594.2622950819672,
       "unchangedSince": null,
-      "usd": 1.2257796070757845,
+      "usd": 1.2257382542788384,
       "series": 9
      }
     ]
@@ -44177,7 +44177,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.8093957152464214,
+     "usd": 0.8094929259446086,
      "series": 1
     },
     "unusual": false,
@@ -44198,7 +44198,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.8093957152464214,
+      "usd": 0.8094929259446086,
       "series": 1
      }
     ]
@@ -44547,7 +44547,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.8408056233383103,
+     "usd": 2.8407711358228522,
      "series": 1
     },
     "unusual": false,
@@ -44568,7 +44568,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.8408056233383103,
+      "usd": 2.8407711358228522,
       "series": 1
      }
     ]
@@ -44685,7 +44685,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.619243244979232,
+     "usd": 2.6191591286196005,
      "series": 1
     },
     "unusual": false,
@@ -44706,7 +44706,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.619243244979232,
+      "usd": 2.6191591286196005,
       "series": 1
      }
     ]
@@ -44777,7 +44777,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.281976619706248,
+     "usd": 2.2819033345822404,
      "series": 1
     },
     "unusual": false,
@@ -44798,7 +44798,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.281976619706248,
+      "usd": 2.2819033345822404,
       "series": 1
      }
     ]
@@ -44869,7 +44869,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.224553590545112,
+     "usd": 2.224482149547717,
      "series": 1
     },
     "unusual": false,
@@ -44890,7 +44890,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.224553590545112,
+      "usd": 2.224482149547717,
       "series": 1
      }
     ]
@@ -44915,7 +44915,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.1935404444825077,
+     "usd": 2.193469999464754,
      "series": 1
     },
     "unusual": false,
@@ -44936,7 +44936,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.1935404444825077,
+      "usd": 2.193469999464754,
       "series": 1
      }
     ]
@@ -44961,7 +44961,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.1804907292424955,
+     "usd": 2.180420703313172,
      "series": 1
     },
     "unusual": false,
@@ -44982,7 +44982,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.1804907292424955,
+      "usd": 2.180420703313172,
       "series": 1
      }
     ]
@@ -45007,7 +45007,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.1384824788046126,
+     "usd": 2.138413801960033,
      "series": 1
     },
     "unusual": false,
@@ -45028,7 +45028,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.1384824788046126,
+      "usd": 2.138413801960033,
       "series": 1
      }
     ]
@@ -45053,7 +45053,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.1203592686164523,
+     "usd": 2.1202911737943584,
      "series": 1
     },
     "unusual": false,
@@ -45074,7 +45074,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.1203592686164523,
+      "usd": 2.1202911737943584,
       "series": 1
      }
     ]
@@ -45145,7 +45145,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0549315762745572,
+     "usd": 2.0548655826468867,
      "series": 1
     },
     "unusual": false,
@@ -45166,7 +45166,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0549315762745572,
+      "usd": 2.0548655826468867,
       "series": 1
      }
     ]
@@ -45191,7 +45191,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0404230719821865,
+     "usd": 2.0403575442916018,
      "series": 1
     },
     "unusual": false,
@@ -45212,7 +45212,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0404230719821865,
+      "usd": 2.0403575442916018,
       "series": 1
      }
     ]
@@ -45237,7 +45237,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0340299358469442,
+     "usd": 2.0339646134703715,
      "series": 1
     },
     "unusual": false,
@@ -45258,7 +45258,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0340299358469442,
+      "usd": 2.0339646134703715,
       "series": 1
      }
     ]
@@ -45283,7 +45283,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.026506230462896,
+     "usd": 2.026441149708291,
      "series": 1
     },
     "unusual": false,
@@ -45304,7 +45304,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.026506230462896,
+      "usd": 2.026441149708291,
       "series": 1
      }
     ]
@@ -45312,7 +45312,7 @@
    {
     "iso3": "FRA",
     "verdict": "disputed",
-    "spread": 1.1864206253124587,
+    "spread": 1.1864322085829047,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -45329,7 +45329,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0253179463024025,
+     "usd": 2.0252529037092546,
      "series": 1
     },
     "unusual": false,
@@ -45350,7 +45350,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0253179463024025,
+      "usd": 2.0252529037092546,
       "series": 1
      },
      {
@@ -45369,7 +45369,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.402878984308641,
+      "usd": 2.4028252754867117,
       "series": 1
      }
     ]
@@ -45377,7 +45377,7 @@
    {
     "iso3": "IRL",
     "verdict": "disputed",
-    "spread": 1.204775229769097,
+    "spread": 1.2047869922393502,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -45394,7 +45394,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9991007579326,
+     "usd": 1.9990365572980786,
      "series": 1
     },
     "unusual": false,
@@ -45415,7 +45415,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9991007579326,
+      "usd": 1.9990365572980786,
       "series": 1
      },
      {
@@ -45434,7 +45434,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.408467074969824,
+      "usd": 2.4084132412436574,
       "series": 1
      }
     ]
@@ -45505,7 +45505,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.953978075621976,
+     "usd": 1.95391532409142,
      "series": 1
     },
     "unusual": false,
@@ -45526,7 +45526,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.953978075621976,
+      "usd": 1.95391532409142,
       "series": 1
      }
     ]
@@ -45534,7 +45534,7 @@
    {
     "iso3": "LVA",
     "verdict": "disputed",
-    "spread": 1.152374476860159,
+    "spread": 1.1523857277310015,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -45551,7 +45551,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9522866441142468,
+     "usd": 1.9522239469036022,
      "series": 1
     },
     "unusual": false,
@@ -45572,7 +45572,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9522866441142468,
+      "usd": 1.9522239469036022,
       "series": 1
      },
      {
@@ -45591,7 +45591,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.24976530019223,
+      "usd": 2.2497150137463957,
       "series": 1
      }
     ]
@@ -45616,7 +45616,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9504988652421533,
+     "usd": 1.9504362254455923,
      "series": 1
     },
     "unusual": false,
@@ -45637,7 +45637,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9504988652421533,
+      "usd": 1.9504362254455923,
       "series": 1
      }
     ]
@@ -45662,7 +45662,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.946709202243823,
+     "usd": 1.9466466841513674,
      "series": 1
     },
     "unusual": false,
@@ -45683,7 +45683,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.946709202243823,
+      "usd": 1.9466466841513674,
       "series": 1
      }
     ]
@@ -45708,7 +45708,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9248062347450008,
+     "usd": 1.924744420061018,
      "series": 1
     },
     "unusual": false,
@@ -45729,7 +45729,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9248062347450008,
+      "usd": 1.924744420061018,
       "series": 1
      }
     ]
@@ -45800,7 +45800,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9172343909499105,
+     "usd": 1.9171728194338493,
      "series": 1
     },
     "unusual": false,
@@ -45821,7 +45821,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9172343909499105,
+      "usd": 1.9171728194338493,
       "series": 1
      }
     ]
@@ -45846,7 +45846,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.8680683423971227,
+     "usd": 1.8680083498367501,
      "series": 1
     },
     "unusual": false,
@@ -45867,7 +45867,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.8680683423971227,
+      "usd": 1.8680083498367501,
       "series": 1
      }
     ]
@@ -45892,7 +45892,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.8391641330878261,
+     "usd": 1.839105068779104,
      "series": 1
     },
     "unusual": false,
@@ -45913,7 +45913,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.8391641330878261,
+      "usd": 1.839105068779104,
       "series": 1
      }
     ]
@@ -45938,7 +45938,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.8017064188755192,
+     "usd": 1.8016485575121766,
      "series": 1
     },
     "unusual": false,
@@ -45959,7 +45959,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.8017064188755192,
+      "usd": 1.8016485575121766,
       "series": 1
      }
     ]
@@ -46030,7 +46030,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7856378195520919,
+     "usd": 1.7855804742279076,
      "series": 1
     },
     "unusual": false,
@@ -46051,7 +46051,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7856378195520919,
+      "usd": 1.7855804742279076,
       "series": 1
      }
     ]
@@ -46076,7 +46076,7 @@
      ],
      "impliedRate": 16.230337078651687,
      "unchangedSince": null,
-     "usd": 1.7778380109898233,
+     "usd": 1.7817674441577045,
      "series": 3
     },
     "unusual": false,
@@ -46097,7 +46097,7 @@
       ],
       "impliedRate": 16.230337078651687,
       "unchangedSince": null,
-      "usd": 1.7778380109898233,
+      "usd": 1.7817674441577045,
       "series": 3
      }
     ]
@@ -46168,7 +46168,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7194434890592216,
+     "usd": 1.719388269549858,
      "series": 1
     },
     "unusual": false,
@@ -46189,7 +46189,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7194434890592216,
+      "usd": 1.719388269549858,
       "series": 1
      }
     ]
@@ -46214,7 +46214,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7052538023405017,
+     "usd": 1.7051990385294753,
      "series": 1
     },
     "unusual": false,
@@ -46235,7 +46235,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7052538023405017,
+      "usd": 1.7051990385294753,
       "series": 1
      }
     ]
@@ -46260,7 +46260,7 @@
      ],
      "impliedRate": 178.57142857142858,
      "unchangedSince": null,
-     "usd": 1.676889314050982,
+     "usd": 1.6767949583614674,
      "series": 5
     },
     "unusual": false,
@@ -46281,7 +46281,7 @@
       ],
       "impliedRate": 178.57142857142858,
       "unchangedSince": null,
-      "usd": 1.676889314050982,
+      "usd": 1.6767949583614674,
       "series": 5
      }
     ]
@@ -46444,7 +46444,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.62323293875767,
+     "usd": 1.6231808090267246,
      "series": 1
     },
     "unusual": false,
@@ -46465,7 +46465,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.62323293875767,
+      "usd": 1.6231808090267246,
       "series": 1
      }
     ]
@@ -46812,7 +46812,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.2953367875647668,
+     "usd": 1.2952951881389498,
      "series": 1
     },
     "unusual": false,
@@ -46833,7 +46833,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.2953367875647668,
+      "usd": 1.2952951881389498,
       "series": 1
      }
     ]
@@ -47088,7 +47088,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.0135459698337976,
+     "usd": 1.0136676995508154,
      "series": 1
     },
     "unusual": false,
@@ -47109,7 +47109,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.0135459698337976,
+      "usd": 1.0136676995508154,
       "series": 1
      }
     ]
@@ -47182,7 +47182,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.44153711033294935,
+     "usd": 0.44153207409435163,
      "series": 1
     },
     "unusual": false,
@@ -47203,7 +47203,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.44153711033294935,
+      "usd": 0.44153207409435163,
       "series": 1
      }
     ]
@@ -47228,7 +47228,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.41267922117918127,
+     "usd": 0.41267451409800165,
      "series": 1
     },
     "unusual": false,
@@ -47249,7 +47249,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.41267922117918127,
+      "usd": 0.41267451409800165,
       "series": 1
      }
     ]
@@ -47274,7 +47274,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.40777452065107045,
+     "usd": 0.4077698695136417,
      "series": 1
     },
     "unusual": false,
@@ -47295,7 +47295,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.40777452065107045,
+      "usd": 0.4077698695136417,
       "series": 1
      }
     ]
@@ -47320,7 +47320,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": "2026-07-01",
-     "usd": 0.39394932682618883,
+     "usd": 0.3939445442626135,
      "series": 1
     },
     "unusual": false,
@@ -47341,7 +47341,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": "2026-07-01",
-      "usd": 0.39394932682618883,
+      "usd": 0.3939445442626135,
       "series": 1
      }
     ]
@@ -47366,7 +47366,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.3718447377125846,
+     "usd": 0.37184049639565653,
      "series": 1
     },
     "unusual": false,
@@ -47387,7 +47387,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.3718447377125846,
+      "usd": 0.37184049639565653,
       "series": 1
      }
     ]
@@ -47412,7 +47412,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.3583853269610247,
+     "usd": 0.35838123916415726,
      "series": 1
     },
     "unusual": false,
@@ -47433,7 +47433,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.3583853269610247,
+      "usd": 0.35838123916415726,
       "series": 1
      }
     ]
@@ -47458,7 +47458,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.34926030272267916,
+     "usd": 0.3492563190072087,
      "series": 1
     },
     "unusual": false,
@@ -47479,7 +47479,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.34926030272267916,
+      "usd": 0.3492563190072087,
       "series": 1
      }
     ]
@@ -47504,7 +47504,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.34207434613498194,
+     "usd": 0.3420704443836116,
      "series": 1
     },
     "unusual": false,
@@ -47525,7 +47525,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.34207434613498194,
+      "usd": 0.3420704443836116,
       "series": 1
      }
     ]
@@ -47550,7 +47550,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.3408196553022094,
+     "usd": 0.3408157678620312,
      "series": 1
     },
     "unusual": false,
@@ -47571,7 +47571,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.3408196553022094,
+      "usd": 0.3408157678620312,
       "series": 1
      }
     ]
@@ -47596,7 +47596,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.3289571237923601,
+     "usd": 0.328953371657998,
      "series": 1
     },
     "unusual": false,
@@ -47617,7 +47617,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.3289571237923601,
+      "usd": 0.328953371657998,
       "series": 1
      }
     ]
@@ -47642,7 +47642,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.3234821092493527,
+     "usd": 0.32347841956382883,
      "series": 1
     },
     "unusual": false,
@@ -47663,7 +47663,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.3234821092493527,
+      "usd": 0.32347841956382883,
       "series": 1
      }
     ]
@@ -47688,7 +47688,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.30728519122628917,
+     "usd": 0.30728168628524494,
      "series": 1
     },
     "unusual": false,
@@ -47709,7 +47709,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.30728519122628917,
+      "usd": 0.30728168628524494,
       "series": 1
      }
     ]
@@ -47734,7 +47734,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.30660081440841325,
+     "usd": 0.30659731727347384,
      "series": 1
     },
     "unusual": false,
@@ -47755,7 +47755,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.30660081440841325,
+      "usd": 0.30659731727347384,
       "series": 1
      }
     ]
@@ -47780,7 +47780,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.28618357267511496,
+     "usd": 0.2861803084223013,
      "series": 1
     },
     "unusual": false,
@@ -47801,7 +47801,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.28618357267511496,
+      "usd": 0.2861803084223013,
       "series": 1
      }
     ]
@@ -47826,7 +47826,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.2834460654036112,
+     "usd": 0.2834428323752167,
      "series": 1
     },
     "unusual": false,
@@ -47847,7 +47847,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.2834460654036112,
+      "usd": 0.2834428323752167,
       "series": 1
      }
     ]
@@ -47872,7 +47872,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.2783132392695418,
+     "usd": 0.2783100647869331,
      "series": 1
     },
     "unusual": false,
@@ -47893,7 +47893,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.2783132392695418,
+      "usd": 0.2783100647869331,
       "series": 1
      }
     ]
@@ -47918,7 +47918,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.27546166919505877,
+     "usd": 0.27545852723788666,
      "series": 1
     },
     "unusual": false,
@@ -47939,7 +47939,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.27546166919505877,
+      "usd": 0.27545852723788666,
       "series": 1
      }
     ]
@@ -47964,7 +47964,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.27386478995334834,
+     "usd": 0.27386166621042063,
      "series": 1
     },
     "unusual": false,
@@ -47985,7 +47985,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.27386478995334834,
+      "usd": 0.27386166621042063,
       "series": 1
      }
     ]
@@ -48010,7 +48010,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.27089915707588597,
+     "usd": 0.27089606715941233,
      "series": 1
     },
     "unusual": false,
@@ -48031,7 +48031,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.27089915707588597,
+      "usd": 0.27089606715941233,
       "series": 1
      }
     ]
@@ -48056,7 +48056,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.2699866546520514,
+     "usd": 0.26998357514371746,
      "series": 1
     },
     "unusual": false,
@@ -48077,7 +48077,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.2699866546520514,
+      "usd": 0.26998357514371746,
       "series": 1
      }
     ]
@@ -48102,7 +48102,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.24660378004129074,
+     "usd": 0.24660096724153663,
      "series": 1
     },
     "unusual": false,
@@ -48123,7 +48123,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.24660378004129074,
+      "usd": 0.24660096724153663,
       "series": 1
      }
     ]
@@ -48148,7 +48148,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.24158501671020063,
+     "usd": 0.24158226115521486,
      "series": 1
     },
     "unusual": false,
@@ -48169,7 +48169,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.24158501671020063,
+      "usd": 0.24158226115521486,
       "series": 1
      }
     ]
@@ -48194,7 +48194,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.24158501671020063,
+     "usd": 0.24158226115521486,
      "series": 1
     },
     "unusual": false,
@@ -48215,7 +48215,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.24158501671020063,
+      "usd": 0.24158226115521486,
       "series": 1
      }
     ]
@@ -48286,7 +48286,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.2367943789850692,
+     "usd": 0.23679167807281687,
      "series": 1
     },
     "unusual": false,
@@ -48307,7 +48307,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.2367943789850692,
+      "usd": 0.23679167807281687,
       "series": 1
      }
     ]
@@ -48332,7 +48332,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.2307490504271652,
+     "usd": 0.2307464184688384,
      "series": 1
     },
     "unusual": false,
@@ -48353,7 +48353,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.2307490504271652,
+      "usd": 0.2307464184688384,
       "series": 1
      }
     ]
@@ -48378,7 +48378,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.2273271663377856,
+     "usd": 0.22732457340998266,
      "series": 1
     },
     "unusual": false,
@@ -48399,7 +48399,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.2273271663377856,
+      "usd": 0.22732457340998266,
       "series": 1
      }
     ]
@@ -48424,7 +48424,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.22641466391395104,
+     "usd": 0.22641208139428778,
      "series": 1
     },
     "unusual": false,
@@ -48445,7 +48445,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.22641466391395104,
+      "usd": 0.22641208139428778,
       "series": 1
      }
     ]
@@ -48516,7 +48516,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.21352556717728782,
+     "usd": 0.21352313167259787,
      "series": 1
     },
     "unusual": false,
@@ -48537,7 +48537,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.21352556717728782,
+      "usd": 0.21352313167259787,
       "series": 1
      }
     ]
@@ -48562,7 +48562,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.20713805021044587,
+     "usd": 0.20713568756273382,
      "series": 1
     },
     "unusual": false,
@@ -48583,7 +48583,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.20713805021044587,
+      "usd": 0.20713568756273382,
       "series": 1
      }
     ]
@@ -48654,7 +48654,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.15295821879526866,
+     "usd": 0.15295647413085134,
      "series": 1
     },
     "unusual": false,
@@ -48675,7 +48675,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.15295821879526866,
+      "usd": 0.15295647413085134,
       "series": 1
      }
     ]
@@ -48700,7 +48700,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.14463163417777827,
+     "usd": 0.14462998448763573,
      "series": 1
     },
     "unusual": false,
@@ -48721,7 +48721,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.14463163417777827,
+      "usd": 0.14462998448763573,
       "series": 1
      }
     ]
@@ -48746,7 +48746,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.13653317516624655,
+     "usd": 0.1365316178483438,
      "series": 1
     },
     "unusual": false,
@@ -48767,7 +48767,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.13653317516624655,
+      "usd": 0.1365316178483438,
       "series": 1
      }
     ]
@@ -48792,7 +48792,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.13573473554539128,
+     "usd": 0.13573318733461082,
      "series": 1
     },
     "unusual": false,
@@ -48813,7 +48813,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.13573473554539128,
+      "usd": 0.13573318733461082,
       "series": 1
      }
     ]
@@ -48838,7 +48838,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.13322535387984624,
+     "usd": 0.13322383429144993,
      "series": 1
     },
     "unusual": false,
@@ -48859,7 +48859,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.13322535387984624,
+      "usd": 0.13322383429144993,
       "series": 1
      }
     ]
@@ -48884,7 +48884,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.12991753259344596,
+     "usd": 0.12991605073455606,
      "series": 1
     },
     "unusual": false,
@@ -48905,7 +48905,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.12991753259344596,
+      "usd": 0.12991605073455606,
       "series": 1
      }
     ]
@@ -48930,7 +48930,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.11851125229551392,
+     "usd": 0.1185099005383703,
      "series": 1
     },
     "unusual": false,
@@ -48951,7 +48951,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.11851125229551392,
+      "usd": 0.1185099005383703,
       "series": 1
      }
     ]
@@ -48976,7 +48976,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.11349248896442382,
+     "usd": 0.11349119445204854,
      "series": 1
     },
     "unusual": false,
@@ -48997,7 +48997,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.11349248896442382,
+      "usd": 0.11349119445204854,
       "series": 1
      }
     ]
@@ -49022,7 +49022,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.09912057578902944,
+     "usd": 0.09911944520485445,
      "series": 1
     },
     "unusual": false,
@@ -49043,7 +49043,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.09912057578902944,
+      "usd": 0.09911944520485445,
       "series": 1
      }
     ]
@@ -49068,7 +49068,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.08337990897788322,
+     "usd": 0.08337895793411806,
      "series": 1
     },
     "unusual": false,
@@ -49089,7 +49089,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.08337990897788322,
+      "usd": 0.08337895793411806,
       "series": 1
      }
     ]
@@ -49114,7 +49114,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.07493926155741351,
+     "usd": 0.07493840678894059,
      "series": 1
     },
     "unusual": false,
@@ -49135,7 +49135,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.07493926155741351,
+      "usd": 0.07493840678894059,
       "series": 1
      }
     ]
@@ -49162,7 +49162,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.2510522293574842,
+     "usd": 0.25104936581804904,
      "series": 1
     },
     "unusual": false,
@@ -49183,7 +49183,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.2510522293574842,
+      "usd": 0.25104936581804904,
       "series": 1
      }
     ]
@@ -49208,7 +49208,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.18500986643245773,
+     "usd": 0.18500775618213341,
      "series": 1
     },
     "unusual": false,
@@ -49229,7 +49229,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.18500986643245773,
+      "usd": 0.18500775618213341,
       "series": 1
      }
     ]
@@ -49254,7 +49254,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.18101030702553084,
+     "usd": 0.18100810955178945,
      "series": 1
     },
     "unusual": false,
@@ -49275,7 +49275,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.18101030702553084,
+      "usd": 0.18100810955178945,
       "series": 1
      }
     ]
@@ -49300,7 +49300,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.15364259561314458,
+     "usd": 0.15364084314262247,
      "series": 1
     },
     "unusual": false,
@@ -49321,7 +49321,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.15364259561314458,
+      "usd": 0.15364084314262247,
       "series": 1
      }
     ]
@@ -49346,7 +49346,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.14657070182842674,
+     "usd": 0.1465690300209873,
      "series": 1
     },
     "unusual": false,
@@ -49367,7 +49367,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.14657070182842674,
+      "usd": 0.1465690300209873,
       "series": 1
      }
     ]
@@ -49392,7 +49392,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.14326288054202643,
+     "usd": 0.1432612464640934,
      "series": 1
     },
     "unusual": false,
@@ -49413,7 +49413,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.14326288054202643,
+      "usd": 0.1432612464640934,
       "series": 1
      }
     ]
@@ -49438,7 +49438,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.1414378756943573,
+     "usd": 0.1414362624327037,
      "series": 1
     },
     "unusual": false,
@@ -49459,7 +49459,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.1414378756943573,
+      "usd": 0.1414362624327037,
       "series": 1
      }
     ]
@@ -49484,7 +49484,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.13813005440795703,
+     "usd": 0.13812847887580984,
      "series": 1
     },
     "unusual": false,
@@ -49505,7 +49505,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.13813005440795703,
+      "usd": 0.13812847887580984,
       "series": 1
      }
     ]
@@ -49530,7 +49530,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.13493629592453604,
+     "usd": 0.1349347568208778,
      "series": 1
     },
     "unusual": false,
@@ -49551,7 +49551,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.13493629592453604,
+      "usd": 0.1349347568208778,
       "series": 1
      }
     ]
@@ -49576,7 +49576,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.1318566002440944,
+     "usd": 0.13185509626790765,
      "series": 1
     },
     "unusual": false,
@@ -49597,7 +49597,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.1318566002440944,
+      "usd": 0.13185509626790765,
       "series": 1
      }
     ]
@@ -49622,7 +49622,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.1296894069874873,
+     "usd": 0.12968792773063234,
      "series": 1
     },
     "unusual": false,
@@ -49643,7 +49643,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.1296894069874873,
+      "usd": 0.12968792773063234,
       "series": 1
      }
     ]
@@ -49714,7 +49714,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.123530015626604,
+     "usd": 0.12352860662469202,
      "series": 1
     },
     "unusual": false,
@@ -49735,7 +49735,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.123530015626604,
+      "usd": 0.12352860662469202,
       "series": 1
      }
     ]
@@ -49806,7 +49806,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.1027705854843677,
+     "usd": 0.1027694132676339,
      "series": 1
     },
     "unusual": false,
@@ -49827,7 +49827,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.1027705854843677,
+      "usd": 0.1027694132676339,
       "series": 1
      }
     ]
@@ -49852,7 +49852,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.09797994775923624,
+     "usd": 0.09797883018523587,
      "series": 1
     },
     "unusual": false,
@@ -49873,7 +49873,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.09797994775923624,
+      "usd": 0.09797883018523587,
       "series": 1
      }
     ]
@@ -49898,7 +49898,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.09797994775923624,
+     "usd": 0.09797883018523587,
      "series": 1
     },
     "unusual": false,
@@ -49919,7 +49919,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.09797994775923624,
+      "usd": 0.09797883018523587,
       "series": 1
      }
     ]
@@ -49944,7 +49944,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.09649713132050507,
+     "usd": 0.09649603065973171,
      "series": 1
     },
     "unusual": false,
@@ -49965,7 +49965,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.09649713132050507,
+      "usd": 0.09649603065973171,
       "series": 1
      }
     ]
@@ -49990,7 +49990,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.09649713132050507,
+     "usd": 0.09649603065973171,
      "series": 1
     },
     "unusual": false,
@@ -50011,7 +50011,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.09649713132050507,
+      "usd": 0.09649603065973171,
       "series": 1
      }
     ]
@@ -50036,7 +50036,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.09261899601920817,
+     "usd": 0.09261793959302855,
      "series": 1
     },
     "unusual": false,
@@ -50057,7 +50057,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.09261899601920817,
+      "usd": 0.09261793959302855,
       "series": 1
      }
     ]
@@ -50082,7 +50082,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.09079399117153905,
+     "usd": 0.09079295556163884,
      "series": 1
     },
     "unusual": false,
@@ -50103,7 +50103,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.09079399117153905,
+      "usd": 0.09079295556163884,
       "series": 1
      }
     ]
@@ -50128,7 +50128,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.08976742594472517,
+     "usd": 0.08976640204398212,
      "series": 1
     },
     "unusual": false,
@@ -50149,7 +50149,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.08976742594472517,
+      "usd": 0.08976640204398212,
       "series": 1
      }
     ]
@@ -50174,7 +50174,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.08794242109705604,
+     "usd": 0.08794141801259239,
      "series": 1
     },
     "unusual": false,
@@ -50195,7 +50195,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.08794242109705604,
+      "usd": 0.08794141801259239,
       "series": 1
      }
     ]
@@ -50220,7 +50220,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.07459707314847555,
+     "usd": 0.07459622228305501,
      "series": 1
     },
     "unusual": false,
@@ -50241,7 +50241,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.07459707314847555,
+      "usd": 0.07459622228305501,
       "series": 1
      }
     ]
@@ -50266,7 +50266,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.07174550307399254,
+     "usd": 0.07174468473400857,
      "series": 1
     },
     "unusual": false,
@@ -50287,7 +50287,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.07174550307399254,
+      "usd": 0.07174468473400857,
       "series": 1
      }
     ]
@@ -50312,7 +50312,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.07140331466505458,
+     "usd": 0.071402500228123,
      "series": 1
     },
     "unusual": false,
@@ -50333,7 +50333,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.07140331466505458,
+      "usd": 0.071402500228123,
       "series": 1
      }
     ]
@@ -50358,7 +50358,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.06775330496971632,
+     "usd": 0.06775253216534355,
      "series": 1
     },
     "unusual": false,
@@ -50379,7 +50379,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.06775330496971632,
+      "usd": 0.06775253216534355,
       "series": 1
      }
     ]
@@ -50404,7 +50404,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.05954078315520526,
+     "usd": 0.05954010402408979,
      "series": 1
     },
     "unusual": false,
@@ -50425,7 +50425,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.05954078315520526,
+      "usd": 0.05954010402408979,
       "series": 1
      }
     ]
@@ -50496,7 +50496,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.05725952709561885,
+     "usd": 0.05725887398485263,
      "series": 1
     },
     "unusual": false,
@@ -50517,7 +50517,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.05725952709561885,
+      "usd": 0.05725887398485263,
       "series": 1
      }
     ]
@@ -50542,7 +50542,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.0553204594449704,
+     "usd": 0.055319828451501046,
      "series": 1
     },
     "unusual": false,
@@ -50563,7 +50563,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.0553204594449704,
+      "usd": 0.055319828451501046,
       "series": 1
      }
     ]
@@ -50588,7 +50588,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.037640724983175736,
+     "usd": 0.037640295647413086,
      "series": 1
     },
     "unusual": false,
@@ -50609,7 +50609,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.037640724983175736,
+      "usd": 0.037640295647413086,
       "series": 1
      }
     ]
@@ -50634,7 +50634,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.027717261123974858,
+     "usd": 0.02771694497673145,
      "series": 1
     },
     "unusual": false,
@@ -50655,7 +50655,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.027717261123974858,
+      "usd": 0.02771694497673145,
       "series": 1
      }
     ]
@@ -50680,7 +50680,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.018592236885629224,
+     "usd": 0.018592024819782824,
      "series": 1
     },
     "unusual": false,
@@ -50701,7 +50701,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.018592236885629224,
+      "usd": 0.018592024819782824,
       "series": 1
      }
     ]
