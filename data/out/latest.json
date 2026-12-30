@@ -1,8 +1,9 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "sources": 25,
  "failed": [
-  "epra: https://www.epra.go.ke/pump-prices answered 403"
+  "anp-br: fetch failed",
+  "mapa-es: fetch failed"
  ],
  "crude": [
   {
@@ -414,25 +415,25 @@
    {
     "iso3": "HTI",
     "verdict": "disputed",
-    "spread": 2.0457987757657428,
+    "spread": 2.059221926553249,
     "headline": {
      "source": "fao",
      "origins": [
       "Famine Early Warning Systems Network (FEWS NET)"
      ],
-     "date": "2026-10-27",
+     "date": "2026-11-24",
      "currency": "HTG",
-     "price": 390.7777105659604,
+     "price": 393.4917346269482,
      "low": 165.34669663865816,
      "high": 643.0149313725595,
-     "prices": 55,
+     "prices": 44,
      "varieties": [
       "Rice",
       "Rice (imported)"
      ],
-     "impliedRate": 130.92885375494072,
+     "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.980533220699873,
+     "usd": 3.000089468031017,
      "series": 11
     },
     "unusual": false,
@@ -442,19 +443,19 @@
       "origins": [
        "Famine Early Warning Systems Network (FEWS NET)"
       ],
-      "date": "2026-10-27",
+      "date": "2026-11-24",
       "currency": "HTG",
-      "price": 390.7777105659604,
+      "price": 393.4917346269482,
       "low": 165.34669663865816,
       "high": 643.0149313725595,
-      "prices": 55,
+      "prices": 44,
       "varieties": [
        "Rice",
        "Rice (imported)"
       ],
-      "impliedRate": 130.92885375494072,
+      "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.980533220699873,
+      "usd": 3.000089468031017,
       "series": 11
      },
      {
@@ -1339,71 +1340,6 @@
     ]
    },
    {
-    "iso3": "CAF",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "WFP"
-     ],
-     "date": "2026-10-01",
-     "currency": "XAF",
-     "price": 1025,
-     "low": 1025,
-     "high": 1025,
-     "prices": 1,
-     "varieties": [
-      "Rice"
-     ],
-     "impliedRate": 585.7142857142857,
-     "unchangedSince": null,
-     "usd": 1.769376834110133,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-10-01",
-      "currency": "XAF",
-      "price": 1025,
-      "low": 1025,
-      "high": 1025,
-      "prices": 1,
-      "varieties": [
-       "Rice"
-      ],
-      "impliedRate": 585.7142857142857,
-      "unchangedSince": null,
-      "usd": 1.769376834110133,
-      "series": 1
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-15",
-      "currency": "XAF",
-      "price": 848.5151515151515,
-      "low": 150,
-      "high": 3000,
-      "prices": 33,
-      "varieties": [
-       "Rice"
-      ],
-      "impliedRate": 595.2380952380952,
-      "unchangedSince": null,
-      "usd": 1.4312717622210909,
-      "series": 33
-     }
-    ]
-   },
-   {
     "iso3": "TUR",
     "verdict": "single-source",
     "spread": null,
@@ -1849,6 +1785,74 @@
     ]
    },
    {
+    "iso3": "COD",
+    "verdict": "agrees",
+    "spread": 1.1699223815579516,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "Famine Early Warning Systems Network (FEWS NET)"
+     ],
+     "date": "2026-11-25",
+     "currency": "CDF",
+     "price": 3552.874166666667,
+     "low": 3055.56,
+     "high": 4081.63,
+     "prices": 12,
+     "varieties": [
+      "Rice (milled)",
+      "Rice (imported)"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.5519749467804735,
+     "series": 3
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "Famine Early Warning Systems Network (FEWS NET)"
+      ],
+      "date": "2026-11-25",
+      "currency": "CDF",
+      "price": 3552.874166666667,
+      "low": 3055.56,
+      "high": 4081.63,
+      "prices": 12,
+      "varieties": [
+       "Rice (milled)",
+       "Rice (imported)"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.5519749467804735,
+      "series": 3
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-09-15",
+      "currency": "CDF",
+      "price": 3035.05519379845,
+      "low": 1296,
+      "high": 5280,
+      "prices": 129,
+      "varieties": [
+       "Rice (local)",
+       "Rice (imported)"
+      ],
+      "impliedRate": 2311.6019417475727,
+      "unchangedSince": null,
+      "usd": 1.3265623183597477,
+      "series": 129
+     }
+    ]
+   },
+   {
     "iso3": "RUS",
     "verdict": "single-source",
     "spread": null,
@@ -2057,70 +2061,67 @@
     ]
    },
    {
-    "iso3": "COD",
-    "verdict": "agrees",
-    "spread": 1.1119801485553198,
+    "iso3": "CAF",
+    "verdict": "single-source",
+    "spread": null,
     "headline": {
      "source": "fao",
      "origins": [
-      "Famine Early Warning Systems Network (FEWS NET)"
+      "WFP"
      ],
-     "date": "2026-10-28",
-     "currency": "CDF",
-     "price": 3383.226000000001,
-     "low": 2283.61,
-     "high": 4081.63,
-     "prices": 25,
+     "date": "2026-11-01",
+     "currency": "XAF",
+     "price": 855.5,
+     "low": 855.5,
+     "high": 855.5,
+     "prices": 1,
      "varieties": [
-      "Rice (milled)",
-      "Rice (imported)"
+      "Rice"
      ],
-     "impliedRate": 2314.8181818181815,
+     "impliedRate": 594.0972222222223,
      "unchangedSince": null,
-     "usd": 1.4751109638375617,
-     "series": 5
+     "usd": 1.4575595461205573,
+     "series": 1
     },
     "unusual": false,
     "sources": [
      {
       "source": "fao",
       "origins": [
-       "Famine Early Warning Systems Network (FEWS NET)"
+       "WFP"
       ],
-      "date": "2026-10-28",
-      "currency": "CDF",
-      "price": 3383.226000000001,
-      "low": 2283.61,
-      "high": 4081.63,
-      "prices": 25,
+      "date": "2026-11-01",
+      "currency": "XAF",
+      "price": 855.5,
+      "low": 855.5,
+      "high": 855.5,
+      "prices": 1,
       "varieties": [
-       "Rice (milled)",
-       "Rice (imported)"
+       "Rice"
       ],
-      "impliedRate": 2314.8181818181815,
+      "impliedRate": 594.0972222222223,
       "unchangedSince": null,
-      "usd": 1.4751109638375617,
-      "series": 5
+      "usd": 1.4575595461205573,
+      "series": 1
      },
      {
       "source": "wfp",
       "origins": [
        "WFP"
       ],
-      "date": "2026-09-15",
-      "currency": "CDF",
-      "price": 3035.05519379845,
-      "low": 1296,
-      "high": 5280,
-      "prices": 129,
+      "date": "2026-11-15",
+      "currency": "XAF",
+      "price": 848.5151515151515,
+      "low": 150,
+      "high": 3000,
+      "prices": 33,
       "varieties": [
-       "Rice (local)",
-       "Rice (imported)"
+       "Rice"
       ],
-      "impliedRate": 2311.6019417475727,
+      "impliedRate": 595.2380952380952,
       "unchangedSince": null,
-      "usd": 1.3265623183597477,
-      "series": 129
+      "usd": 1.4312717622210909,
+      "series": 33
      }
     ]
    },
@@ -3944,6 +3945,74 @@
     ]
    },
    {
+    "iso3": "NGA",
+    "verdict": "agrees",
+    "spread": 1.1587023645729941,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "Famine Early Warning Systems Network (FEWS NET)"
+     ],
+     "date": "2026-11-25",
+     "currency": "NGN",
+     "price": 1204.2,
+     "low": 928.2,
+     "high": 1964.3,
+     "prices": 28,
+     "varieties": [
+      "Rice (milled)",
+      "Rice (imported)"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 0.8708606637401738,
+     "series": 7
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "Famine Early Warning Systems Network (FEWS NET)"
+      ],
+      "date": "2026-11-25",
+      "currency": "NGN",
+      "price": 1204.2,
+      "low": 928.2,
+      "high": 1964.3,
+      "prices": 28,
+      "varieties": [
+       "Rice (milled)",
+       "Rice (imported)"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 0.8708606637401738,
+      "series": 7
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-11-15",
+      "currency": "NGN",
+      "price": 1364.3915343915342,
+      "low": 1037.037037037037,
+      "high": 2142.857142857143,
+      "prices": 25,
+      "varieties": [
+       "Rice (imported)",
+       "Rice (local)"
+      ],
+      "impliedRate": 1346.153846153846,
+      "unchangedSince": null,
+      "usd": 1.0090683102893465,
+      "series": 25
+     }
+    ]
+   },
+   {
     "iso3": "RWA",
     "verdict": "single-source",
     "spread": null,
@@ -4008,74 +4077,6 @@
       "unchangedSince": null,
       "usd": 0.918146724349065,
       "series": 33
-     }
-    ]
-   },
-   {
-    "iso3": "NGA",
-    "verdict": "agrees",
-    "spread": 1.1642615495139113,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "Famine Early Warning Systems Network (FEWS NET)"
-     ],
-     "date": "2026-10-28",
-     "currency": "NGN",
-     "price": 1170.2822857142855,
-     "low": 896.1,
-     "high": 1928.6,
-     "prices": 35,
-     "varieties": [
-      "Rice (milled)",
-      "Rice (imported)"
-     ],
-     "impliedRate": 1332.054794520548,
-     "unchangedSince": null,
-     "usd": 0.866702426710425,
-     "series": 7
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "Famine Early Warning Systems Network (FEWS NET)"
-      ],
-      "date": "2026-10-28",
-      "currency": "NGN",
-      "price": 1170.2822857142855,
-      "low": 896.1,
-      "high": 1928.6,
-      "prices": 35,
-      "varieties": [
-       "Rice (milled)",
-       "Rice (imported)"
-      ],
-      "impliedRate": 1332.054794520548,
-      "unchangedSince": null,
-      "usd": 0.866702426710425,
-      "series": 7
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-15",
-      "currency": "NGN",
-      "price": 1364.3915343915342,
-      "low": 1037.037037037037,
-      "high": 2142.857142857143,
-      "prices": 25,
-      "varieties": [
-       "Rice (imported)",
-       "Rice (local)"
-      ],
-      "impliedRate": 1346.153846153846,
-      "unchangedSince": null,
-      "usd": 1.0090683102893465,
-      "series": 25
      }
     ]
    },
@@ -4887,73 +4888,6 @@
     ]
    },
    {
-    "iso3": "EGY",
-    "verdict": "agrees",
-    "spread": 1.1828843370458826,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "Central Agency for Public Mobilization and Statistics (CAPMAS)"
-     ],
-     "date": "2026-10-01",
-     "currency": "EGP",
-     "price": 34.39,
-     "low": 29.71,
-     "high": 39.07,
-     "prices": 2,
-     "varieties": [
-      "Rice (packaged)",
-      "Rice (unpackaged)"
-     ],
-     "impliedRate": 53.76936488169365,
-     "unchangedSince": null,
-     "usd": 0.6604317099400829,
-     "series": 2
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "Central Agency for Public Mobilization and Statistics (CAPMAS)"
-      ],
-      "date": "2026-10-01",
-      "currency": "EGP",
-      "price": 34.39,
-      "low": 29.71,
-      "high": 39.07,
-      "prices": 2,
-      "varieties": [
-       "Rice (packaged)",
-       "Rice (unpackaged)"
-      ],
-      "impliedRate": 53.76936488169365,
-      "unchangedSince": null,
-      "usd": 0.6604317099400829,
-      "series": 2
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-10-15",
-      "currency": "EGP",
-      "price": 29.7,
-      "low": 29.7,
-      "high": 29.7,
-      "prices": 1,
-      "varieties": [
-       "Rice"
-      ],
-      "impliedRate": 53.03571428571428,
-      "unchangedSince": null,
-      "usd": 0.5583231506720556,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "SEN",
     "verdict": "single-source",
     "spread": null,
@@ -5019,6 +4953,73 @@
       "unchangedSince": null,
       "usd": 0.6979896772638725,
       "series": 85
+     }
+    ]
+   },
+   {
+    "iso3": "EGY",
+    "verdict": "agrees",
+    "spread": 1.110386118093127,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "Central Agency for Public Mobilization and Statistics (CAPMAS)"
+     ],
+     "date": "2026-11-01",
+     "currency": "EGP",
+     "price": 34.71,
+     "low": 29.93,
+     "high": 39.49,
+     "prices": 2,
+     "varieties": [
+      "Rice (packaged)",
+      "Rice (unpackaged)"
+     ],
+     "impliedRate": 54.25703611457036,
+     "unchangedSince": null,
+     "usd": 0.6199542759162678,
+     "series": 2
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "Central Agency for Public Mobilization and Statistics (CAPMAS)"
+      ],
+      "date": "2026-11-01",
+      "currency": "EGP",
+      "price": 34.71,
+      "low": 29.93,
+      "high": 39.49,
+      "prices": 2,
+      "varieties": [
+       "Rice (packaged)",
+       "Rice (unpackaged)"
+      ],
+      "impliedRate": 54.25703611457036,
+      "unchangedSince": null,
+      "usd": 0.6199542759162678,
+      "series": 2
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-10-15",
+      "currency": "EGP",
+      "price": 29.7,
+      "low": 29.7,
+      "high": 29.7,
+      "prices": 1,
+      "varieties": [
+       "Rice"
+      ],
+      "impliedRate": 53.03571428571428,
+      "unchangedSince": null,
+      "usd": 0.5583231506720556,
+      "series": 1
      }
     ]
    },
@@ -5321,7 +5322,7 @@
      "origins": [
       "Institut National de la Statistique"
      ],
-     "date": "2026-07-01",
+     "date": "2026-10-01",
      "currency": "TND",
      "price": 1.45,
      "low": 1.45,
@@ -5330,9 +5331,9 @@
      "varieties": [
       "Rice"
      ],
-     "impliedRate": 2.9591836734693877,
-     "unchangedSince": null,
-     "usd": 0.4911591355599214,
+     "impliedRate": 3.0208333333333335,
+     "unchangedSince": "2026-07-01",
+     "usd": 0.4866098395865494,
      "series": 1
     },
     "unusual": false,
@@ -5342,7 +5343,7 @@
       "origins": [
        "Institut National de la Statistique"
       ],
-      "date": "2026-07-01",
+      "date": "2026-10-01",
       "currency": "TND",
       "price": 1.45,
       "low": 1.45,
@@ -5351,9 +5352,9 @@
       "varieties": [
        "Rice"
       ],
-      "impliedRate": 2.9591836734693877,
-      "unchangedSince": null,
-      "usd": 0.4911591355599214,
+      "impliedRate": 3.0208333333333335,
+      "unchangedSince": "2026-07-01",
+      "usd": 0.4866098395865494,
       "series": 1
      }
     ]
@@ -6098,71 +6099,6 @@
     ]
    },
    {
-    "iso3": "HTI",
-    "verdict": "agrees",
-    "spread": 1.0107021447896944,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "Famine Early Warning Systems Network (FEWS NET)"
-     ],
-     "date": "2026-10-27",
-     "currency": "HTG",
-     "price": 183.5195233895921,
-     "low": 128.60298627451192,
-     "high": 275.57782773109693,
-     "prices": 30,
-     "varieties": [
-      "Wheat (flour, imported)"
-     ],
-     "impliedRate": 131.00436681222706,
-     "unchangedSince": null,
-     "usd": 1.399737040573504,
-     "series": 6
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "Famine Early Warning Systems Network (FEWS NET)"
-      ],
-      "date": "2026-10-27",
-      "currency": "HTG",
-      "price": 183.5195233895921,
-      "low": 128.60298627451192,
-      "high": 275.57782773109693,
-      "prices": 30,
-      "varieties": [
-       "Wheat (flour, imported)"
-      ],
-      "impliedRate": 131.00436681222706,
-      "unchangedSince": null,
-      "usd": 1.399737040573504,
-      "series": 6
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-08-15",
-      "currency": "HTG",
-      "price": 181.04999999999998,
-      "low": 125,
-      "high": 306.3,
-      "prices": 18,
-      "varieties": [
-       "Wheat flour"
-      ],
-      "impliedRate": 130.68857838467238,
-      "unchangedSince": null,
-      "usd": 1.3849154746423926,
-      "series": 18
-     }
-    ]
-   },
-   {
     "iso3": "TCD",
     "verdict": "single-source",
     "spread": null,
@@ -6205,6 +6141,71 @@
       "unchangedSince": null,
       "usd": 1.3966385000569022,
       "series": 60
+     }
+    ]
+   },
+   {
+    "iso3": "HTI",
+    "verdict": "agrees",
+    "spread": 1.002077258573054,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "Famine Early Warning Systems Network (FEWS NET)"
+     ],
+     "date": "2026-11-24",
+     "currency": "HTG",
+     "price": 181.26897112978818,
+     "low": 128.60298627451192,
+     "high": 275.57782773109693,
+     "prices": 24,
+     "varieties": [
+      "Wheat (flour, imported)"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.3820446106266253,
+     "series": 6
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "Famine Early Warning Systems Network (FEWS NET)"
+      ],
+      "date": "2026-11-24",
+      "currency": "HTG",
+      "price": 181.26897112978818,
+      "low": 128.60298627451192,
+      "high": 275.57782773109693,
+      "prices": 24,
+      "varieties": [
+       "Wheat (flour, imported)"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.3820446106266253,
+      "series": 6
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-08-15",
+      "currency": "HTG",
+      "price": 181.04999999999998,
+      "low": 125,
+      "high": 306.3,
+      "prices": 18,
+      "varieties": [
+       "Wheat flour"
+      ],
+      "impliedRate": 130.68857838467238,
+      "unchangedSince": null,
+      "usd": 1.3849154746423926,
+      "series": 18
      }
     ]
    },
@@ -7291,7 +7292,7 @@
       "origins": [
        "UK Office for National Statistics"
       ],
-      "date": "2026-10-01",
+      "date": "2026-11-01",
       "currency": "GBP",
       "price": 0.66,
       "low": 0.66,
@@ -7300,9 +7301,9 @@
       "varieties": [
        "Wheat (flour, self-raising)"
       ],
-      "impliedRate": 0.75,
+      "impliedRate": 0.7557251908396946,
       "unchangedSince": null,
-      "usd": 0.8748790413446627,
+      "usd": 0.88339222614841,
       "series": 1
      }
     ]
@@ -7979,24 +7980,24 @@
    {
     "iso3": "KEN",
     "verdict": "agrees",
-    "spread": 1.1201710604383965,
+    "spread": 1.1131879821060349,
     "headline": {
      "source": "knbs",
      "origins": [
       "Kenya National Bureau of Statistics (KNBS)"
      ],
-     "date": "2026-11-01",
+     "date": "2026-12-01",
      "currency": "KES",
-     "price": 93.61,
-     "low": 93.61,
-     "high": 93.61,
+     "price": 94.415,
+     "low": 94.415,
+     "high": 94.415,
      "prices": 1,
      "varieties": [
       "Wheat Flour-White"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.7214087546239212,
+     "usd": 0.7259341842226665,
      "series": 1
     },
     "unusual": false,
@@ -8006,18 +8007,18 @@
       "origins": [
        "Kenya National Bureau of Statistics (KNBS)"
       ],
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "currency": "KES",
-      "price": 93.61,
-      "low": 93.61,
-      "high": 93.61,
+      "price": 94.415,
+      "low": 94.415,
+      "high": 94.415,
       "prices": 1,
       "varieties": [
        "Wheat Flour-White"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.7214087546239212,
+      "usd": 0.7259341842226665,
       "series": 1
      },
      {
@@ -9002,71 +9003,6 @@
     ]
    },
    {
-    "iso3": "EGY",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "Central Agency for Public Mobilization and Statistics (CAPMAS)"
-     ],
-     "date": "2026-10-01",
-     "currency": "EGP",
-     "price": 24.18,
-     "low": 24.18,
-     "high": 24.18,
-     "prices": 1,
-     "varieties": [
-      "Wheat (flour)"
-     ],
-     "impliedRate": 53.733333333333334,
-     "unchangedSince": null,
-     "usd": 0.46435704409279455,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "Central Agency for Public Mobilization and Statistics (CAPMAS)"
-      ],
-      "date": "2026-10-01",
-      "currency": "EGP",
-      "price": 24.18,
-      "low": 24.18,
-      "high": 24.18,
-      "prices": 1,
-      "varieties": [
-       "Wheat (flour)"
-      ],
-      "impliedRate": 53.733333333333334,
-      "unchangedSince": null,
-      "usd": 0.46435704409279455,
-      "series": 1
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-10-15",
-      "currency": "EGP",
-      "price": 24.2,
-      "low": 24.2,
-      "high": 24.2,
-      "prices": 1,
-      "varieties": [
-       "Wheat flour (unpacked, 72%)"
-      ],
-      "impliedRate": 53.77777777777777,
-      "unchangedSince": null,
-      "usd": 0.45492997462167495,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "BGD",
     "verdict": "single-source",
     "spread": null,
@@ -9130,6 +9066,71 @@
       "unchangedSince": null,
       "usd": 0.47936202612807577,
       "series": 90
+     }
+    ]
+   },
+   {
+    "iso3": "EGY",
+    "verdict": "agrees",
+    "spread": 1.003175242974334,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "Central Agency for Public Mobilization and Statistics (CAPMAS)"
+     ],
+     "date": "2026-11-01",
+     "currency": "EGP",
+     "price": 25.39,
+     "low": 25.39,
+     "high": 25.39,
+     "prices": 1,
+     "varieties": [
+      "Wheat (flour)"
+     ],
+     "impliedRate": 54.02127659574469,
+     "unchangedSince": null,
+     "usd": 0.453490033578624,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "Central Agency for Public Mobilization and Statistics (CAPMAS)"
+      ],
+      "date": "2026-11-01",
+      "currency": "EGP",
+      "price": 25.39,
+      "low": 25.39,
+      "high": 25.39,
+      "prices": 1,
+      "varieties": [
+       "Wheat (flour)"
+      ],
+      "impliedRate": 54.02127659574469,
+      "unchangedSince": null,
+      "usd": 0.453490033578624,
+      "series": 1
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-10-15",
+      "currency": "EGP",
+      "price": 24.2,
+      "low": 24.2,
+      "high": 24.2,
+      "prices": 1,
+      "varieties": [
+       "Wheat flour (unpacked, 72%)"
+      ],
+      "impliedRate": 53.77777777777777,
+      "unchangedSince": null,
+      "usd": 0.45492997462167495,
+      "series": 1
      }
     ]
    },
@@ -9719,71 +9720,6 @@
     ]
    },
    {
-    "iso3": "COD",
-    "verdict": "disputed",
-    "spread": 1.605660449313861,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "Famine Early Warning Systems Network (FEWS NET)"
-     ],
-     "date": "2026-10-28",
-     "currency": "CDF",
-     "price": 2241.5815000000002,
-     "low": 1142.86,
-     "high": 4222.65,
-     "prices": 20,
-     "varieties": [
-      "Maize (white)"
-     ],
-     "impliedRate": 2308.90875347974,
-     "unchangedSince": null,
-     "usd": 0.9773457188451042,
-     "series": 4
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "Famine Early Warning Systems Network (FEWS NET)"
-      ],
-      "date": "2026-10-28",
-      "currency": "CDF",
-      "price": 2241.5815000000002,
-      "low": 1142.86,
-      "high": 4222.65,
-      "prices": 20,
-      "varieties": [
-       "Maize (white)"
-      ],
-      "impliedRate": 2308.90875347974,
-      "unchangedSince": null,
-      "usd": 0.9773457188451042,
-      "series": 4
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-09-15",
-      "currency": "CDF",
-      "price": 1392.6226086956522,
-      "low": 363.64,
-      "high": 3333.33,
-      "prices": 23,
-      "varieties": [
-       "Maize"
-      ],
-      "impliedRate": 2304.525925925926,
-      "unchangedSince": null,
-      "usd": 0.6086876707106714,
-      "series": 23
-     }
-    ]
-   },
-   {
     "iso3": "GIN",
     "verdict": "single-source",
     "spread": null,
@@ -10248,6 +10184,71 @@
     ]
    },
    {
+    "iso3": "COD",
+    "verdict": "agrees",
+    "spread": 1.202082462471954,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "Famine Early Warning Systems Network (FEWS NET)"
+     ],
+     "date": "2026-11-25",
+     "currency": "CDF",
+     "price": 1675.0349999999999,
+     "low": 1224.49,
+     "high": 2800,
+     "prices": 12,
+     "varieties": [
+      "Maize (white)"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 0.7316927740842017,
+     "series": 3
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "Famine Early Warning Systems Network (FEWS NET)"
+      ],
+      "date": "2026-11-25",
+      "currency": "CDF",
+      "price": 1675.0349999999999,
+      "low": 1224.49,
+      "high": 2800,
+      "prices": 12,
+      "varieties": [
+       "Maize (white)"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 0.7316927740842017,
+      "series": 3
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-09-15",
+      "currency": "CDF",
+      "price": 1392.6226086956522,
+      "low": 363.64,
+      "high": 3333.33,
+      "prices": 23,
+      "varieties": [
+       "Maize"
+      ],
+      "impliedRate": 2304.525925925926,
+      "unchangedSince": null,
+      "usd": 0.6086876707106714,
+      "series": 23
+     }
+    ]
+   },
+   {
     "iso3": "BLZ",
     "verdict": "single-source",
     "spread": null,
@@ -10480,18 +10481,18 @@
      "origins": [
       "Kenya National Bureau of Statistics (KNBS)"
      ],
-     "date": "2026-11-01",
+     "date": "2026-12-01",
      "currency": "KES",
-     "price": 72.97,
-     "low": 72.97,
-     "high": 72.97,
+     "price": 73.44,
+     "low": 73.44,
+     "high": 73.44,
      "prices": 1,
      "varieties": [
       "Maize Grain - Loose"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.562345869297164,
+     "usd": 0.5646624634783945,
      "series": 1
     },
     "unusual": false,
@@ -10501,18 +10502,18 @@
       "origins": [
        "Kenya National Bureau of Statistics (KNBS)"
       ],
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "currency": "KES",
-      "price": 72.97,
-      "low": 72.97,
-      "high": 72.97,
+      "price": 73.44,
+      "low": 73.44,
+      "high": 73.44,
       "prices": 1,
       "varieties": [
        "Maize Grain - Loose"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.562345869297164,
+      "usd": 0.5646624634783945,
       "series": 1
      },
      {
@@ -11263,6 +11264,52 @@
     ]
    },
    {
+    "iso3": "NGA",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "Famine Early Warning Systems Network (FEWS NET)"
+     ],
+     "date": "2026-11-25",
+     "currency": "NGN",
+     "price": 458.31875,
+     "low": 374.5,
+     "high": 562.5,
+     "prices": 16,
+     "varieties": [
+      "Maize (white)"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 0.3314497349523059,
+     "series": 4
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "Famine Early Warning Systems Network (FEWS NET)"
+      ],
+      "date": "2026-11-25",
+      "currency": "NGN",
+      "price": 458.31875,
+      "low": 374.5,
+      "high": 562.5,
+      "prices": 16,
+      "varieties": [
+       "Maize (white)"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 0.3314497349523059,
+      "series": 4
+     }
+    ]
+   },
+   {
     "iso3": "BFA",
     "verdict": "single-source",
     "spread": null,
@@ -11305,71 +11352,6 @@
       "unchangedSince": null,
       "usd": 0.32701971926720597,
       "series": 54
-     }
-    ]
-   },
-   {
-    "iso3": "CAF",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "WFP"
-     ],
-     "date": "2026-10-01",
-     "currency": "XAF",
-     "price": 188.31,
-     "low": 188.31,
-     "high": 188.31,
-     "prices": 1,
-     "varieties": [
-      "Maize"
-     ],
-     "impliedRate": 588.46875,
-     "unchangedSince": null,
-     "usd": 0.3250647332988089,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-10-01",
-      "currency": "XAF",
-      "price": 188.31,
-      "low": 188.31,
-      "high": 188.31,
-      "prices": 1,
-      "varieties": [
-       "Maize"
-      ],
-      "impliedRate": 588.46875,
-      "unchangedSince": null,
-      "usd": 0.3250647332988089,
-      "series": 1
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-15",
-      "currency": "XAF",
-      "price": 171.75,
-      "low": 81,
-      "high": 432,
-      "prices": 32,
-      "varieties": [
-       "Maize"
-      ],
-      "impliedRate": 593.9338235294117,
-      "unchangedSince": null,
-      "usd": 0.2897071722555833,
-      "series": 32
      }
     ]
    },
@@ -11439,48 +11421,67 @@
     ]
    },
    {
-    "iso3": "NGA",
+    "iso3": "CAF",
     "verdict": "single-source",
     "spread": null,
     "headline": {
      "source": "fao",
      "origins": [
-      "Famine Early Warning Systems Network (FEWS NET)"
+      "WFP"
      ],
-     "date": "2026-10-28",
-     "currency": "NGN",
-     "price": 420.1880000000001,
-     "low": 374.5,
-     "high": 487.5,
-     "prices": 20,
+     "date": "2026-11-01",
+     "currency": "XAF",
+     "price": 171.84,
+     "low": 171.84,
+     "high": 171.84,
+     "prices": 1,
      "varieties": [
-      "Maize (white)"
+      "Maize"
      ],
-     "impliedRate": 1325.7575757575758,
+     "impliedRate": 592.551724137931,
      "unchangedSince": null,
-     "usd": 0.3111881327438217,
-     "series": 4
+     "usd": 0.2927726854533683,
+     "series": 1
     },
     "unusual": false,
     "sources": [
      {
       "source": "fao",
       "origins": [
-       "Famine Early Warning Systems Network (FEWS NET)"
+       "WFP"
       ],
-      "date": "2026-10-28",
-      "currency": "NGN",
-      "price": 420.1880000000001,
-      "low": 374.5,
-      "high": 487.5,
-      "prices": 20,
+      "date": "2026-11-01",
+      "currency": "XAF",
+      "price": 171.84,
+      "low": 171.84,
+      "high": 171.84,
+      "prices": 1,
       "varieties": [
-       "Maize (white)"
+       "Maize"
       ],
-      "impliedRate": 1325.7575757575758,
+      "impliedRate": 592.551724137931,
       "unchangedSince": null,
-      "usd": 0.3111881327438217,
-      "series": 4
+      "usd": 0.2927726854533683,
+      "series": 1
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-11-15",
+      "currency": "XAF",
+      "price": 171.75,
+      "low": 81,
+      "high": 432,
+      "prices": 32,
+      "varieties": [
+       "Maize"
+      ],
+      "impliedRate": 593.9338235294117,
+      "unchangedSince": null,
+      "usd": 0.2897071722555833,
+      "series": 32
      }
     ]
    },
@@ -12621,52 +12622,6 @@
     ]
    },
    {
-    "iso3": "ESP",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "mapa-es",
-     "origins": [
-      "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
-     ],
-     "date": "2026-10-01",
-     "currency": "EUR",
-     "price": 1.2258236119304133,
-     "low": 1.2258236119304133,
-     "high": 1.2258236119304133,
-     "prices": 1,
-     "varieties": [
-      "Sugar"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.3880443557918012,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "mapa-es",
-      "origins": [
-       "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
-      ],
-      "date": "2026-10-01",
-      "currency": "EUR",
-      "price": 1.2258236119304133,
-      "low": 1.2258236119304133,
-      "high": 1.2258236119304133,
-      "prices": 1,
-      "varieties": [
-       "Sugar"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.3880443557918012,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "MNG",
     "verdict": "single-source",
     "spread": null,
@@ -12715,24 +12670,24 @@
    {
     "iso3": "KEN",
     "verdict": "agrees",
-    "spread": 1.0649270582765662,
+    "spread": 1.0453656345242928,
     "headline": {
      "source": "knbs",
      "origins": [
       "Kenya National Bureau of Statistics (KNBS)"
      ],
-     "date": "2026-11-01",
+     "date": "2026-12-01",
      "currency": "KES",
-     "price": 162.74,
-     "low": 162.74,
-     "high": 162.74,
+     "price": 160.12,
+     "low": 160.12,
+     "high": 160.12,
      "prices": 1,
      "varieties": [
       "Sugar"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.2541615289765722,
+     "usd": 1.2311240965708135,
      "series": 1
     },
     "unusual": false,
@@ -12742,18 +12697,18 @@
       "origins": [
        "Kenya National Bureau of Statistics (KNBS)"
       ],
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "currency": "KES",
-      "price": 162.74,
-      "low": 162.74,
-      "high": 162.74,
+      "price": 160.12,
+      "low": 160.12,
+      "high": 160.12,
       "prices": 1,
       "varieties": [
        "Sugar"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.2541615289765722,
+      "usd": 1.2311240965708135,
       "series": 1
      },
      {
@@ -14577,52 +14532,6 @@
     ]
    },
    {
-    "iso3": "EGY",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "Central Agency for Public Mobilization and Statistics (CAPMAS)"
-     ],
-     "date": "2026-10-01",
-     "currency": "EGP",
-     "price": 39.97,
-     "low": 39.97,
-     "high": 39.97,
-     "prices": 1,
-     "varieties": [
-      "Sugar"
-     ],
-     "impliedRate": 54.013513513513516,
-     "unchangedSince": null,
-     "usd": 0.7675910278076509,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "Central Agency for Public Mobilization and Statistics (CAPMAS)"
-      ],
-      "date": "2026-10-01",
-      "currency": "EGP",
-      "price": 39.97,
-      "low": 39.97,
-      "high": 39.97,
-      "prices": 1,
-      "varieties": [
-       "Sugar"
-      ],
-      "impliedRate": 54.013513513513516,
-      "unchangedSince": null,
-      "usd": 0.7675910278076509,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "IRN",
     "verdict": "single-source",
     "spread": null,
@@ -14683,6 +14592,52 @@
       "impliedRate": 2022471.9101123596,
       "unchangedSince": null,
       "usd": 0.892002307312635,
+      "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "EGY",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "Central Agency for Public Mobilization and Statistics (CAPMAS)"
+     ],
+     "date": "2026-11-01",
+     "currency": "EGP",
+     "price": 39.72,
+     "low": 39.72,
+     "high": 39.72,
+     "prices": 1,
+     "varieties": [
+      "Sugar"
+     ],
+     "impliedRate": 54.41095890410959,
+     "unchangedSince": null,
+     "usd": 0.7094377366578553,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "Central Agency for Public Mobilization and Statistics (CAPMAS)"
+      ],
+      "date": "2026-11-01",
+      "currency": "EGP",
+      "price": 39.72,
+      "low": 39.72,
+      "high": 39.72,
+      "prices": 1,
+      "varieties": [
+       "Sugar"
+      ],
+      "impliedRate": 54.41095890410959,
+      "unchangedSince": null,
+      "usd": 0.7094377366578553,
       "series": 1
      }
     ]
@@ -15012,7 +14967,7 @@
      "origins": [
       "Institut National de la Statistique"
      ],
-     "date": "2026-07-01",
+     "date": "2026-10-01",
      "currency": "TND",
      "price": 1.4,
      "low": 1.4,
@@ -15022,8 +14977,8 @@
       "Sugar"
      ],
      "impliedRate": 2.978723404255319,
-     "unchangedSince": null,
-     "usd": 0.47422261364406204,
+     "unchangedSince": "2026-07-01",
+     "usd": 0.4698301899456339,
      "series": 1
     },
     "unusual": false,
@@ -15033,7 +14988,7 @@
       "origins": [
        "Institut National de la Statistique"
       ],
-      "date": "2026-07-01",
+      "date": "2026-10-01",
       "currency": "TND",
       "price": 1.4,
       "low": 1.4,
@@ -15043,8 +14998,8 @@
        "Sugar"
       ],
       "impliedRate": 2.978723404255319,
-      "unchangedSince": null,
-      "usd": 0.47422261364406204,
+      "unchangedSince": "2026-07-01",
+      "usd": 0.4698301899456339,
       "series": 1
      }
     ]
@@ -15661,25 +15616,25 @@
    {
     "iso3": "HTI",
     "verdict": "agrees",
-    "spread": 1.2735884330163616,
+    "spread": 1.2857877497757375,
     "headline": {
      "source": "fao",
      "origins": [
       "Famine Early Warning Systems Network (FEWS NET)"
      ],
-     "date": "2026-10-27",
+     "date": "2026-11-24",
      "currency": "HTG",
-     "price": 417.03410973830614,
+     "price": 421.1893159785228,
      "low": 396.2580785372226,
      "high": 447.7716287470616,
-     "prices": 12,
+     "prices": 8,
      "varieties": [
       "Vegetable oil (Alberto, imported)"
      ],
-     "impliedRate": 131.0043668122271,
+     "impliedRate": null,
      "unchangedSince": null,
-     "usd": 3.1807955894920763,
-     "series": 3
+     "usd": 3.211263464307127,
+     "series": 2
     },
     "unusual": false,
     "sources": [
@@ -15688,19 +15643,19 @@
       "origins": [
        "Famine Early Warning Systems Network (FEWS NET)"
       ],
-      "date": "2026-10-27",
+      "date": "2026-11-24",
       "currency": "HTG",
-      "price": 417.03410973830614,
+      "price": 421.1893159785228,
       "low": 396.2580785372226,
       "high": 447.7716287470616,
-      "prices": 12,
+      "prices": 8,
       "varieties": [
        "Vegetable oil (Alberto, imported)"
       ],
-      "impliedRate": 131.0043668122271,
+      "impliedRate": null,
       "unchangedSince": null,
-      "usd": 3.1807955894920763,
-      "series": 3
+      "usd": 3.211263464307127,
+      "series": 2
      },
      {
       "source": "wfp",
@@ -16195,90 +16150,6 @@
     ]
    },
    {
-    "iso3": "KEN",
-    "verdict": "disputed",
-    "spread": 2.040395833017966,
-    "headline": {
-     "source": "knbs",
-     "origins": [
-      "Kenya National Bureau of Statistics (KNBS)"
-     ],
-     "date": "2026-10-01",
-     "currency": "KES",
-     "price": 361.04,
-     "low": 361.04,
-     "high": 361.04,
-     "prices": 1,
-     "varieties": [
-      "Cooking Oil (Salad)"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 2.784298604148994,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "knbs",
-      "origins": [
-       "Kenya National Bureau of Statistics (KNBS)"
-      ],
-      "date": "2026-10-01",
-      "currency": "KES",
-      "price": 361.04,
-      "low": 361.04,
-      "high": 361.04,
-      "prices": 1,
-      "varieties": [
-       "Cooking Oil (Salad)"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 2.784298604148994,
-      "series": 1
-     },
-     {
-      "source": "fao",
-      "origins": [
-       "Famine Early Warning Systems Network (FEWS NET)"
-      ],
-      "date": "2026-11-01",
-      "currency": "KES",
-      "price": 600,
-      "low": 600,
-      "high": 600,
-      "prices": 1,
-      "varieties": [
-       "Vegetable oil (refined)"
-      ],
-      "impliedRate": 130.1518438177874,
-      "unchangedSince": null,
-      "usd": 4.623921085080148,
-      "series": 1
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-09-15",
-      "currency": "KES",
-      "price": 293.44871794871796,
-      "low": 187,
-      "high": 360,
-      "prices": 39,
-      "varieties": [
-       "Oil (vegetable, fortified)"
-      ],
-      "impliedRate": 129.86425339366517,
-      "unchangedSince": null,
-      "usd": 2.2661882612457944,
-      "series": 39
-     }
-    ]
-   },
-   {
     "iso3": "ZWE",
     "verdict": "single-source",
     "spread": null,
@@ -16321,6 +16192,90 @@
       "unchangedSince": null,
       "usd": 2.7781949241627872,
       "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "KEN",
+    "verdict": "disputed",
+    "spread": 2.040395833017966,
+    "headline": {
+     "source": "knbs",
+     "origins": [
+      "Kenya National Bureau of Statistics (KNBS)"
+     ],
+     "date": "2026-12-01",
+     "currency": "KES",
+     "price": 358.94,
+     "low": 358.94,
+     "high": 358.94,
+     "prices": 1,
+     "varieties": [
+      "Cooking Oil (Salad)"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 2.7598031677687223,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "knbs",
+      "origins": [
+       "Kenya National Bureau of Statistics (KNBS)"
+      ],
+      "date": "2026-12-01",
+      "currency": "KES",
+      "price": 358.94,
+      "low": 358.94,
+      "high": 358.94,
+      "prices": 1,
+      "varieties": [
+       "Cooking Oil (Salad)"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 2.7598031677687223,
+      "series": 1
+     },
+     {
+      "source": "fao",
+      "origins": [
+       "Famine Early Warning Systems Network (FEWS NET)"
+      ],
+      "date": "2026-11-01",
+      "currency": "KES",
+      "price": 600,
+      "low": 600,
+      "high": 600,
+      "prices": 1,
+      "varieties": [
+       "Vegetable oil (refined)"
+      ],
+      "impliedRate": 130.1518438177874,
+      "unchangedSince": null,
+      "usd": 4.623921085080148,
+      "series": 1
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-09-15",
+      "currency": "KES",
+      "price": 293.44871794871796,
+      "low": 187,
+      "high": 360,
+      "prices": 39,
+      "varieties": [
+       "Oil (vegetable, fortified)"
+      ],
+      "impliedRate": 129.86425339366517,
+      "unchangedSince": null,
+      "usd": 2.2661882612457944,
+      "series": 39
      }
     ]
    },
@@ -16704,7 +16659,7 @@
      "prices": 35,
      "varieties": [
       "Vegetable oil (refined, imported)",
-      "Palm Oil"
+      "Palm oil"
      ],
      "impliedRate": 2313.7235294117645,
      "unchangedSince": null,
@@ -16726,7 +16681,7 @@
       "prices": 35,
       "varieties": [
        "Vegetable oil (refined, imported)",
-       "Palm Oil"
+       "Palm oil"
       ],
       "impliedRate": 2313.7235294117645,
       "unchangedSince": null,
@@ -17330,52 +17285,6 @@
       "unchangedSince": null,
       "usd": 2.1047984640942055,
       "series": 46
-     }
-    ]
-   },
-   {
-    "iso3": "ESP",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "mapa-es",
-     "origins": [
-      "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
-     ],
-     "date": "2026-10-01",
-     "currency": "EUR",
-     "price": 1.8514701394755086,
-     "low": 1.8514701394755086,
-     "high": 1.8514701394755086,
-     "prices": 1,
-     "varieties": [
-      "Sunflower oil"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 2.0964865189445594,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "mapa-es",
-      "origins": [
-       "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
-      ],
-      "date": "2026-10-01",
-      "currency": "EUR",
-      "price": 1.8514701394755086,
-      "low": 1.8514701394755086,
-      "high": 1.8514701394755086,
-      "prices": 1,
-      "varieties": [
-       "Sunflower oil"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 2.0964865189445594,
-      "series": 1
      }
     ]
    },
@@ -18698,71 +18607,6 @@
     ]
    },
    {
-    "iso3": "CAF",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "WFP"
-     ],
-     "date": "2026-10-01",
-     "currency": "XAF",
-     "price": 889.84,
-     "low": 889.84,
-     "high": 889.84,
-     "prices": 1,
-     "varieties": [
-      "Palm Oil"
-     ],
-     "impliedRate": 585.421052631579,
-     "unchangedSince": null,
-     "usd": 1.5360607629898155,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-10-01",
-      "currency": "XAF",
-      "price": 889.84,
-      "low": 889.84,
-      "high": 889.84,
-      "prices": 1,
-      "varieties": [
-       "Palm Oil"
-      ],
-      "impliedRate": 585.421052631579,
-      "unchangedSince": null,
-      "usd": 1.5360607629898155,
-      "series": 1
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-11-15",
-      "currency": "XAF",
-      "price": 864.0625,
-      "low": 200,
-      "high": 1500,
-      "prices": 32,
-      "varieties": [
-       "Oil (palm)"
-      ],
-      "impliedRate": 595.2380952380952,
-      "unchangedSince": null,
-      "usd": 1.457496963767627,
-      "series": 32
-     }
-    ]
-   },
-   {
     "iso3": "KHM",
     "verdict": "single-source",
     "spread": null,
@@ -18809,26 +18653,26 @@
     ]
    },
    {
-    "iso3": "CMR",
+    "iso3": "CAF",
     "verdict": "single-source",
     "spread": null,
     "headline": {
      "source": "fao",
      "origins": [
-      "Famine Early Warning Systems Network (FEWS NET)"
+      "WFP"
      ],
-     "date": "2026-10-31",
+     "date": "2026-11-01",
      "currency": "XAF",
-     "price": 863.75,
-     "low": 863.75,
-     "high": 863.75,
+     "price": 855.65,
+     "low": 855.65,
+     "high": 855.65,
      "prices": 1,
      "varieties": [
       "Palm Oil"
      ],
-     "impliedRate": 585.1964769647697,
+     "impliedRate": 594.2013888888889,
      "unchangedSince": null,
-     "usd": 1.471339749595435,
+     "usd": 1.4578151088697309,
      "series": 1
     },
     "unusual": false,
@@ -18836,20 +18680,20 @@
      {
       "source": "fao",
       "origins": [
-       "Famine Early Warning Systems Network (FEWS NET)"
+       "WFP"
       ],
-      "date": "2026-10-31",
+      "date": "2026-11-01",
       "currency": "XAF",
-      "price": 863.75,
-      "low": 863.75,
-      "high": 863.75,
+      "price": 855.65,
+      "low": 855.65,
+      "high": 855.65,
       "prices": 1,
       "varieties": [
        "Palm Oil"
       ],
-      "impliedRate": 585.1964769647697,
+      "impliedRate": 594.2013888888889,
       "unchangedSince": null,
-      "usd": 1.471339749595435,
+      "usd": 1.4578151088697309,
       "series": 1
      },
      {
@@ -18857,21 +18701,19 @@
       "origins": [
        "WFP"
       ],
-      "date": "2026-09-15",
+      "date": "2026-11-15",
       "currency": "XAF",
-      "price": 1109.8148148148148,
-      "low": 707,
+      "price": 864.0625,
+      "low": 200,
       "high": 1500,
-      "prices": 27,
+      "prices": 32,
       "varieties": [
-       "Oil (palm)",
-       "Oil (vegetable, bulk)",
-       "Oil (vegetable, local)"
+       "Oil (palm)"
       ],
-      "impliedRate": 576.5258215962442,
+      "impliedRate": 595.2380952380952,
       "unchangedSince": null,
-      "usd": 1.9530740792883547,
-      "series": 27
+      "usd": 1.457496963767627,
+      "series": 32
      }
     ]
    },
@@ -19073,6 +18915,73 @@
       "unchangedSince": null,
       "usd": 1.4433333333333334,
       "series": 3
+     }
+    ]
+   },
+   {
+    "iso3": "CMR",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "Famine Early Warning Systems Network (FEWS NET)"
+     ],
+     "date": "2026-11-30",
+     "currency": "XAF",
+     "price": 850,
+     "low": 850,
+     "high": 850,
+     "prices": 1,
+     "varieties": [
+      "Palm oil"
+     ],
+     "impliedRate": 593.5754189944134,
+     "unchangedSince": null,
+     "usd": 1.4157228514323785,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "Famine Early Warning Systems Network (FEWS NET)"
+      ],
+      "date": "2026-11-30",
+      "currency": "XAF",
+      "price": 850,
+      "low": 850,
+      "high": 850,
+      "prices": 1,
+      "varieties": [
+       "Palm oil"
+      ],
+      "impliedRate": 593.5754189944134,
+      "unchangedSince": null,
+      "usd": 1.4157228514323785,
+      "series": 1
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-09-15",
+      "currency": "XAF",
+      "price": 1109.8148148148148,
+      "low": 707,
+      "high": 1500,
+      "prices": 27,
+      "varieties": [
+       "Oil (palm)",
+       "Oil (vegetable, bulk)",
+       "Oil (vegetable, local)"
+      ],
+      "impliedRate": 576.5258215962442,
+      "unchangedSince": null,
+      "usd": 1.9530740792883547,
+      "series": 27
      }
     ]
    },
@@ -19895,18 +19804,18 @@
       "origins": [
        "UK Office for National Statistics"
       ],
-      "date": "2026-10-01",
+      "date": "2026-11-01",
       "currency": "GBP",
-      "price": 1.0035211267605633,
-      "low": 1.0035211267605633,
-      "high": 1.0035211267605633,
+      "price": 1.02112676056338,
+      "low": 1.02112676056338,
+      "high": 1.02112676056338,
       "prices": 1,
       "varieties": [
        "Milk (semi-skimmed)"
       ],
-      "impliedRate": 0.7549668874172185,
+      "impliedRate": 0.7581699346405228,
       "unchangedSince": null,
-      "usd": 1.3302418202263593,
+      "usd": 1.366750669990604,
       "series": 1
      }
     ]
@@ -20301,52 +20210,6 @@
     ]
    },
    {
-    "iso3": "ESP",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "mapa-es",
-     "origins": [
-      "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
-     ],
-     "date": "2026-10-01",
-     "currency": "EUR",
-     "price": 0.983003448461152,
-     "low": 0.983003448461152,
-     "high": 0.983003448461152,
-     "prices": 1,
-     "varieties": [
-      "Liquid milk"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.1130903133866497,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "mapa-es",
-      "origins": [
-       "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
-      ],
-      "date": "2026-10-01",
-      "currency": "EUR",
-      "price": 0.983003448461152,
-      "low": 0.983003448461152,
-      "high": 0.983003448461152,
-      "prices": 1,
-      "varieties": [
-       "Liquid milk"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.1130903133866497,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "GMB",
     "verdict": "stale",
     "spread": null,
@@ -20485,6 +20348,90 @@
     ]
    },
    {
+    "iso3": "KEN",
+    "verdict": "agrees",
+    "spread": 1.2144493096044957,
+    "headline": {
+     "source": "knbs",
+     "origins": [
+      "Kenya National Bureau of Statistics (KNBS)"
+     ],
+     "date": "2026-12-01",
+     "currency": "KES",
+     "price": 142.82,
+     "low": 142.82,
+     "high": 142.82,
+     "prices": 1,
+     "varieties": [
+      "Fresh packeted cow milk"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.0981085652775642,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "knbs",
+      "origins": [
+       "Kenya National Bureau of Statistics (KNBS)"
+      ],
+      "date": "2026-12-01",
+      "currency": "KES",
+      "price": 142.82,
+      "low": 142.82,
+      "high": 142.82,
+      "prices": 1,
+      "varieties": [
+       "Fresh packeted cow milk"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.0981085652775642,
+      "series": 1
+     },
+     {
+      "source": "fao",
+      "origins": [
+       "Famine Early Warning Systems Network (FEWS NET)"
+      ],
+      "date": "2026-11-01",
+      "currency": "KES",
+      "price": 160,
+      "low": 160,
+      "high": 160,
+      "prices": 1,
+      "varieties": [
+       "Milk (pasteurised)"
+      ],
+      "impliedRate": 129.03225806451613,
+      "unchangedSince": null,
+      "usd": 1.2330456226880395,
+      "series": 1
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-09-15",
+      "currency": "KES",
+      "price": 172.6875,
+      "low": 100,
+      "high": 270,
+      "prices": 32,
+      "varieties": [
+       "Milk (cow, pasteurized)"
+      ],
+      "impliedRate": 129.87012987012986,
+      "unchangedSince": null,
+      "usd": 1.3335971889721212,
+      "series": 32
+     }
+    ]
+   },
+   {
     "iso3": "IRN",
     "verdict": "single-source",
     "spread": null,
@@ -20592,90 +20539,6 @@
       "unchangedSince": null,
       "usd": 1.0651056138711703,
       "series": 21
-     }
-    ]
-   },
-   {
-    "iso3": "KEN",
-    "verdict": "agrees",
-    "spread": 1.253967907543641,
-    "headline": {
-     "source": "knbs",
-     "origins": [
-      "Kenya National Bureau of Statistics (KNBS)"
-     ],
-     "date": "2026-11-01",
-     "currency": "KES",
-     "price": 138,
-     "low": 138,
-     "high": 138,
-     "prices": 1,
-     "varieties": [
-      "Fresh packeted cow milk"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.063501849568434,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "knbs",
-      "origins": [
-       "Kenya National Bureau of Statistics (KNBS)"
-      ],
-      "date": "2026-11-01",
-      "currency": "KES",
-      "price": 138,
-      "low": 138,
-      "high": 138,
-      "prices": 1,
-      "varieties": [
-       "Fresh packeted cow milk"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.063501849568434,
-      "series": 1
-     },
-     {
-      "source": "fao",
-      "origins": [
-       "Famine Early Warning Systems Network (FEWS NET)"
-      ],
-      "date": "2026-11-01",
-      "currency": "KES",
-      "price": 160,
-      "low": 160,
-      "high": 160,
-      "prices": 1,
-      "varieties": [
-       "Milk (pasteurised)"
-      ],
-      "impliedRate": 129.03225806451613,
-      "unchangedSince": null,
-      "usd": 1.2330456226880395,
-      "series": 1
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-09-15",
-      "currency": "KES",
-      "price": 172.6875,
-      "low": 100,
-      "high": 270,
-      "prices": 32,
-      "varieties": [
-       "Milk (cow, pasteurized)"
-      ],
-      "impliedRate": 129.87012987012986,
-      "unchangedSince": null,
-      "usd": 1.3335971889721212,
-      "series": 32
      }
     ]
    },
@@ -20820,7 +20683,7 @@
    {
     "iso3": "KGZ",
     "verdict": "agrees",
-    "spread": 1.1776079720664587,
+    "spread": 1.1776079720664585,
     "headline": {
      "source": "fao",
      "origins": [
@@ -20828,7 +20691,7 @@
      ],
      "date": "2026-11-30",
      "currency": "KGS",
-     "price": 74.87664230769231,
+     "price": 74.8766423076923,
      "low": 74.5411,
      "high": 75.2003,
      "prices": 26,
@@ -20837,7 +20700,7 @@
      ],
      "impliedRate": 87.51204819277109,
      "unchangedSince": null,
-     "usd": 0.8555375035156799,
+     "usd": 0.8555375035156798,
      "series": 1
     },
     "unusual": false,
@@ -20849,7 +20712,7 @@
       ],
       "date": "2026-11-30",
       "currency": "KGS",
-      "price": 74.87664230769231,
+      "price": 74.8766423076923,
       "low": 74.5411,
       "high": 75.2003,
       "prices": 26,
@@ -20858,7 +20721,7 @@
       ],
       "impliedRate": 87.51204819277109,
       "unchangedSince": null,
-      "usd": 0.8555375035156799,
+      "usd": 0.8555375035156798,
       "series": 1
      },
      {
@@ -21067,71 +20930,6 @@
     ]
    },
    {
-    "iso3": "EGY",
-    "verdict": "agrees",
-    "spread": 1.0088099543099203,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "Central Agency for Public Mobilization and Statistics (CAPMAS)"
-     ],
-     "date": "2026-10-01",
-     "currency": "EGP",
-     "price": 36.38,
-     "low": 36.38,
-     "high": 36.38,
-     "prices": 1,
-     "varieties": [
-      "Milk"
-     ],
-     "impliedRate": 53.5,
-     "unchangedSince": null,
-     "usd": 0.6986480258104164,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "Central Agency for Public Mobilization and Statistics (CAPMAS)"
-      ],
-      "date": "2026-10-01",
-      "currency": "EGP",
-      "price": 36.38,
-      "low": 36.38,
-      "high": 36.38,
-      "prices": 1,
-      "varieties": [
-       "Milk"
-      ],
-      "impliedRate": 53.5,
-      "unchangedSince": null,
-      "usd": 0.6986480258104164,
-      "series": 1
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-10-15",
-      "currency": "EGP",
-      "price": 37.492,
-      "low": 37.492,
-      "high": 37.492,
-      "prices": 1,
-      "varieties": [
-       "Milk (fresh)"
-      ],
-      "impliedRate": 53.52941176470588,
-      "unchangedSince": null,
-      "usd": 0.7048030829965222,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "BOL",
     "verdict": "single-source",
     "spread": null,
@@ -21238,6 +21036,71 @@
       "impliedRate": 11913.58208955224,
       "unchangedSince": null,
       "usd": 0.6750761163734778,
+      "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "EGY",
+    "verdict": "agrees",
+    "spread": 1.0693906506994386,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "Central Agency for Public Mobilization and Statistics (CAPMAS)"
+     ],
+     "date": "2026-11-01",
+     "currency": "EGP",
+     "price": 36.9,
+     "low": 36.9,
+     "high": 36.9,
+     "prices": 1,
+     "varieties": [
+      "Milk"
+     ],
+     "impliedRate": 54.264705882352935,
+     "unchangedSince": null,
+     "usd": 0.6590698006715725,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "Central Agency for Public Mobilization and Statistics (CAPMAS)"
+      ],
+      "date": "2026-11-01",
+      "currency": "EGP",
+      "price": 36.9,
+      "low": 36.9,
+      "high": 36.9,
+      "prices": 1,
+      "varieties": [
+       "Milk"
+      ],
+      "impliedRate": 54.264705882352935,
+      "unchangedSince": null,
+      "usd": 0.6590698006715725,
+      "series": 1
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-10-15",
+      "currency": "EGP",
+      "price": 37.492,
+      "low": 37.492,
+      "high": 37.492,
+      "prices": 1,
+      "varieties": [
+       "Milk (fresh)"
+      ],
+      "impliedRate": 53.52941176470588,
+      "unchangedSince": null,
+      "usd": 0.7048030829965222,
       "series": 1
      }
     ]
@@ -21381,7 +21244,7 @@
      "origins": [
       "Institut National de la Statistique"
      ],
-     "date": "2026-07-01",
+     "date": "2026-10-01",
      "currency": "TND",
      "price": 1.35,
      "low": 1.35,
@@ -21390,9 +21253,9 @@
      "varieties": [
       "Milk"
      ],
-     "impliedRate": 2.9347826086956523,
-     "unchangedSince": null,
-     "usd": 0.4572860917282027,
+     "impliedRate": 3,
+     "unchangedSince": "2026-07-01",
+     "usd": 0.4530505403047185,
      "series": 1
     },
     "unusual": false,
@@ -21402,7 +21265,7 @@
       "origins": [
        "Institut National de la Statistique"
       ],
-      "date": "2026-07-01",
+      "date": "2026-10-01",
       "currency": "TND",
       "price": 1.35,
       "low": 1.35,
@@ -21411,9 +21274,9 @@
       "varieties": [
        "Milk"
       ],
-      "impliedRate": 2.9347826086956523,
-      "unchangedSince": null,
-      "usd": 0.4572860917282027,
+      "impliedRate": 3,
+      "unchangedSince": "2026-07-01",
+      "usd": 0.4530505403047185,
       "series": 1
      }
     ]
@@ -23525,24 +23388,24 @@
    {
     "iso3": "EGY",
     "verdict": "agrees",
-    "spread": 1.0308532591237307,
+    "spread": 1.0192135327700091,
     "headline": {
      "source": "fao",
      "origins": [
       "Central Agency for Public Mobilization and Statistics (CAPMAS)"
      ],
-     "date": "2026-10-01",
+     "date": "2026-11-01",
      "currency": "EGP",
-     "price": 44.4,
-     "low": 44.4,
-     "high": 44.4,
+     "price": 47.199999999999996,
+     "low": 47.199999999999996,
+     "high": 47.199999999999996,
      "prices": 1,
      "varieties": [
       "Eggs"
      ],
-     "impliedRate": 55.5,
+     "impliedRate": 52.44444444444444,
      "unchangedSince": null,
-     "usd": 0.8526655400215086,
+     "usd": 0.8430377938129598,
      "series": 1
     },
     "unusual": false,
@@ -23552,18 +23415,18 @@
       "origins": [
        "Central Agency for Public Mobilization and Statistics (CAPMAS)"
       ],
-      "date": "2026-10-01",
+      "date": "2026-11-01",
       "currency": "EGP",
-      "price": 44.4,
-      "low": 44.4,
-      "high": 44.4,
+      "price": 47.199999999999996,
+      "low": 47.199999999999996,
+      "high": 47.199999999999996,
       "prices": 1,
       "varieties": [
        "Eggs"
       ],
-      "impliedRate": 55.5,
+      "impliedRate": 52.44444444444444,
       "unchangedSince": null,
-      "usd": 0.8526655400215086,
+      "usd": 0.8430377938129598,
       "series": 1
      },
      {
@@ -24515,52 +24378,6 @@
     ]
    },
    {
-    "iso3": "ESP",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "mapa-es",
-     "origins": [
-      "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
-     ],
-     "date": "2026-10-01",
-     "currency": "EUR",
-     "price": 1.2634798493282338,
-     "low": 1.2634798493282338,
-     "high": 1.2634798493282338,
-     "prices": 1,
-     "varieties": [
-      "Fresh potatoes"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.4306838736406122,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "mapa-es",
-      "origins": [
-       "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
-      ],
-      "date": "2026-10-01",
-      "currency": "EUR",
-      "price": 1.2634798493282338,
-      "low": 1.2634798493282338,
-      "high": 1.2634798493282338,
-      "prices": 1,
-      "varieties": [
-       "Fresh potatoes"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.4306838736406122,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "MRT",
     "verdict": "single-source",
     "spread": null,
@@ -24997,18 +24814,18 @@
      "origins": [
       "Kenya National Bureau of Statistics (KNBS)"
      ],
-     "date": "2026-11-01",
+     "date": "2026-12-01",
      "currency": "KES",
-     "price": 123.66,
-     "low": 123.66,
-     "high": 123.66,
+     "price": 122.67,
+     "low": 122.67,
+     "high": 122.67,
      "prices": 1,
      "varieties": [
       "Potatoes (Irish)"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.9529901356350186,
+     "usd": 0.9431800707365832,
      "series": 1
     },
     "unusual": false,
@@ -25018,18 +24835,18 @@
       "origins": [
        "Kenya National Bureau of Statistics (KNBS)"
       ],
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "currency": "KES",
-      "price": 123.66,
-      "low": 123.66,
-      "high": 123.66,
+      "price": 122.67,
+      "low": 122.67,
+      "high": 122.67,
       "prices": 1,
       "varieties": [
        "Potatoes (Irish)"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.9529901356350186,
+      "usd": 0.9431800707365832,
       "series": 1
      }
     ]
@@ -25278,6 +25095,52 @@
     ]
    },
    {
+    "iso3": "TUN",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "Institut National de la Statistique"
+     ],
+     "date": "2026-10-01",
+     "currency": "TND",
+     "price": 2.54,
+     "low": 2.54,
+     "high": 2.54,
+     "prices": 1,
+     "varieties": [
+      "Potatoes"
+     ],
+     "impliedRate": 2.988235294117647,
+     "unchangedSince": null,
+     "usd": 0.8524062017585073,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "Institut National de la Statistique"
+      ],
+      "date": "2026-10-01",
+      "currency": "TND",
+      "price": 2.54,
+      "low": 2.54,
+      "high": 2.54,
+      "prices": 1,
+      "varieties": [
+       "Potatoes"
+      ],
+      "impliedRate": 2.988235294117647,
+      "unchangedSince": null,
+      "usd": 0.8524062017585073,
+      "series": 1
+     }
+    ]
+   },
+   {
     "iso3": "MYS",
     "verdict": "single-source",
     "spread": null,
@@ -25370,52 +25233,6 @@
       "unchangedSince": null,
       "usd": 0.815,
       "series": 2
-     }
-    ]
-   },
-   {
-    "iso3": "TUN",
-    "verdict": "stale",
-    "spread": null,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "Institut National de la Statistique"
-     ],
-     "date": "2026-07-01",
-     "currency": "TND",
-     "price": 2.36,
-     "low": 2.36,
-     "high": 2.36,
-     "prices": 1,
-     "varieties": [
-      "Potatoes"
-     ],
-     "impliedRate": 2.9499999999999997,
-     "unchangedSince": null,
-     "usd": 0.7994038344285618,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "Institut National de la Statistique"
-      ],
-      "date": "2026-07-01",
-      "currency": "TND",
-      "price": 2.36,
-      "low": 2.36,
-      "high": 2.36,
-      "prices": 1,
-      "varieties": [
-       "Potatoes"
-      ],
-      "impliedRate": 2.9499999999999997,
-      "unchangedSince": null,
-      "usd": 0.7994038344285618,
-      "series": 1
      }
     ]
    },
@@ -26522,7 +26339,7 @@
      ],
      "date": "2026-11-30",
      "currency": "KGS",
-     "price": 42.276538461538465,
+     "price": 42.27653846153846,
      "low": 41.6,
      "high": 43.32,
      "prices": 26,
@@ -26531,7 +26348,7 @@
      ],
      "impliedRate": 87.59375,
      "unchangedSince": null,
-     "usd": 0.4830500281254395,
+     "usd": 0.48305002812543946,
      "series": 1
     },
     "unusual": false,
@@ -26543,7 +26360,7 @@
       ],
       "date": "2026-11-30",
       "currency": "KGS",
-      "price": 42.276538461538465,
+      "price": 42.27653846153846,
       "low": 41.6,
       "high": 43.32,
       "prices": 26,
@@ -26552,7 +26369,7 @@
       ],
       "impliedRate": 87.59375,
       "unchangedSince": null,
-      "usd": 0.4830500281254395,
+      "usd": 0.48305002812543946,
       "series": 1
      },
      {
@@ -26573,6 +26390,52 @@
       "unchangedSince": null,
       "usd": 0.4328219963711571,
       "series": 18
+     }
+    ]
+   },
+   {
+    "iso3": "EGY",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "Central Agency for Public Mobilization and Statistics (CAPMAS)"
+     ],
+     "date": "2026-11-01",
+     "currency": "EGP",
+     "price": 27.04,
+     "low": 27.04,
+     "high": 27.04,
+     "prices": 1,
+     "varieties": [
+      "Potatoes"
+     ],
+     "impliedRate": 54.08,
+     "unchangedSince": null,
+     "usd": 0.48296063442166176,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "Central Agency for Public Mobilization and Statistics (CAPMAS)"
+      ],
+      "date": "2026-11-01",
+      "currency": "EGP",
+      "price": 27.04,
+      "low": 27.04,
+      "high": 27.04,
+      "prices": 1,
+      "varieties": [
+       "Potatoes"
+      ],
+      "impliedRate": 54.08,
+      "unchangedSince": null,
+      "usd": 0.48296063442166176,
+      "series": 1
      }
     ]
    },
@@ -26618,52 +26481,6 @@
       "impliedRate": 448.936170212766,
       "unchangedSince": null,
       "usd": 0.47847974964851014,
-      "series": 1
-     }
-    ]
-   },
-   {
-    "iso3": "EGY",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "Central Agency for Public Mobilization and Statistics (CAPMAS)"
-     ],
-     "date": "2026-10-01",
-     "currency": "EGP",
-     "price": 24.65,
-     "low": 24.65,
-     "high": 24.65,
-     "prices": 1,
-     "varieties": [
-      "Potatoes"
-     ],
-     "impliedRate": 53.586956521739125,
-     "unchangedSince": null,
-     "usd": 0.4733830081425718,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "Central Agency for Public Mobilization and Statistics (CAPMAS)"
-      ],
-      "date": "2026-10-01",
-      "currency": "EGP",
-      "price": 24.65,
-      "low": 24.65,
-      "high": 24.65,
-      "prices": 1,
-      "varieties": [
-       "Potatoes"
-      ],
-      "impliedRate": 53.586956521739125,
-      "unchangedSince": null,
-      "usd": 0.4733830081425718,
       "series": 1
      }
     ]
@@ -27736,52 +27553,6 @@
     ]
    },
    {
-    "iso3": "ESP",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "mapa-es",
-     "origins": [
-      "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
-     ],
-     "date": "2026-10-01",
-     "currency": "EUR",
-     "price": 1.771193175797393,
-     "low": 1.771193175797393,
-     "high": 1.771193175797393,
-     "prices": 1,
-     "varieties": [
-      "Onions"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 2.005586013154794,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "mapa-es",
-      "origins": [
-       "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
-      ],
-      "date": "2026-10-01",
-      "currency": "EUR",
-      "price": 1.771193175797393,
-      "low": 1.771193175797393,
-      "high": 1.771193175797393,
-      "prices": 1,
-      "varieties": [
-       "Onions"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 2.005586013154794,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "IDN",
     "verdict": "single-source",
     "spread": null,
@@ -28832,18 +28603,18 @@
      "origins": [
       "Kenya National Bureau of Statistics (KNBS)"
      ],
-     "date": "2026-11-01",
+     "date": "2026-12-01",
      "currency": "KES",
-     "price": 123.37,
-     "low": 123.37,
-     "high": 123.37,
+     "price": 124.37,
+     "low": 124.37,
+     "high": 124.37,
      "prices": 1,
      "varieties": [
       "Onion -Leeks and Bulbs"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.9507552404438965,
+     "usd": 0.9562509610948793,
      "series": 1
     },
     "unusual": false,
@@ -28853,18 +28624,18 @@
       "origins": [
        "Kenya National Bureau of Statistics (KNBS)"
       ],
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "currency": "KES",
-      "price": 123.37,
-      "low": 123.37,
-      "high": 123.37,
+      "price": 124.37,
+      "low": 124.37,
+      "high": 124.37,
       "prices": 1,
       "varieties": [
        "Onion -Leeks and Bulbs"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.9507552404438965,
+      "usd": 0.9562509610948793,
       "series": 1
      }
     ]
@@ -29617,6 +29388,71 @@
     ]
    },
    {
+    "iso3": "EGY",
+    "verdict": "agrees",
+    "spread": 1.1790918589697792,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "Central Agency for Public Mobilization and Statistics (CAPMAS)"
+     ],
+     "date": "2026-11-01",
+     "currency": "EGP",
+     "price": 24.82,
+     "low": 24.82,
+     "high": 24.82,
+     "prices": 1,
+     "varieties": [
+      "Onions"
+     ],
+     "impliedRate": 53.95652173913043,
+     "unchangedSince": null,
+     "usd": 0.44330928056012003,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "Central Agency for Public Mobilization and Statistics (CAPMAS)"
+      ],
+      "date": "2026-11-01",
+      "currency": "EGP",
+      "price": 24.82,
+      "low": 24.82,
+      "high": 24.82,
+      "prices": 1,
+      "varieties": [
+       "Onions"
+      ],
+      "impliedRate": 53.95652173913043,
+      "unchangedSince": null,
+      "usd": 0.44330928056012003,
+      "series": 1
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-10-15",
+      "currency": "EGP",
+      "price": 20,
+      "low": 20,
+      "high": 20,
+      "prices": 1,
+      "varieties": [
+       "Onions"
+      ],
+      "impliedRate": 54.054054054054056,
+      "unchangedSince": null,
+      "usd": 0.3759751856377479,
+      "series": 1
+     }
+    ]
+   },
+   {
     "iso3": "UKR",
     "verdict": "single-source",
     "spread": null,
@@ -29724,71 +29560,6 @@
       "unchangedSince": null,
       "usd": 0.40009896844429227,
       "series": 18
-     }
-    ]
-   },
-   {
-    "iso3": "EGY",
-    "verdict": "agrees",
-    "spread": 1.0205447265324934,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "Central Agency for Public Mobilization and Statistics (CAPMAS)"
-     ],
-     "date": "2026-10-01",
-     "currency": "EGP",
-     "price": 19.98,
-     "low": 19.98,
-     "high": 19.98,
-     "prices": 1,
-     "varieties": [
-      "Onions"
-     ],
-     "impliedRate": 54,
-     "unchangedSince": null,
-     "usd": 0.38369949300967887,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "Central Agency for Public Mobilization and Statistics (CAPMAS)"
-      ],
-      "date": "2026-10-01",
-      "currency": "EGP",
-      "price": 19.98,
-      "low": 19.98,
-      "high": 19.98,
-      "prices": 1,
-      "varieties": [
-       "Onions"
-      ],
-      "impliedRate": 54,
-      "unchangedSince": null,
-      "usd": 0.38369949300967887,
-      "series": 1
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-10-15",
-      "currency": "EGP",
-      "price": 20,
-      "low": 20,
-      "high": 20,
-      "prices": 1,
-      "varieties": [
-       "Onions"
-      ],
-      "impliedRate": 54.054054054054056,
-      "unchangedSince": null,
-      "usd": 0.3759751856377479,
-      "series": 1
      }
     ]
    },
@@ -30475,52 +30246,6 @@
       "unchangedSince": null,
       "usd": 3.4338081486351117,
       "series": 22
-     }
-    ]
-   },
-   {
-    "iso3": "ESP",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "mapa-es",
-     "origins": [
-      "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
-     ],
-     "date": "2026-10-01",
-     "currency": "EUR",
-     "price": 2.8315418414660583,
-     "low": 2.8315418414660583,
-     "high": 2.8315418414660583,
-     "prices": 1,
-     "varieties": [
-      "Tomatoes"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 3.206257109900081,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "mapa-es",
-      "origins": [
-       "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
-      ],
-      "date": "2026-10-01",
-      "currency": "EUR",
-      "price": 2.8315418414660583,
-      "low": 2.8315418414660583,
-      "high": 2.8315418414660583,
-      "prices": 1,
-      "varieties": [
-       "Tomatoes"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 3.206257109900081,
-      "series": 1
      }
     ]
    },
@@ -31770,6 +31495,52 @@
     ]
    },
    {
+    "iso3": "TUN",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "Institut National de la Statistique"
+     ],
+     "date": "2026-10-01",
+     "currency": "TND",
+     "price": 3.24,
+     "low": 3.24,
+     "high": 3.24,
+     "prices": 1,
+     "varieties": [
+      "Tomatoes"
+     ],
+     "impliedRate": 3,
+     "unchangedSince": null,
+     "usd": 1.0873212967313244,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "Institut National de la Statistique"
+      ],
+      "date": "2026-10-01",
+      "currency": "TND",
+      "price": 3.24,
+      "low": 3.24,
+      "high": 3.24,
+      "prices": 1,
+      "varieties": [
+       "Tomatoes"
+      ],
+      "impliedRate": 3,
+      "unchangedSince": null,
+      "usd": 1.0873212967313244,
+      "series": 1
+     }
+    ]
+   },
+   {
     "iso3": "DJI",
     "verdict": "single-source",
     "spread": null,
@@ -32019,6 +31790,52 @@
     ]
    },
    {
+    "iso3": "KEN",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "knbs",
+     "origins": [
+      "Kenya National Bureau of Statistics (KNBS)"
+     ],
+     "date": "2026-12-01",
+     "currency": "KES",
+     "price": 112.13,
+     "low": 112.13,
+     "high": 112.13,
+     "prices": 1,
+     "varieties": [
+      "Tomatoes"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 0.8621405505151468,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "knbs",
+      "origins": [
+       "Kenya National Bureau of Statistics (KNBS)"
+      ],
+      "date": "2026-12-01",
+      "currency": "KES",
+      "price": 112.13,
+      "low": 112.13,
+      "high": 112.13,
+      "prices": 1,
+      "varieties": [
+       "Tomatoes"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 0.8621405505151468,
+      "series": 1
+     }
+    ]
+   },
+   {
     "iso3": "MWI",
     "verdict": "single-source",
     "spread": null,
@@ -32061,52 +31878,6 @@
       "unchangedSince": null,
       "usd": 0.8533707153266172,
       "series": 80
-     }
-    ]
-   },
-   {
-    "iso3": "KEN",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "knbs",
-     "origins": [
-      "Kenya National Bureau of Statistics (KNBS)"
-     ],
-     "date": "2026-11-01",
-     "currency": "KES",
-     "price": 110.58,
-     "low": 110.58,
-     "high": 110.58,
-     "prices": 1,
-     "varieties": [
-      "Tomatoes"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 0.8521886559802713,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "knbs",
-      "origins": [
-       "Kenya National Bureau of Statistics (KNBS)"
-      ],
-      "date": "2026-11-01",
-      "currency": "KES",
-      "price": 110.58,
-      "low": 110.58,
-      "high": 110.58,
-      "prices": 1,
-      "varieties": [
-       "Tomatoes"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 0.8521886559802713,
-      "series": 1
      }
     ]
    },
@@ -32517,52 +32288,6 @@
     ]
    },
    {
-    "iso3": "TUN",
-    "verdict": "stale",
-    "spread": null,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "Institut National de la Statistique"
-     ],
-     "date": "2026-07-01",
-     "currency": "TND",
-     "price": 1.29,
-     "low": 1.29,
-     "high": 1.29,
-     "prices": 1,
-     "varieties": [
-      "Tomatoes"
-     ],
-     "impliedRate": 2.931818181818182,
-     "unchangedSince": null,
-     "usd": 0.4369622654291715,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "Institut National de la Statistique"
-      ],
-      "date": "2026-07-01",
-      "currency": "TND",
-      "price": 1.29,
-      "low": 1.29,
-      "high": 1.29,
-      "prices": 1,
-      "varieties": [
-       "Tomatoes"
-      ],
-      "impliedRate": 2.931818181818182,
-      "unchangedSince": null,
-      "usd": 0.4369622654291715,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "AFG",
     "verdict": "single-source",
     "spread": null,
@@ -32611,24 +32336,24 @@
    {
     "iso3": "EGY",
     "verdict": "agrees",
-    "spread": 1.0201539891946847,
+    "spread": 1.0159856353395267,
     "headline": {
      "source": "fao",
      "origins": [
       "Central Agency for Public Mobilization and Statistics (CAPMAS)"
      ],
-     "date": "2026-10-01",
+     "date": "2026-11-01",
      "currency": "EGP",
-     "price": 21.67,
-     "low": 21.67,
-     "high": 21.67,
+     "price": 22.48,
+     "low": 22.48,
+     "high": 22.48,
      "prices": 1,
      "varieties": [
       "Tomatoes"
      ],
-     "impliedRate": 54.175000000000004,
+     "impliedRate": 54.82926829268293,
      "unchangedSince": null,
-     "usd": 0.4161545552312183,
+     "usd": 0.40151461027363006,
      "series": 1
     },
     "unusual": false,
@@ -32638,18 +32363,18 @@
       "origins": [
        "Central Agency for Public Mobilization and Statistics (CAPMAS)"
       ],
-      "date": "2026-10-01",
+      "date": "2026-11-01",
       "currency": "EGP",
-      "price": 21.67,
-      "low": 21.67,
-      "high": 21.67,
+      "price": 22.48,
+      "low": 22.48,
+      "high": 22.48,
       "prices": 1,
       "varieties": [
        "Tomatoes"
       ],
-      "impliedRate": 54.175000000000004,
+      "impliedRate": 54.82926829268293,
       "unchangedSince": null,
-      "usd": 0.4161545552312183,
+      "usd": 0.40151461027363006,
       "series": 1
      },
      {
@@ -33272,6 +32997,74 @@
     ]
    },
    {
+    "iso3": "HTI",
+    "verdict": "agrees",
+    "spread": 1.0542305099895848,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "Famine Early Warning Systems Network (FEWS NET)"
+     ],
+     "date": "2026-11-24",
+     "currency": "HTG",
+     "price": 436.7908569537886,
+     "low": 275.57782773109693,
+     "high": 676.0842707002912,
+     "prices": 48,
+     "varieties": [
+      "Beans (black)",
+      "Beans (red)"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 3.330213913950813,
+     "series": 12
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "Famine Early Warning Systems Network (FEWS NET)"
+      ],
+      "date": "2026-11-24",
+      "currency": "HTG",
+      "price": 436.7908569537886,
+      "low": 275.57782773109693,
+      "high": 676.0842707002912,
+      "prices": 48,
+      "varieties": [
+       "Beans (black)",
+       "Beans (red)"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 3.330213913950813,
+      "series": 12
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-08-15",
+      "currency": "HTG",
+      "price": 412.96363636363634,
+      "low": 299.5,
+      "high": 625,
+      "prices": 33,
+      "varieties": [
+       "Beans (black)",
+       "Beans (red)"
+      ],
+      "impliedRate": 130.7531380753138,
+      "unchangedSince": null,
+      "usd": 3.1589048907185524,
+      "series": 33
+     }
+    ]
+   },
+   {
     "iso3": "COG",
     "verdict": "single-source",
     "spread": null,
@@ -33427,74 +33220,6 @@
       "unchangedSince": null,
       "usd": 3.1915498687795325,
       "series": 95
-     }
-    ]
-   },
-   {
-    "iso3": "HTI",
-    "verdict": "agrees",
-    "spread": 1.0094234509390505,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "Famine Early Warning Systems Network (FEWS NET)"
-     ],
-     "date": "2026-10-27",
-     "currency": "HTG",
-     "price": 418.0668745473924,
-     "low": 275.57782773109693,
-     "high": 551.1556554621939,
-     "prices": 60,
-     "varieties": [
-      "Beans (black)",
-      "Beans (red)"
-     ],
-     "impliedRate": 130.96351730589336,
-     "unchangedSince": null,
-     "usd": 3.188672675977365,
-     "series": 12
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "Famine Early Warning Systems Network (FEWS NET)"
-      ],
-      "date": "2026-10-27",
-      "currency": "HTG",
-      "price": 418.0668745473924,
-      "low": 275.57782773109693,
-      "high": 551.1556554621939,
-      "prices": 60,
-      "varieties": [
-       "Beans (black)",
-       "Beans (red)"
-      ],
-      "impliedRate": 130.96351730589336,
-      "unchangedSince": null,
-      "usd": 3.188672675977365,
-      "series": 12
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-08-15",
-      "currency": "HTG",
-      "price": 412.96363636363634,
-      "low": 299.5,
-      "high": 625,
-      "prices": 33,
-      "varieties": [
-       "Beans (black)",
-       "Beans (red)"
-      ],
-      "impliedRate": 130.7531380753138,
-      "unchangedSince": null,
-      "usd": 3.1589048907185524,
-      "series": 33
      }
     ]
    },
@@ -34989,25 +34714,25 @@
    {
     "iso3": "COD",
     "verdict": "agrees",
-    "spread": 1.067220970888793,
+    "spread": 1.056448888191927,
     "headline": {
      "source": "fao",
      "origins": [
       "Famine Early Warning Systems Network (FEWS NET)"
      ],
-     "date": "2026-10-28",
+     "date": "2026-11-25",
      "currency": "CDF",
-     "price": 3472.8360000000002,
+     "price": 3501.6999999999994,
      "low": 2500,
-     "high": 4133.33,
-     "prices": 20,
+     "high": 4666.67,
+     "prices": 12,
      "varieties": [
       "Beans (mixed)"
      ],
-     "impliedRate": 2310.924369747899,
+     "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.5141815708468134,
-     "series": 4
+     "usd": 1.5296209255392568,
+     "series": 3
     },
     "unusual": false,
     "sources": [
@@ -35016,19 +34741,19 @@
       "origins": [
        "Famine Early Warning Systems Network (FEWS NET)"
       ],
-      "date": "2026-10-28",
+      "date": "2026-11-25",
       "currency": "CDF",
-      "price": 3472.8360000000002,
+      "price": 3501.6999999999994,
       "low": 2500,
-      "high": 4133.33,
-      "prices": 20,
+      "high": 4666.67,
+      "prices": 12,
       "varieties": [
        "Beans (mixed)"
       ],
-      "impliedRate": 2310.924369747899,
+      "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.5141815708468134,
-      "series": 4
+      "usd": 1.5296209255392568,
+      "series": 3
      },
      {
       "source": "wfp",
@@ -35049,6 +34774,91 @@
       "unchangedSince": null,
       "usd": 1.615966326141054,
       "series": 116
+     }
+    ]
+   },
+   {
+    "iso3": "KEN",
+    "verdict": "settled",
+    "spread": 1.4782726075530206,
+    "headline": {
+     "source": "knbs",
+     "origins": [
+      "Kenya National Bureau of Statistics (KNBS)"
+     ],
+     "date": "2026-12-01",
+     "currency": "KES",
+     "price": 197.08,
+     "low": 197.08,
+     "high": 197.08,
+     "prices": 1,
+     "varieties": [
+      "Beans"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.5153006304782408,
+     "series": 1
+    },
+    "note": "Kenya National Bureau of Statistics (KNBS) ($1.52) used over FAO ($1.03) and WFP ($1.16)",
+    "unusual": false,
+    "sources": [
+     {
+      "source": "knbs",
+      "origins": [
+       "Kenya National Bureau of Statistics (KNBS)"
+      ],
+      "date": "2026-12-01",
+      "currency": "KES",
+      "price": 197.08,
+      "low": 197.08,
+      "high": 197.08,
+      "prices": 1,
+      "varieties": [
+       "Beans"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.5153006304782408,
+      "series": 1
+     },
+     {
+      "source": "fao",
+      "origins": [
+       "Famine Early Warning Systems Network (FEWS NET)"
+      ],
+      "date": "2026-10-31",
+      "currency": "KES",
+      "price": 133,
+      "low": 113,
+      "high": 172,
+      "prices": 16,
+      "varieties": [
+       "Beans (mixed)"
+      ],
+      "impliedRate": 129.91452991452994,
+      "unchangedSince": null,
+      "usd": 1.02504816955684,
+      "series": 8
+     },
+     {
+      "source": "wfp",
+      "origins": [
+       "WFP"
+      ],
+      "date": "2026-09-15",
+      "currency": "KES",
+      "price": 150.21428571428572,
+      "low": 93,
+      "high": 200,
+      "prices": 42,
+      "varieties": [
+       "Beans"
+      ],
+      "impliedRate": 129.83891108891106,
+      "unchangedSince": null,
+      "usd": 1.1600454530410511,
+      "series": 42
      }
     ]
    },
@@ -35095,91 +34905,6 @@
       "unchangedSince": null,
       "usd": 1.4678777431545447,
       "series": 25
-     }
-    ]
-   },
-   {
-    "iso3": "KEN",
-    "verdict": "settled",
-    "spread": 1.431844533111447,
-    "headline": {
-     "source": "knbs",
-     "origins": [
-      "Kenya National Bureau of Statistics (KNBS)"
-     ],
-     "date": "2026-11-01",
-     "currency": "KES",
-     "price": 190.45,
-     "low": 190.45,
-     "high": 190.45,
-     "prices": 1,
-     "varieties": [
-      "Beans"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.467709617755857,
-     "series": 1
-    },
-    "note": "Kenya National Bureau of Statistics (KNBS) ($1.47) used over FAO ($1.03) and WFP ($1.16)",
-    "unusual": false,
-    "sources": [
-     {
-      "source": "knbs",
-      "origins": [
-       "Kenya National Bureau of Statistics (KNBS)"
-      ],
-      "date": "2026-11-01",
-      "currency": "KES",
-      "price": 190.45,
-      "low": 190.45,
-      "high": 190.45,
-      "prices": 1,
-      "varieties": [
-       "Beans"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.467709617755857,
-      "series": 1
-     },
-     {
-      "source": "fao",
-      "origins": [
-       "Famine Early Warning Systems Network (FEWS NET)"
-      ],
-      "date": "2026-10-31",
-      "currency": "KES",
-      "price": 133,
-      "low": 113,
-      "high": 172,
-      "prices": 16,
-      "varieties": [
-       "Beans (mixed)"
-      ],
-      "impliedRate": 129.91452991452994,
-      "unchangedSince": null,
-      "usd": 1.02504816955684,
-      "series": 8
-     },
-     {
-      "source": "wfp",
-      "origins": [
-       "WFP"
-      ],
-      "date": "2026-09-15",
-      "currency": "KES",
-      "price": 150.21428571428572,
-      "low": 93,
-      "high": 200,
-      "prices": 42,
-      "varieties": [
-       "Beans"
-      ],
-      "impliedRate": 129.83891108891106,
-      "unchangedSince": null,
-      "usd": 1.1600454530410511,
-      "series": 42
      }
     ]
    },
@@ -36013,18 +35738,18 @@
      "origins": [
       "WFP"
      ],
-     "date": "2026-10-01",
+     "date": "2026-11-01",
      "currency": "XAF",
-     "price": 400.9,
-     "low": 400.9,
-     "high": 400.9,
+     "price": 378.27,
+     "low": 378.27,
+     "high": 378.27,
      "prices": 1,
      "varieties": [
       "Beans (white)"
      ],
-     "impliedRate": 589.5588235294117,
+     "impliedRate": 591.046875,
      "unchangedSince": null,
-     "usd": 0.6920421197997584,
+     "usd": 0.6444781408661873,
      "series": 1
     },
     "unusual": false,
@@ -36034,18 +35759,18 @@
       "origins": [
        "WFP"
       ],
-      "date": "2026-10-01",
+      "date": "2026-11-01",
       "currency": "XAF",
-      "price": 400.9,
-      "low": 400.9,
-      "high": 400.9,
+      "price": 378.27,
+      "low": 378.27,
+      "high": 378.27,
       "prices": 1,
       "varieties": [
        "Beans (white)"
       ],
-      "impliedRate": 589.5588235294117,
+      "impliedRate": 591.046875,
       "unchangedSince": null,
-      "usd": 0.6920421197997584,
+      "usd": 0.6444781408661873,
       "series": 1
      },
      {
@@ -36351,52 +36076,6 @@
       "impliedRate": null,
       "unchangedSince": null,
       "usd": 6.790799561883899,
-      "series": 1
-     }
-    ]
-   },
-   {
-    "iso3": "ESP",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "mapa-es",
-     "origins": [
-      "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
-     ],
-     "date": "2026-10-01",
-     "currency": "EUR",
-     "price": 5.624644743552587,
-     "low": 5.624644743552587,
-     "high": 5.624644743552587,
-     "prices": 1,
-     "varieties": [
-      "Fresh chicken, all cuts bought"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 6.368988420224188,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "mapa-es",
-      "origins": [
-       "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
-      ],
-      "date": "2026-10-01",
-      "currency": "EUR",
-      "price": 5.624644743552587,
-      "low": 5.624644743552587,
-      "high": 5.624644743552587,
-      "prices": 1,
-      "varieties": [
-       "Fresh chicken, all cuts bought"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 6.368988420224188,
       "series": 1
      }
     ]
@@ -37850,6 +37529,52 @@
     ]
    },
    {
+    "iso3": "TUN",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "Institut National de la Statistique"
+     ],
+     "date": "2026-10-01",
+     "currency": "TND",
+     "price": 8.74,
+     "low": 8.74,
+     "high": 8.74,
+     "prices": 1,
+     "varieties": [
+      "Chicken meat"
+     ],
+     "impliedRate": 2.993150684931507,
+     "unchangedSince": null,
+     "usd": 2.9330827572320293,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "Institut National de la Statistique"
+      ],
+      "date": "2026-10-01",
+      "currency": "TND",
+      "price": 8.74,
+      "low": 8.74,
+      "high": 8.74,
+      "prices": 1,
+      "varieties": [
+       "Chicken meat"
+      ],
+      "impliedRate": 2.993150684931507,
+      "unchangedSince": null,
+      "usd": 2.9330827572320293,
+      "series": 1
+     }
+    ]
+   },
+   {
     "iso3": "JOR",
     "verdict": "single-source",
     "spread": null,
@@ -38025,52 +37750,6 @@
       "unchangedSince": null,
       "usd": 2.769717523542599,
       "series": 19
-     }
-    ]
-   },
-   {
-    "iso3": "TUN",
-    "verdict": "stale",
-    "spread": null,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "Institut National de la Statistique"
-     ],
-     "date": "2026-07-01",
-     "currency": "TND",
-     "price": 7.91,
-     "low": 7.91,
-     "high": 7.91,
-     "prices": 1,
-     "varieties": [
-      "Chicken meat"
-     ],
-     "impliedRate": 2.951492537313433,
-     "unchangedSince": null,
-     "usd": 2.6793577670889506,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "Institut National de la Statistique"
-      ],
-      "date": "2026-07-01",
-      "currency": "TND",
-      "price": 7.91,
-      "low": 7.91,
-      "high": 7.91,
-      "prices": 1,
-      "varieties": [
-       "Chicken meat"
-      ],
-      "impliedRate": 2.951492537313433,
-      "unchangedSince": null,
-      "usd": 2.6793577670889506,
-      "series": 1
      }
     ]
    },
@@ -38819,72 +38498,26 @@
     ]
    },
    {
-    "iso3": "ESP",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "mapa-es",
-     "origins": [
-      "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
-     ],
-     "date": "2026-10-01",
-     "currency": "EUR",
-     "price": 15.430751199604734,
-     "low": 15.430751199604734,
-     "high": 15.430751199604734,
-     "prices": 1,
-     "varieties": [
-      "Fresh beef, all cuts bought"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 17.472796983008994,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "mapa-es",
-      "origins": [
-       "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
-      ],
-      "date": "2026-10-01",
-      "currency": "EUR",
-      "price": 15.430751199604734,
-      "low": 15.430751199604734,
-      "high": 15.430751199604734,
-      "prices": 1,
-      "varieties": [
-       "Fresh beef, all cuts bought"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 17.472796983008994,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "TUN",
-    "verdict": "stale",
+    "verdict": "single-source",
     "spread": null,
     "headline": {
      "source": "fao",
      "origins": [
       "Institut National de la Statistique"
      ],
-     "date": "2026-07-01",
+     "date": "2026-10-01",
      "currency": "TND",
-     "price": 46.92,
-     "low": 46.92,
-     "high": 46.92,
+     "price": 48,
+     "low": 48,
+     "high": 48,
      "prices": 1,
      "varieties": [
       "Beef meat"
      ],
-     "impliedRate": 2.954659949622166,
+     "impliedRate": 2.9943855271366187,
      "unchangedSince": null,
-     "usd": 15.893232165842424,
+     "usd": 16.10846365527888,
      "series": 1
     },
     "unusual": false,
@@ -38894,18 +38527,18 @@
       "origins": [
        "Institut National de la Statistique"
       ],
-      "date": "2026-07-01",
+      "date": "2026-10-01",
       "currency": "TND",
-      "price": 46.92,
-      "low": 46.92,
-      "high": 46.92,
+      "price": 48,
+      "low": 48,
+      "high": 48,
       "prices": 1,
       "varieties": [
        "Beef meat"
       ],
-      "impliedRate": 2.954659949622166,
+      "impliedRate": 2.9943855271366187,
       "unchangedSince": null,
-      "usd": 15.893232165842424,
+      "usd": 16.10846365527888,
       "series": 1
      }
     ]
@@ -39835,52 +39468,6 @@
     ]
    },
    {
-    "iso3": "EGY",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "fao",
-     "origins": [
-      "Central Agency for Public Mobilization and Statistics (CAPMAS)"
-     ],
-     "date": "2026-10-01",
-     "currency": "EGP",
-     "price": 453.04,
-     "low": 453.04,
-     "high": 453.04,
-     "prices": 1,
-     "varieties": [
-      "Beef meat"
-     ],
-     "impliedRate": 53.805225653206655,
-     "unchangedSince": null,
-     "usd": 8.700261176832079,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "fao",
-      "origins": [
-       "Central Agency for Public Mobilization and Statistics (CAPMAS)"
-      ],
-      "date": "2026-10-01",
-      "currency": "EGP",
-      "price": 453.04,
-      "low": 453.04,
-      "high": 453.04,
-      "prices": 1,
-      "varieties": [
-       "Beef meat"
-      ],
-      "impliedRate": 53.805225653206655,
-      "unchangedSince": null,
-      "usd": 8.700261176832079,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "UKR",
     "verdict": "single-source",
     "spread": null,
@@ -40015,6 +39602,52 @@
       "unchangedSince": null,
       "usd": 8.393211503114884,
       "series": 189
+     }
+    ]
+   },
+   {
+    "iso3": "EGY",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "fao",
+     "origins": [
+      "Central Agency for Public Mobilization and Statistics (CAPMAS)"
+     ],
+     "date": "2026-11-01",
+     "currency": "EGP",
+     "price": 459.71,
+     "low": 459.71,
+     "high": 459.71,
+     "prices": 1,
+     "varieties": [
+      "Beef meat"
+     ],
+     "impliedRate": 54.147232037691396,
+     "unchangedSince": null,
+     "usd": 8.210866614274487,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "fao",
+      "origins": [
+       "Central Agency for Public Mobilization and Statistics (CAPMAS)"
+      ],
+      "date": "2026-11-01",
+      "currency": "EGP",
+      "price": 459.71,
+      "low": 459.71,
+      "high": 459.71,
+      "prices": 1,
+      "varieties": [
+       "Beef meat"
+      ],
+      "impliedRate": 54.147232037691396,
+      "unchangedSince": null,
+      "usd": 8.210866614274487,
+      "series": 1
      }
     ]
    },
@@ -40770,18 +40403,18 @@
      "origins": [
       "Kenya National Bureau of Statistics (KNBS)"
      ],
-     "date": "2026-11-01",
+     "date": "2026-12-01",
      "currency": "KES",
-     "price": 791.94,
-     "low": 791.94,
-     "high": 791.94,
+     "price": 794.25,
+     "low": 794.25,
+     "high": 794.25,
      "prices": 1,
      "varieties": [
       "Beef - With Bones"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 6.103113440197288,
+     "usd": 6.106796862986314,
      "series": 1
     },
     "unusual": false,
@@ -40791,18 +40424,18 @@
       "origins": [
        "Kenya National Bureau of Statistics (KNBS)"
       ],
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "currency": "KES",
-      "price": 791.94,
-      "low": 791.94,
-      "high": 791.94,
+      "price": 794.25,
+      "low": 794.25,
+      "high": 794.25,
       "prices": 1,
       "varieties": [
        "Beef - With Bones"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 6.103113440197288,
+      "usd": 6.106796862986314,
       "series": 1
      }
     ]
@@ -41678,7 +41311,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.2346732323502647,
+     "usd": 2.2347450006423157,
      "series": 1
     },
     "unusual": false,
@@ -41699,7 +41332,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.2346732323502647,
+      "usd": 2.2347450006423157,
       "series": 1
      }
     ]
@@ -41770,7 +41403,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.219397313065354,
+     "usd": 2.2194685907592175,
      "series": 1
     },
     "unusual": false,
@@ -41791,7 +41424,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.219397313065354,
+      "usd": 2.2194685907592175,
       "series": 1
      }
     ]
@@ -41816,7 +41449,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.200925714653843,
+     "usd": 2.2009963991177663,
      "series": 1
     },
     "unusual": false,
@@ -41837,7 +41470,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.200925714653843,
+      "usd": 2.2009963991177663,
       "series": 1
      }
     ]
@@ -41845,7 +41478,7 @@
    {
     "iso3": "FRA",
     "verdict": "agrees",
-    "spread": 1.106469278617607,
+    "spread": 1.106433744625894,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -41862,7 +41495,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0706096451319382,
+     "usd": 2.0706761443925834,
      "series": 1
     },
     "unusual": false,
@@ -41883,7 +41516,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0706096451319382,
+      "usd": 2.0706761443925834,
       "series": 1
      },
      {
@@ -41927,7 +41560,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.038216560509554,
+     "usd": 2.038282019440757,
      "series": 1
     },
     "unusual": false,
@@ -41948,7 +41581,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.038216560509554,
+      "usd": 2.038282019440757,
       "series": 1
      }
     ]
@@ -41973,7 +41606,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0146657389070275,
+     "usd": 2.014730441485034,
      "series": 1
     },
     "unusual": false,
@@ -41994,7 +41627,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0146657389070275,
+      "usd": 2.014730441485034,
       "series": 1
      }
     ]
@@ -42019,7 +41652,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9992613605951934,
+     "usd": 1.9993255684494498,
      "series": 1
     },
     "unusual": false,
@@ -42040,7 +41673,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9992613605951934,
+      "usd": 1.9993255684494498,
       "series": 1
      }
     ]
@@ -42065,7 +41698,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9611411443558315,
+     "usd": 1.9612041279493,
      "series": 1
     },
     "unusual": false,
@@ -42086,7 +41719,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9611411443558315,
+      "usd": 1.9612041279493,
       "series": 1
      }
     ]
@@ -42251,7 +41884,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.8108119680993415,
+     "usd": 1.810870123752837,
      "series": 1
     },
     "unusual": false,
@@ -42272,7 +41905,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.8108119680993415,
+      "usd": 1.810870123752837,
       "series": 1
      }
     ]
@@ -42280,7 +41913,7 @@
    {
     "iso3": "IRL",
     "verdict": "disputed",
-    "spread": 1.2112942041351893,
+    "spread": 1.211255303716494,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -42297,7 +41930,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.8083819515067174,
+     "usd": 1.808440029118315,
      "series": 1
     },
     "unusual": false,
@@ -42318,7 +41951,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.8083819515067174,
+      "usd": 1.808440029118315,
       "series": 1
      },
      {
@@ -42362,7 +41995,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7901739347584988,
+     "usd": 1.7902314276052882,
      "series": 1
     },
     "unusual": false,
@@ -42383,7 +42016,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7901739347584988,
+      "usd": 1.7902314276052882,
       "series": 1
      }
     ]
@@ -42408,7 +42041,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7658941283519773,
+     "usd": 1.7659508414336487,
      "series": 1
     },
     "unusual": false,
@@ -42429,7 +42062,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7658941283519773,
+      "usd": 1.7659508414336487,
       "series": 1
      }
     ]
@@ -42437,7 +42070,7 @@
    {
     "iso3": "LVA",
     "verdict": "agrees",
-    "spread": 1.1279616527858989,
+    "spread": 1.1279254285718179,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -42454,7 +42087,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7596745704651287,
+     "usd": 1.7597310838007965,
      "series": 1
     },
     "unusual": false,
@@ -42475,7 +42108,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7596745704651287,
+      "usd": 1.7597310838007965,
       "series": 1
      },
      {
@@ -42500,52 +42133,6 @@
     ]
    },
    {
-    "iso3": "KEN",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "knbs",
-     "origins": [
-      "Kenya National Bureau of Statistics (KNBS)"
-     ],
-     "date": "2026-11-01",
-     "currency": "KES",
-     "price": 227.85,
-     "low": 227.85,
-     "high": 227.85,
-     "prices": 1,
-     "varieties": [
-      "Petrol"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.7559340320591863,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "knbs",
-      "origins": [
-       "Kenya National Bureau of Statistics (KNBS)"
-      ],
-      "date": "2026-11-01",
-      "currency": "KES",
-      "price": 227.85,
-      "low": 227.85,
-      "high": 227.85,
-      "prices": 1,
-      "varieties": [
-       "Petrol"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.7559340320591863,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "AUT",
     "verdict": "single-source",
     "spread": null,
@@ -42565,7 +42152,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7513247337151419,
+     "usd": 1.7513809788892218,
      "series": 1
     },
     "unusual": false,
@@ -42586,7 +42173,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7513247337151419,
+      "usd": 1.7513809788892218,
       "series": 1
      }
     ]
@@ -42611,7 +42198,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7481132580420702,
+     "usd": 1.748169400077078,
      "series": 1
     },
     "unusual": false,
@@ -42632,7 +42219,72 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7481132580420702,
+      "usd": 1.748169400077078,
+      "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "KEN",
+    "verdict": "agrees",
+    "spread": 1.0052945589399005,
+    "headline": {
+     "source": "epra",
+     "origins": [
+      "Energy and Petroleum Regulatory Authority, Kenya"
+     ],
+     "date": "2026-12-15",
+     "currency": "KES",
+     "price": 226.14475982532733,
+     "low": 220.72,
+     "high": 244.62,
+     "prices": 229,
+     "varieties": [
+      "Super petrol, highest allowed price"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.7379707948457372,
+     "series": 229
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "epra",
+      "origins": [
+       "Energy and Petroleum Regulatory Authority, Kenya"
+      ],
+      "date": "2026-12-15",
+      "currency": "KES",
+      "price": 226.14475982532733,
+      "low": 220.72,
+      "high": 244.62,
+      "prices": 229,
+      "varieties": [
+       "Super petrol, highest allowed price"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.7379707948457372,
+      "series": 229
+     },
+     {
+      "source": "knbs",
+      "origins": [
+       "Kenya National Bureau of Statistics (KNBS)"
+      ],
+      "date": "2026-12-01",
+      "currency": "KES",
+      "price": 224.85,
+      "low": 224.85,
+      "high": 224.85,
+      "prices": 1,
+      "varieties": [
+       "Petrol"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.7288174688605258,
       "series": 1
      }
     ]
@@ -42657,7 +42309,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.73664024823114,
+     "usd": 1.7366960218013956,
      "series": 1
     },
     "unusual": false,
@@ -42678,7 +42330,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.73664024823114,
+      "usd": 1.7366960218013956,
       "series": 1
      }
     ]
@@ -42703,7 +42355,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7290263876251137,
+     "usd": 1.7290819166702351,
      "series": 1
     },
     "unusual": false,
@@ -42724,7 +42376,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7290263876251137,
+      "usd": 1.7290819166702351,
       "series": 1
      }
     ]
@@ -42795,7 +42447,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6854009940149648,
+     "usd": 1.6854551219961884,
      "series": 1
     },
     "unusual": false,
@@ -42816,7 +42468,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6854009940149648,
+      "usd": 1.6854551219961884,
       "series": 1
      }
     ]
@@ -42841,7 +42493,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.667826366215276,
+     "usd": 1.6678799297734768,
      "series": 1
     },
     "unusual": false,
@@ -42862,7 +42514,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.667826366215276,
+      "usd": 1.6678799297734768,
       "series": 1
      }
     ]
@@ -42933,7 +42585,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6517689878499169,
+     "usd": 1.6518220357127564,
      "series": 1
     },
     "unusual": false,
@@ -42954,7 +42606,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6517689878499169,
+      "usd": 1.6518220357127564,
       "series": 1
      }
     ]
@@ -42979,7 +42631,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6346517390271025,
+     "usd": 1.6347042371560054,
      "series": 1
     },
     "unusual": false,
@@ -43000,7 +42652,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6346517390271025,
+      "usd": 1.6347042371560054,
       "series": 1
      }
     ]
@@ -43117,7 +42769,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.5686881121875502,
+     "usd": 1.5687384918425902,
      "series": 1
     },
     "unusual": false,
@@ -43138,7 +42790,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.5686881121875502,
+      "usd": 1.5687384918425902,
       "series": 1
      }
     ]
@@ -43163,7 +42815,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.562008242787561,
+     "usd": 1.5620584079133304,
      "series": 1
     },
     "unusual": false,
@@ -43184,7 +42836,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.562008242787561,
+      "usd": 1.5620584079133304,
       "series": 1
      }
     ]
@@ -43255,7 +42907,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.5285393191671572,
+     "usd": 1.5285884094120672,
      "series": 1
     },
     "unusual": false,
@@ -43276,7 +42928,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.5285393191671572,
+      "usd": 1.5285884094120672,
       "series": 1
      }
     ]
@@ -43347,7 +42999,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.5027565166193866,
+     "usd": 1.5028047788292724,
      "series": 1
     },
     "unusual": false,
@@ -43368,7 +43020,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.5027565166193866,
+      "usd": 1.5028047788292724,
       "series": 1
      }
     ]
@@ -43531,7 +43183,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.4344591339720603,
+     "usd": 1.434505202757676,
      "series": 1
     },
     "unusual": false,
@@ -43552,7 +43204,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.4344591339720603,
+      "usd": 1.434505202757676,
       "series": 1
      }
     ]
@@ -43623,7 +43275,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.4035713450514384,
+     "usd": 1.4036164218513696,
      "series": 1
     },
     "unusual": false,
@@ -43644,7 +43296,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.4035713450514384,
+      "usd": 1.4036164218513696,
       "series": 1
      }
     ]
@@ -43784,52 +43436,6 @@
       "unchangedSince": null,
       "usd": 1.2257382542788384,
       "series": 9
-     }
-    ]
-   },
-   {
-    "iso3": "BRA",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "anp-br",
-     "origins": [
-      "ANP (Brazilian petroleum regulator)"
-     ],
-     "date": "2026-12-19",
-     "currency": "BRL",
-     "price": 6.45,
-     "low": 6.45,
-     "high": 6.45,
-     "prices": 1,
-     "varieties": [
-      "Regular petrol (gasolina comum), average of 4,289 stations"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.1336075081725192,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "anp-br",
-      "origins": [
-       "ANP (Brazilian petroleum regulator)"
-      ],
-      "date": "2026-12-19",
-      "currency": "BRL",
-      "price": 6.45,
-      "low": 6.45,
-      "high": 6.45,
-      "prices": 1,
-      "varieties": [
-       "Regular petrol (gasolina comum), average of 4,289 stations"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.1336075081725192,
-      "series": 1
      }
     ]
    },
@@ -44177,7 +43783,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.8094929259446086,
+     "usd": 0.809570711317174,
      "series": 1
     },
     "unusual": false,
@@ -44198,7 +43804,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.8094929259446086,
+      "usd": 0.809570711317174,
       "series": 1
      }
     ]
@@ -44685,7 +44291,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.6191591286196005,
+     "usd": 2.619243244979232,
      "series": 1
     },
     "unusual": false,
@@ -44706,7 +44312,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.6191591286196005,
+      "usd": 2.619243244979232,
       "series": 1
      }
     ]
@@ -44777,7 +44383,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.2819033345822404,
+     "usd": 2.281976619706248,
      "series": 1
     },
     "unusual": false,
@@ -44798,7 +44404,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.2819033345822404,
+      "usd": 2.281976619706248,
       "series": 1
      }
     ]
@@ -44869,7 +44475,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.224482149547717,
+     "usd": 2.224553590545112,
      "series": 1
     },
     "unusual": false,
@@ -44890,7 +44496,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.224482149547717,
+      "usd": 2.224553590545112,
       "series": 1
      }
     ]
@@ -44915,7 +44521,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.193469999464754,
+     "usd": 2.1935404444825077,
      "series": 1
     },
     "unusual": false,
@@ -44936,7 +44542,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.193469999464754,
+      "usd": 2.1935404444825077,
       "series": 1
      }
     ]
@@ -44961,7 +44567,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.180420703313172,
+     "usd": 2.1804907292424955,
      "series": 1
     },
     "unusual": false,
@@ -44982,7 +44588,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.180420703313172,
+      "usd": 2.1804907292424955,
       "series": 1
      }
     ]
@@ -45007,7 +44613,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.138413801960033,
+     "usd": 2.1384824788046126,
      "series": 1
     },
     "unusual": false,
@@ -45028,7 +44634,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.138413801960033,
+      "usd": 2.1384824788046126,
       "series": 1
      }
     ]
@@ -45053,7 +44659,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.1202911737943584,
+     "usd": 2.1203592686164523,
      "series": 1
     },
     "unusual": false,
@@ -45074,7 +44680,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.1202911737943584,
+      "usd": 2.1203592686164523,
       "series": 1
      }
     ]
@@ -45145,7 +44751,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0548655826468867,
+     "usd": 2.0549315762745572,
      "series": 1
     },
     "unusual": false,
@@ -45166,7 +44772,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0548655826468867,
+      "usd": 2.0549315762745572,
       "series": 1
      }
     ]
@@ -45191,7 +44797,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0403575442916018,
+     "usd": 2.0404230719821865,
      "series": 1
     },
     "unusual": false,
@@ -45212,7 +44818,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0403575442916018,
+      "usd": 2.0404230719821865,
       "series": 1
      }
     ]
@@ -45237,7 +44843,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0339646134703715,
+     "usd": 2.0340299358469442,
      "series": 1
     },
     "unusual": false,
@@ -45258,7 +44864,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0339646134703715,
+      "usd": 2.0340299358469442,
       "series": 1
      }
     ]
@@ -45283,7 +44889,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.026441149708291,
+     "usd": 2.026506230462896,
      "series": 1
     },
     "unusual": false,
@@ -45304,7 +44910,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.026441149708291,
+      "usd": 2.026506230462896,
       "series": 1
      }
     ]
@@ -45312,7 +44918,7 @@
    {
     "iso3": "FRA",
     "verdict": "disputed",
-    "spread": 1.1864322085829047,
+    "spread": 1.1863941066011485,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -45329,7 +44935,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0252529037092546,
+     "usd": 2.0253179463024025,
      "series": 1
     },
     "unusual": false,
@@ -45350,7 +44956,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0252529037092546,
+      "usd": 2.0253179463024025,
       "series": 1
      },
      {
@@ -45377,7 +44983,7 @@
    {
     "iso3": "IRL",
     "verdict": "disputed",
-    "spread": 1.2047869922393502,
+    "spread": 1.204748300798182,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -45394,7 +45000,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9990365572980786,
+     "usd": 1.9991007579326,
      "series": 1
     },
     "unusual": false,
@@ -45415,7 +45021,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9990365572980786,
+      "usd": 1.9991007579326,
       "series": 1
      },
      {
@@ -45505,7 +45111,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.95391532409142,
+     "usd": 1.953978075621976,
      "series": 1
     },
     "unusual": false,
@@ -45526,7 +45132,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.95391532409142,
+      "usd": 1.953978075621976,
       "series": 1
      }
     ]
@@ -45534,7 +45140,7 @@
    {
     "iso3": "LVA",
     "verdict": "disputed",
-    "spread": 1.1523857277310015,
+    "spread": 1.1523487191436954,
     "headline": {
      "source": "eu-oil",
      "origins": [
@@ -45551,7 +45157,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9522239469036022,
+     "usd": 1.9522866441142468,
      "series": 1
     },
     "unusual": false,
@@ -45572,7 +45178,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9522239469036022,
+      "usd": 1.9522866441142468,
       "series": 1
      },
      {
@@ -45616,7 +45222,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9504362254455923,
+     "usd": 1.9504988652421533,
      "series": 1
     },
     "unusual": false,
@@ -45637,7 +45243,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9504362254455923,
+      "usd": 1.9504988652421533,
       "series": 1
      }
     ]
@@ -45662,7 +45268,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9466466841513674,
+     "usd": 1.946709202243823,
      "series": 1
     },
     "unusual": false,
@@ -45683,7 +45289,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9466466841513674,
+      "usd": 1.946709202243823,
       "series": 1
      }
     ]
@@ -45708,7 +45314,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.924744420061018,
+     "usd": 1.9248062347450008,
      "series": 1
     },
     "unusual": false,
@@ -45729,7 +45335,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.924744420061018,
+      "usd": 1.9248062347450008,
       "series": 1
      }
     ]
@@ -45800,7 +45406,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9171728194338493,
+     "usd": 1.9172343909499105,
      "series": 1
     },
     "unusual": false,
@@ -45821,7 +45427,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9171728194338493,
+      "usd": 1.9172343909499105,
       "series": 1
      }
     ]
@@ -45846,7 +45452,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.8680083498367501,
+     "usd": 1.8680683423971227,
      "series": 1
     },
     "unusual": false,
@@ -45867,7 +45473,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.8680083498367501,
+      "usd": 1.8680683423971227,
       "series": 1
      }
     ]
@@ -45892,7 +45498,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.839105068779104,
+     "usd": 1.8391641330878261,
      "series": 1
     },
     "unusual": false,
@@ -45913,7 +45519,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.839105068779104,
+      "usd": 1.8391641330878261,
       "series": 1
      }
     ]
@@ -45938,7 +45544,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.8016485575121766,
+     "usd": 1.8017064188755192,
      "series": 1
     },
     "unusual": false,
@@ -45959,7 +45565,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.8016485575121766,
+      "usd": 1.8017064188755192,
       "series": 1
      }
     ]
@@ -46030,7 +45636,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7855804742279076,
+     "usd": 1.7856378195520919,
      "series": 1
     },
     "unusual": false,
@@ -46051,7 +45657,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7855804742279076,
+      "usd": 1.7856378195520919,
       "series": 1
      }
     ]
@@ -46107,43 +45713,62 @@
     "verdict": "single-source",
     "spread": null,
     "headline": {
-     "source": "knbs",
+     "source": "epra",
      "origins": [
-      "Kenya National Bureau of Statistics (KNBS)"
+      "Energy and Petroleum Regulatory Authority, Kenya"
      ],
-     "date": "2026-11-01",
+     "date": "2026-12-15",
      "currency": "KES",
-     "price": 228.77,
-     "low": 228.77,
-     "high": 228.77,
-     "prices": 1,
+     "price": 227.20685589519644,
+     "low": 221.52,
+     "high": 245.41,
+     "prices": 229,
      "varieties": [
-      "Diesel"
+      "Diesel, highest allowed price"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7630240443896426,
-     "series": 1
+     "usd": 1.7461332300583803,
+     "series": 229
     },
     "unusual": false,
     "sources": [
+     {
+      "source": "epra",
+      "origins": [
+       "Energy and Petroleum Regulatory Authority, Kenya"
+      ],
+      "date": "2026-12-15",
+      "currency": "KES",
+      "price": 227.20685589519644,
+      "low": 221.52,
+      "high": 245.41,
+      "prices": 229,
+      "varieties": [
+       "Diesel, highest allowed price"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.7461332300583803,
+      "series": 229
+     },
      {
       "source": "knbs",
       "origins": [
        "Kenya National Bureau of Statistics (KNBS)"
       ],
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "currency": "KES",
-      "price": 228.77,
-      "low": 228.77,
-      "high": 228.77,
+      "price": 225.77,
+      "low": 225.77,
+      "high": 225.77,
       "prices": 1,
       "varieties": [
        "Diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7630240443896426,
+      "usd": 1.7358911271720745,
       "series": 1
      }
     ]
@@ -46168,7 +45793,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.719388269549858,
+     "usd": 1.7194434890592216,
      "series": 1
     },
     "unusual": false,
@@ -46189,7 +45814,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.719388269549858,
+      "usd": 1.7194434890592216,
       "series": 1
      }
     ]
@@ -46214,7 +45839,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7051990385294753,
+     "usd": 1.7052538023405017,
      "series": 1
     },
     "unusual": false,
@@ -46235,7 +45860,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7051990385294753,
+      "usd": 1.7052538023405017,
       "series": 1
      }
     ]
@@ -46444,7 +46069,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6231808090267246,
+     "usd": 1.62323293875767,
      "series": 1
     },
     "unusual": false,
@@ -46465,7 +46090,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6231808090267246,
+      "usd": 1.62323293875767,
       "series": 1
      }
     ]
@@ -46812,7 +46437,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.2952951881389498,
+     "usd": 1.2953367875647668,
      "series": 1
     },
     "unusual": false,
@@ -46833,7 +46458,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.2952951881389498,
+      "usd": 1.2953367875647668,
       "series": 1
      }
     ]
@@ -46927,52 +46552,6 @@
       "unchangedSince": null,
       "usd": 1.2424145738625376,
       "series": 34
-     }
-    ]
-   },
-   {
-    "iso3": "BRA",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "anp-br",
-     "origins": [
-      "ANP (Brazilian petroleum regulator)"
-     ],
-     "date": "2026-12-19",
-     "currency": "BRL",
-     "price": 7.05,
-     "low": 7.05,
-     "high": 7.05,
-     "prices": 1,
-     "varieties": [
-      "S10 diesel, average of 2,950 stations"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.2390593693978698,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "anp-br",
-      "origins": [
-       "ANP (Brazilian petroleum regulator)"
-      ],
-      "date": "2026-12-19",
-      "currency": "BRL",
-      "price": 7.05,
-      "low": 7.05,
-      "high": 7.05,
-      "prices": 1,
-      "varieties": [
-       "S10 diesel, average of 2,950 stations"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.2390593693978698,
-      "series": 1
      }
     ]
    },
@@ -47088,7 +46667,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.0136676995508154,
+     "usd": 1.0137651043793692,
      "series": 1
     },
     "unusual": false,
@@ -47109,7 +46688,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.0136676995508154,
+      "usd": 1.0137651043793692,
       "series": 1
      }
     ]
@@ -48459,18 +48038,18 @@
      "origins": [
       "Kenya National Bureau of Statistics (KNBS)"
      ],
-     "date": "2026-11-01",
+     "date": "2026-12-01",
      "currency": "KES",
-     "price": 28.152800000000003,
-     "low": 28.152800000000003,
-     "high": 28.152800000000003,
+     "price": 28.0015,
+     "low": 28.0015,
+     "high": 28.0015,
      "prices": 1,
      "varieties": [
       "Electricity"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.21696054254007402,
+     "usd": 0.21529678609872366,
      "series": 1
     },
     "unusual": false,
@@ -48480,18 +48059,18 @@
       "origins": [
        "Kenya National Bureau of Statistics (KNBS)"
       ],
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "currency": "KES",
-      "price": 28.152800000000003,
-      "low": 28.152800000000003,
-      "high": 28.152800000000003,
+      "price": 28.0015,
+      "low": 28.0015,
+      "high": 28.0015,
       "prices": 1,
       "varieties": [
        "Electricity"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.21696054254007402,
+      "usd": 0.21529678609872366,
       "series": 1
      }
     ]
