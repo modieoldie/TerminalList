@@ -1,10 +1,7 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "sources": 25,
- "failed": [
-  "anp-br: fetch failed",
-  "mapa-es: fetch failed"
- ],
+ "failed": [],
  "crude": [
   {
    "name": "Brent",
@@ -415,7 +412,7 @@
    {
     "iso3": "HTI",
     "verdict": "disputed",
-    "spread": 2.059221926553249,
+    "spread": 2.060969992704824,
     "headline": {
      "source": "fao",
      "origins": [
@@ -423,17 +420,17 @@
      ],
      "date": "2026-11-24",
      "currency": "HTG",
-     "price": 393.4917346269482,
+     "price": 393.8257683575316,
      "low": 165.34669663865816,
      "high": 643.0149313725595,
-     "prices": 44,
+     "prices": 55,
      "varieties": [
       "Rice",
       "Rice (imported)"
      ],
-     "impliedRate": null,
+     "impliedRate": 131.17283950617283,
      "unchangedSince": null,
-     "usd": 3.000089468031017,
+     "usd": 3.002636233284017,
      "series": 11
     },
     "unusual": false,
@@ -445,17 +442,17 @@
       ],
       "date": "2026-11-24",
       "currency": "HTG",
-      "price": 393.4917346269482,
+      "price": 393.8257683575316,
       "low": 165.34669663865816,
       "high": 643.0149313725595,
-      "prices": 44,
+      "prices": 55,
       "varieties": [
        "Rice",
        "Rice (imported)"
       ],
-      "impliedRate": null,
+      "impliedRate": 131.17283950617283,
       "unchangedSince": null,
-      "usd": 3.000089468031017,
+      "usd": 3.002636233284017,
       "series": 11
      },
      {
@@ -1787,7 +1784,7 @@
    {
     "iso3": "COD",
     "verdict": "agrees",
-    "spread": 1.1699223815579516,
+    "spread": 1.1699223266764516,
     "headline": {
      "source": "fao",
      "origins": [
@@ -1795,17 +1792,17 @@
      ],
      "date": "2026-11-25",
      "currency": "CDF",
-     "price": 3552.874166666667,
+     "price": 3552.8740000000007,
      "low": 3055.56,
      "high": 4081.63,
-     "prices": 12,
+     "prices": 15,
      "varieties": [
       "Rice (milled)",
       "Rice (imported)"
      ],
-     "impliedRate": null,
+     "impliedRate": 2297.4135338345864,
      "unchangedSince": null,
-     "usd": 1.5519749467804735,
+     "usd": 1.5519748739767438,
      "series": 3
     },
     "unusual": false,
@@ -1817,17 +1814,17 @@
       ],
       "date": "2026-11-25",
       "currency": "CDF",
-      "price": 3552.874166666667,
+      "price": 3552.8740000000007,
       "low": 3055.56,
       "high": 4081.63,
-      "prices": 12,
+      "prices": 15,
       "varieties": [
        "Rice (milled)",
        "Rice (imported)"
       ],
-      "impliedRate": null,
+      "impliedRate": 2297.4135338345864,
       "unchangedSince": null,
-      "usd": 1.5519749467804735,
+      "usd": 1.5519748739767438,
       "series": 3
      },
      {
@@ -3947,7 +3944,7 @@
    {
     "iso3": "NGA",
     "verdict": "agrees",
-    "spread": 1.1587023645729941,
+    "spread": 1.1587020896537619,
     "headline": {
      "source": "fao",
      "origins": [
@@ -3955,17 +3952,17 @@
      ],
      "date": "2026-11-25",
      "currency": "NGN",
-     "price": 1204.2,
+     "price": 1204.2002857142854,
      "low": 928.2,
      "high": 1964.3,
-     "prices": 28,
+     "prices": 35,
      "varieties": [
       "Rice (milled)",
       "Rice (imported)"
      ],
-     "impliedRate": null,
+     "impliedRate": 1354.6896551724137,
      "unchangedSince": null,
-     "usd": 0.8708606637401738,
+     "usd": 0.8708608703647646,
      "series": 7
     },
     "unusual": false,
@@ -3977,17 +3974,17 @@
       ],
       "date": "2026-11-25",
       "currency": "NGN",
-      "price": 1204.2,
+      "price": 1204.2002857142854,
       "low": 928.2,
       "high": 1964.3,
-      "prices": 28,
+      "prices": 35,
       "varieties": [
        "Rice (milled)",
        "Rice (imported)"
       ],
-      "impliedRate": null,
+      "impliedRate": 1354.6896551724137,
       "unchangedSince": null,
-      "usd": 0.8708606637401738,
+      "usd": 0.8708608703647646,
       "series": 7
      },
      {
@@ -5106,7 +5103,7 @@
      "varieties": [
       "Rice (white)"
      ],
-     "impliedRate": null,
+     "impliedRate": 334.45000000000005,
      "unchangedSince": null,
      "usd": 0.6046696935983402,
      "series": 1
@@ -5127,7 +5124,7 @@
       "varieties": [
        "Rice (white)"
       ],
-      "impliedRate": null,
+      "impliedRate": 334.45000000000005,
       "unchangedSince": null,
       "usd": 0.6046696935983402,
       "series": 1
@@ -6146,8 +6143,8 @@
    },
    {
     "iso3": "HTI",
-    "verdict": "agrees",
-    "spread": 1.002077258573054,
+    "verdict": "single-source",
+    "spread": null,
     "headline": {
      "source": "fao",
      "origins": [
@@ -6155,16 +6152,16 @@
      ],
      "date": "2026-11-24",
      "currency": "HTG",
-     "price": 181.26897112978818,
+     "price": 180.94231954465087,
      "low": 128.60298627451192,
      "high": 275.57782773109693,
-     "prices": 24,
+     "prices": 30,
      "varieties": [
       "Wheat (flour, imported)"
      ],
-     "impliedRate": null,
+     "impliedRate": 131.14754098360655,
      "unchangedSince": null,
-     "usd": 1.3820446106266253,
+     "usd": 1.3795541288857187,
      "series": 6
     },
     "unusual": false,
@@ -6176,16 +6173,16 @@
       ],
       "date": "2026-11-24",
       "currency": "HTG",
-      "price": 181.26897112978818,
+      "price": 180.94231954465087,
       "low": 128.60298627451192,
       "high": 275.57782773109693,
-      "prices": 24,
+      "prices": 30,
       "varieties": [
        "Wheat (flour, imported)"
       ],
-      "impliedRate": null,
+      "impliedRate": 131.14754098360655,
       "unchangedSince": null,
-      "usd": 1.3820446106266253,
+      "usd": 1.3795541288857187,
       "series": 6
      },
      {
@@ -8422,7 +8419,7 @@
      "varieties": [
       "Wheat (flour)"
      ],
-     "impliedRate": null,
+     "impliedRate": 333.86923076923074,
      "unchangedSince": null,
      "usd": 0.650389391707009,
      "series": 1
@@ -8443,7 +8440,7 @@
       "varieties": [
        "Wheat (flour)"
       ],
-      "impliedRate": null,
+      "impliedRate": 333.86923076923074,
       "unchangedSince": null,
       "usd": 0.650389391707009,
       "series": 1
@@ -10186,7 +10183,7 @@
    {
     "iso3": "COD",
     "verdict": "agrees",
-    "spread": 1.202082462471954,
+    "spread": 1.2020822232565622,
     "headline": {
      "source": "fao",
      "origins": [
@@ -10194,16 +10191,16 @@
      ],
      "date": "2026-11-25",
      "currency": "CDF",
-     "price": 1675.0349999999999,
+     "price": 1675.0346666666667,
      "low": 1224.49,
      "high": 2800,
-     "prices": 12,
+     "prices": 15,
      "varieties": [
       "Maize (white)"
      ],
-     "impliedRate": null,
+     "impliedRate": 2297.616666666667,
      "unchangedSince": null,
-     "usd": 0.7316927740842017,
+     "usd": 0.7316926284767421,
      "series": 3
     },
     "unusual": false,
@@ -10215,16 +10212,16 @@
       ],
       "date": "2026-11-25",
       "currency": "CDF",
-      "price": 1675.0349999999999,
+      "price": 1675.0346666666667,
       "low": 1224.49,
       "high": 2800,
-      "prices": 12,
+      "prices": 15,
       "varieties": [
        "Maize (white)"
       ],
-      "impliedRate": null,
+      "impliedRate": 2297.616666666667,
       "unchangedSince": null,
-      "usd": 0.7316927740842017,
+      "usd": 0.7316926284767421,
       "series": 3
      },
      {
@@ -10360,7 +10357,7 @@
      "varieties": [
       "Maize"
      ],
-     "impliedRate": null,
+     "impliedRate": 1738.5846153846153,
      "unchangedSince": null,
      "usd": 0.6549349563699107,
      "series": 1
@@ -10381,7 +10378,7 @@
       "varieties": [
        "Maize"
       ],
-      "impliedRate": null,
+      "impliedRate": 1738.5846153846153,
       "unchangedSince": null,
       "usd": 0.6549349563699107,
       "series": 1
@@ -11274,16 +11271,16 @@
      ],
      "date": "2026-11-25",
      "currency": "NGN",
-     "price": 458.31875,
+     "price": 458.31899999999996,
      "low": 374.5,
      "high": 562.5,
-     "prices": 16,
+     "prices": 20,
      "varieties": [
       "Maize (white)"
      ],
-     "impliedRate": null,
+     "impliedRate": 1351.9992050874403,
      "unchangedSince": null,
-     "usd": 0.3314497349523059,
+     "usd": 0.331449915748823,
      "series": 4
     },
     "unusual": false,
@@ -11295,16 +11292,16 @@
       ],
       "date": "2026-11-25",
       "currency": "NGN",
-      "price": 458.31875,
+      "price": 458.31899999999996,
       "low": 374.5,
       "high": 562.5,
-      "prices": 16,
+      "prices": 20,
       "varieties": [
        "Maize (white)"
       ],
-      "impliedRate": null,
+      "impliedRate": 1351.9992050874403,
       "unchangedSince": null,
-      "usd": 0.3314497349523059,
+      "usd": 0.331449915748823,
       "series": 4
      }
     ]
@@ -12618,6 +12615,52 @@
       "unchangedSince": null,
       "usd": 1.3909074683189275,
       "series": 18
+     }
+    ]
+   },
+   {
+    "iso3": "ESP",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "mapa-es",
+     "origins": [
+      "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
+     ],
+     "date": "2026-10-01",
+     "currency": "EUR",
+     "price": 1.2258236119304133,
+     "low": 1.2258236119304133,
+     "high": 1.2258236119304133,
+     "prices": 1,
+     "varieties": [
+      "Sugar"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.3880443557918012,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "mapa-es",
+      "origins": [
+       "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
+      ],
+      "date": "2026-10-01",
+      "currency": "EUR",
+      "price": 1.2258236119304133,
+      "low": 1.2258236119304133,
+      "high": 1.2258236119304133,
+      "prices": 1,
+      "varieties": [
+       "Sugar"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.3880443557918012,
+      "series": 1
      }
     ]
    },
@@ -14392,7 +14435,7 @@
      "varieties": [
       "Sugar"
      ],
-     "impliedRate": null,
+     "impliedRate": 332.5099683544304,
      "unchangedSince": null,
      "usd": 0.7958700423970894,
      "series": 1
@@ -14413,7 +14456,7 @@
       "varieties": [
        "Sugar"
       ],
-      "impliedRate": null,
+      "impliedRate": 332.5099683544304,
       "unchangedSince": null,
       "usd": 0.7958700423970894,
       "series": 1
@@ -15616,7 +15659,7 @@
    {
     "iso3": "HTI",
     "verdict": "agrees",
-    "spread": 1.2857877497757375,
+    "spread": 1.2856200076498554,
     "headline": {
      "source": "fao",
      "origins": [
@@ -15624,16 +15667,16 @@
      ],
      "date": "2026-11-24",
      "currency": "HTG",
-     "price": 421.1893159785228,
+     "price": 421.13436819163235,
      "low": 396.2580785372226,
      "high": 447.7716287470616,
-     "prices": 8,
+     "prices": 10,
      "varieties": [
       "Vegetable oil (Alberto, imported)"
      ],
-     "impliedRate": null,
+     "impliedRate": 131.13321105124385,
      "unchangedSince": null,
-     "usd": 3.211263464307127,
+     "usd": 3.2108445272311097,
      "series": 2
     },
     "unusual": false,
@@ -15645,16 +15688,16 @@
       ],
       "date": "2026-11-24",
       "currency": "HTG",
-      "price": 421.1893159785228,
+      "price": 421.13436819163235,
       "low": 396.2580785372226,
       "high": 447.7716287470616,
-      "prices": 8,
+      "prices": 10,
       "varieties": [
        "Vegetable oil (Alberto, imported)"
       ],
-      "impliedRate": null,
+      "impliedRate": 131.13321105124385,
       "unchangedSince": null,
-      "usd": 3.211263464307127,
+      "usd": 3.2108445272311097,
       "series": 2
      },
      {
@@ -17285,6 +17328,52 @@
       "unchangedSince": null,
       "usd": 2.1047984640942055,
       "series": 46
+     }
+    ]
+   },
+   {
+    "iso3": "ESP",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "mapa-es",
+     "origins": [
+      "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
+     ],
+     "date": "2026-10-01",
+     "currency": "EUR",
+     "price": 1.8514701394755086,
+     "low": 1.8514701394755086,
+     "high": 1.8514701394755086,
+     "prices": 1,
+     "varieties": [
+      "Sunflower oil"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 2.0964865189445594,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "mapa-es",
+      "origins": [
+       "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
+      ],
+      "date": "2026-10-01",
+      "currency": "EUR",
+      "price": 1.8514701394755086,
+      "low": 1.8514701394755086,
+      "high": 1.8514701394755086,
+      "prices": 1,
+      "varieties": [
+       "Sunflower oil"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 2.0964865189445594,
+      "series": 1
      }
     ]
    },
@@ -20210,6 +20299,52 @@
     ]
    },
    {
+    "iso3": "ESP",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "mapa-es",
+     "origins": [
+      "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
+     ],
+     "date": "2026-10-01",
+     "currency": "EUR",
+     "price": 0.983003448461152,
+     "low": 0.983003448461152,
+     "high": 0.983003448461152,
+     "prices": 1,
+     "varieties": [
+      "Liquid milk"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.1130903133866497,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "mapa-es",
+      "origins": [
+       "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
+      ],
+      "date": "2026-10-01",
+      "currency": "EUR",
+      "price": 0.983003448461152,
+      "low": 0.983003448461152,
+      "high": 0.983003448461152,
+      "prices": 1,
+      "varieties": [
+       "Liquid milk"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.1130903133866497,
+      "series": 1
+     }
+    ]
+   },
+   {
     "iso3": "GMB",
     "verdict": "stale",
     "spread": null,
@@ -22941,7 +23076,7 @@
      "varieties": [
       "Eggs (medium size)"
      ],
-     "impliedRate": null,
+     "impliedRate": 343.5,
      "unchangedSince": null,
      "usd": 1.3523468743422438,
      "series": 1
@@ -22962,7 +23097,7 @@
       "varieties": [
        "Eggs (medium size)"
       ],
-      "impliedRate": null,
+      "impliedRate": 343.5,
       "unchangedSince": null,
       "usd": 1.3523468743422438,
       "series": 1
@@ -24374,6 +24509,52 @@
       "unchangedSince": null,
       "usd": 1.4934604153921582,
       "series": 6
+     }
+    ]
+   },
+   {
+    "iso3": "ESP",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "mapa-es",
+     "origins": [
+      "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
+     ],
+     "date": "2026-10-01",
+     "currency": "EUR",
+     "price": 1.2634798493282338,
+     "low": 1.2634798493282338,
+     "high": 1.2634798493282338,
+     "prices": 1,
+     "varieties": [
+      "Fresh potatoes"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.4306838736406122,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "mapa-es",
+      "origins": [
+       "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
+      ],
+      "date": "2026-10-01",
+      "currency": "EUR",
+      "price": 1.2634798493282338,
+      "low": 1.2634798493282338,
+      "high": 1.2634798493282338,
+      "prices": 1,
+      "varieties": [
+       "Fresh potatoes"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.4306838736406122,
+      "series": 1
      }
     ]
    },
@@ -26339,7 +26520,7 @@
      ],
      "date": "2026-11-30",
      "currency": "KGS",
-     "price": 42.27653846153846,
+     "price": 42.276538461538465,
      "low": 41.6,
      "high": 43.32,
      "prices": 26,
@@ -26348,7 +26529,7 @@
      ],
      "impliedRate": 87.59375,
      "unchangedSince": null,
-     "usd": 0.48305002812543946,
+     "usd": 0.4830500281254395,
      "series": 1
     },
     "unusual": false,
@@ -26360,7 +26541,7 @@
       ],
       "date": "2026-11-30",
       "currency": "KGS",
-      "price": 42.27653846153846,
+      "price": 42.276538461538465,
       "low": 41.6,
       "high": 43.32,
       "prices": 26,
@@ -26369,7 +26550,7 @@
       ],
       "impliedRate": 87.59375,
       "unchangedSince": null,
-      "usd": 0.48305002812543946,
+      "usd": 0.4830500281254395,
       "series": 1
      },
      {
@@ -27553,6 +27734,52 @@
     ]
    },
    {
+    "iso3": "ESP",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "mapa-es",
+     "origins": [
+      "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
+     ],
+     "date": "2026-10-01",
+     "currency": "EUR",
+     "price": 1.771193175797393,
+     "low": 1.771193175797393,
+     "high": 1.771193175797393,
+     "prices": 1,
+     "varieties": [
+      "Onions"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 2.005586013154794,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "mapa-es",
+      "origins": [
+       "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
+      ],
+      "date": "2026-10-01",
+      "currency": "EUR",
+      "price": 1.771193175797393,
+      "low": 1.771193175797393,
+      "high": 1.771193175797393,
+      "prices": 1,
+      "varieties": [
+       "Onions"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 2.005586013154794,
+      "series": 1
+     }
+    ]
+   },
+   {
     "iso3": "IDN",
     "verdict": "single-source",
     "spread": null,
@@ -27893,7 +28120,7 @@
       "Onions (red)",
       "Onions (imported)"
      ],
-     "impliedRate": null,
+     "impliedRate": 333.36397608370703,
      "unchangedSince": null,
      "usd": 1.6476719186938087,
      "series": 2
@@ -27915,7 +28142,7 @@
        "Onions (red)",
        "Onions (imported)"
       ],
-      "impliedRate": null,
+      "impliedRate": 333.36397608370703,
       "unchangedSince": null,
       "usd": 1.6476719186938087,
       "series": 2
@@ -30246,6 +30473,52 @@
       "unchangedSince": null,
       "usd": 3.4338081486351117,
       "series": 22
+     }
+    ]
+   },
+   {
+    "iso3": "ESP",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "mapa-es",
+     "origins": [
+      "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
+     ],
+     "date": "2026-10-01",
+     "currency": "EUR",
+     "price": 2.8315418414660583,
+     "low": 2.8315418414660583,
+     "high": 2.8315418414660583,
+     "prices": 1,
+     "varieties": [
+      "Tomatoes"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 3.206257109900081,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "mapa-es",
+      "origins": [
+       "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
+      ],
+      "date": "2026-10-01",
+      "currency": "EUR",
+      "price": 2.8315418414660583,
+      "low": 2.8315418414660583,
+      "high": 2.8315418414660583,
+      "prices": 1,
+      "varieties": [
+       "Tomatoes"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 3.206257109900081,
+      "series": 1
      }
     ]
    },
@@ -32999,7 +33272,7 @@
    {
     "iso3": "HTI",
     "verdict": "agrees",
-    "spread": 1.0542305099895848,
+    "spread": 1.0554129627172282,
     "headline": {
      "source": "fao",
      "origins": [
@@ -33007,17 +33280,17 @@
      ],
      "date": "2026-11-24",
      "currency": "HTG",
-     "price": 436.7908569537886,
+     "price": 437.2807730919772,
      "low": 275.57782773109693,
      "high": 676.0842707002912,
-     "prices": 48,
+     "prices": 60,
      "varieties": [
       "Beans (black)",
       "Beans (red)"
      ],
-     "impliedRate": null,
+     "impliedRate": 131.1682737964789,
      "unchangedSince": null,
-     "usd": 3.330213913950813,
+     "usd": 3.333949169655209,
      "series": 12
     },
     "unusual": false,
@@ -33029,17 +33302,17 @@
       ],
       "date": "2026-11-24",
       "currency": "HTG",
-      "price": 436.7908569537886,
+      "price": 437.2807730919772,
       "low": 275.57782773109693,
       "high": 676.0842707002912,
-      "prices": 48,
+      "prices": 60,
       "varieties": [
        "Beans (black)",
        "Beans (red)"
       ],
-      "impliedRate": null,
+      "impliedRate": 131.1682737964789,
       "unchangedSince": null,
-      "usd": 3.330213913950813,
+      "usd": 3.333949169655209,
       "series": 12
      },
      {
@@ -34725,11 +34998,11 @@
      "price": 3501.6999999999994,
      "low": 2500,
      "high": 4666.67,
-     "prices": 12,
+     "prices": 15,
      "varieties": [
       "Beans (mixed)"
      ],
-     "impliedRate": null,
+     "impliedRate": 2298.8522167487686,
      "unchangedSince": null,
      "usd": 1.5296209255392568,
      "series": 3
@@ -34746,11 +35019,11 @@
       "price": 3501.6999999999994,
       "low": 2500,
       "high": 4666.67,
-      "prices": 12,
+      "prices": 15,
       "varieties": [
        "Beans (mixed)"
       ],
-      "impliedRate": null,
+      "impliedRate": 2298.8522167487686,
       "unchangedSince": null,
       "usd": 1.5296209255392568,
       "series": 3
@@ -36081,6 +36354,52 @@
     ]
    },
    {
+    "iso3": "ESP",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "mapa-es",
+     "origins": [
+      "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
+     ],
+     "date": "2026-10-01",
+     "currency": "EUR",
+     "price": 5.624644743552587,
+     "low": 5.624644743552587,
+     "high": 5.624644743552587,
+     "prices": 1,
+     "varieties": [
+      "Fresh chicken, all cuts bought"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 6.368988420224188,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "mapa-es",
+      "origins": [
+       "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
+      ],
+      "date": "2026-10-01",
+      "currency": "EUR",
+      "price": 5.624644743552587,
+      "low": 5.624644743552587,
+      "high": 5.624644743552587,
+      "prices": 1,
+      "varieties": [
+       "Fresh chicken, all cuts bought"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 6.368988420224188,
+      "series": 1
+     }
+    ]
+   },
+   {
     "iso3": "GBR",
     "verdict": "single-source",
     "spread": null,
@@ -36734,7 +37053,7 @@
      "varieties": [
       "Chicken (fresh)"
      ],
-     "impliedRate": null,
+     "impliedRate": 333.4460297766749,
      "unchangedSince": null,
      "usd": 4.052214571368434,
      "series": 1
@@ -36755,7 +37074,7 @@
       "varieties": [
        "Chicken (fresh)"
       ],
-      "impliedRate": null,
+      "impliedRate": 333.4460297766749,
       "unchangedSince": null,
       "usd": 4.052214571368434,
       "series": 1
@@ -38493,6 +38812,52 @@
       "impliedRate": 3.2365026278069755,
       "unchangedSince": null,
       "usd": 21.146942215839914,
+      "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "ESP",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "mapa-es",
+     "origins": [
+      "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
+     ],
+     "date": "2026-10-01",
+     "currency": "EUR",
+     "price": 15.430751199604734,
+     "low": 15.430751199604734,
+     "high": 15.430751199604734,
+     "prices": 1,
+     "varieties": [
+      "Fresh beef, all cuts bought"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 17.472796983008994,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "mapa-es",
+      "origins": [
+       "Spanish Ministry of Agriculture, Fisheries and Food (household panel)"
+      ],
+      "date": "2026-10-01",
+      "currency": "EUR",
+      "price": 15.430751199604734,
+      "low": 15.430751199604734,
+      "high": 15.430751199604734,
+      "prices": 1,
+      "varieties": [
+       "Fresh beef, all cuts bought"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 17.472796983008994,
       "series": 1
      }
     ]
@@ -41300,18 +41665,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 2.08752,
-     "low": 2.08752,
-     "high": 2.08752,
+     "price": 2.09183,
+     "low": 2.09183,
+     "high": 2.09183,
      "prices": 1,
      "varieties": [
       "Euro-super 95"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.2347450006423157,
+     "usd": 2.2352670891080644,
      "series": 1
     },
     "unusual": false,
@@ -41321,18 +41686,64 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 2.08752,
-      "low": 2.08752,
-      "high": 2.08752,
+      "price": 2.09183,
+      "low": 2.09183,
+      "high": 2.09183,
       "prices": 1,
       "varieties": [
        "Euro-super 95"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.2347450006423157,
+      "usd": 2.2352670891080644,
+      "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "FIN",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "eu-oil",
+     "origins": [
+      "National ministries via European Commission"
+     ],
+     "date": "2026-12-28",
+     "currency": "EUR",
+     "price": 2.082952380952381,
+     "low": 2.082952380952381,
+     "high": 2.082952380952381,
+     "prices": 1,
+     "varieties": [
+      "Euro-super 95"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 2.2257807304236676,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "eu-oil",
+      "origins": [
+       "National ministries via European Commission"
+      ],
+      "date": "2026-12-28",
+      "currency": "EUR",
+      "price": 2.082952380952381,
+      "low": 2.082952380952381,
+      "high": 2.082952380952381,
+      "prices": 1,
+      "varieties": [
+       "Euro-super 95"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 2.2257807304236676,
       "series": 1
      }
     ]
@@ -41384,52 +41795,6 @@
     ]
    },
    {
-    "iso3": "FIN",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "eu-oil",
-     "origins": [
-      "National ministries via European Commission"
-     ],
-     "date": "2026-12-21",
-     "currency": "EUR",
-     "price": 2.0732500000000003,
-     "low": 2.0732500000000003,
-     "high": 2.0732500000000003,
-     "prices": 1,
-     "varieties": [
-      "Euro-super 95"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 2.2194685907592175,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "eu-oil",
-      "origins": [
-       "National ministries via European Commission"
-      ],
-      "date": "2026-12-21",
-      "currency": "EUR",
-      "price": 2.0732500000000003,
-      "low": 2.0732500000000003,
-      "high": 2.0732500000000003,
-      "prices": 1,
-      "varieties": [
-       "Euro-super 95"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 2.2194685907592175,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "DNK",
     "verdict": "single-source",
     "spread": null,
@@ -41438,18 +41803,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 2.0559947563438876,
-     "low": 2.0559947563438876,
-     "high": 2.0559947563438876,
+     "price": 2.042891353499137,
+     "low": 2.042891353499137,
+     "high": 2.042891353499137,
      "prices": 1,
      "varieties": [
       "Euro-super 95"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.2009963991177663,
+     "usd": 2.1829727124575373,
      "series": 1
     },
     "unusual": false,
@@ -41459,18 +41824,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 2.0559947563438876,
-      "low": 2.0559947563438876,
-      "high": 2.0559947563438876,
+      "price": 2.042891353499137,
+      "low": 2.042891353499137,
+      "high": 2.042891353499137,
       "prices": 1,
       "varieties": [
        "Euro-super 95"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.2009963991177663,
+      "usd": 2.1829727124575373,
       "series": 1
      }
     ]
@@ -41478,24 +41843,24 @@
    {
     "iso3": "FRA",
     "verdict": "agrees",
-    "spread": 1.106433744625894,
+    "spread": 1.1030416603244624,
     "headline": {
      "source": "eu-oil",
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.93426,
-     "low": 1.93426,
-     "high": 1.93426,
+     "price": 1.94376,
+     "low": 1.94376,
+     "high": 1.94376,
      "prices": 1,
      "varieties": [
       "Euro-super 95"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0706761443925834,
+     "usd": 2.077043907547311,
      "series": 1
     },
     "unusual": false,
@@ -41505,18 +41870,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.93426,
-      "low": 1.93426,
-      "high": 1.93426,
+      "price": 1.94376,
+      "low": 1.94376,
+      "high": 1.94376,
       "prices": 1,
       "varieties": [
        "Euro-super 95"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0706761443925834,
+      "usd": 2.077043907547311,
       "series": 1
      },
      {
@@ -41549,18 +41914,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.904,
-     "low": 1.904,
-     "high": 1.904,
+     "price": 1.919,
+     "low": 1.919,
+     "high": 1.919,
      "prices": 1,
      "varieties": [
       "Euro-super 95"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.038282019440757,
+     "usd": 2.0505861107252383,
      "series": 1
     },
     "unusual": false,
@@ -41570,18 +41935,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.904,
-      "low": 1.904,
-      "high": 1.904,
+      "price": 1.919,
+      "low": 1.919,
+      "high": 1.919,
       "prices": 1,
       "varieties": [
        "Euro-super 95"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.038282019440757,
+      "usd": 2.0505861107252383,
       "series": 1
      }
     ]
@@ -41595,18 +41960,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.882,
-     "low": 1.882,
-     "high": 1.882,
+     "price": 1.894,
+     "low": 1.894,
+     "high": 1.894,
      "prices": 1,
      "varieties": [
       "Euro-super 95"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.014730441485034,
+     "usd": 2.023871857068057,
      "series": 1
     },
     "unusual": false,
@@ -41616,18 +41981,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.882,
-      "low": 1.882,
-      "high": 1.882,
+      "price": 1.894,
+      "low": 1.894,
+      "high": 1.894,
       "prices": 1,
       "varieties": [
        "Euro-super 95"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.014730441485034,
+      "usd": 2.023871857068057,
       "series": 1
      }
     ]
@@ -41641,18 +42006,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.86761,
-     "low": 1.86761,
-     "high": 1.86761,
+     "price": 1.86046,
+     "low": 1.86046,
+     "high": 1.86046,
      "prices": 1,
      "varieties": [
       "Euro-super 95"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9993255684494498,
+     "usd": 1.9880320143615826,
      "series": 1
     },
     "unusual": false,
@@ -41662,18 +42027,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.86761,
-      "low": 1.86761,
-      "high": 1.86761,
+      "price": 1.86046,
+      "low": 1.86046,
+      "high": 1.86046,
       "prices": 1,
       "varieties": [
        "Euro-super 95"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9993255684494498,
+      "usd": 1.9880320143615826,
       "series": 1
      }
     ]
@@ -41687,18 +42052,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.832,
-     "low": 1.832,
-     "high": 1.832,
+     "price": 1.843,
+     "low": 1.843,
+     "high": 1.843,
      "prices": 1,
      "varieties": [
       "Euro-super 95"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9612041279493,
+     "usd": 1.9693747796074073,
      "series": 1
     },
     "unusual": false,
@@ -41708,18 +42073,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.832,
-      "low": 1.832,
-      "high": 1.832,
+      "price": 1.843,
+      "low": 1.843,
+      "high": 1.843,
       "prices": 1,
       "varieties": [
        "Euro-super 95"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9612041279493,
+      "usd": 1.9693747796074073,
       "series": 1
      }
     ]
@@ -41865,72 +42230,26 @@
     ]
    },
    {
-    "iso3": "BEL",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "eu-oil",
-     "origins": [
-      "National ministries via European Commission"
-     ],
-     "date": "2026-12-21",
-     "currency": "EUR",
-     "price": 1.69157,
-     "low": 1.69157,
-     "high": 1.69157,
-     "prices": 1,
-     "varieties": [
-      "Euro-super 95"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.810870123752837,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "eu-oil",
-      "origins": [
-       "National ministries via European Commission"
-      ],
-      "date": "2026-12-21",
-      "currency": "EUR",
-      "price": 1.69157,
-      "low": 1.69157,
-      "high": 1.69157,
-      "prices": 1,
-      "varieties": [
-       "Euro-super 95"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.810870123752837,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "IRL",
     "verdict": "disputed",
-    "spread": 1.211255303716494,
+    "spread": 1.2256617696708338,
     "headline": {
      "source": "eu-oil",
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.6893000000000002,
-     "low": 1.6893000000000002,
-     "high": 1.6893000000000002,
+     "price": 1.6725,
+     "low": 1.6725,
+     "high": 1.6725,
      "prices": 1,
      "varieties": [
       "Euro-super 95"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.808440029118315,
+     "usd": 1.7871835696654308,
      "series": 1
     },
     "unusual": false,
@@ -41940,18 +42259,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.6893000000000002,
-      "low": 1.6893000000000002,
-      "high": 1.6893000000000002,
+      "price": 1.6725,
+      "low": 1.6725,
+      "high": 1.6725,
       "prices": 1,
       "varieties": [
        "Euro-super 95"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.808440029118315,
+      "usd": 1.7871835696654308,
       "series": 1
      },
      {
@@ -41984,18 +42303,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.6722909811546518,
-     "low": 1.6722909811546518,
-     "high": 1.6722909811546518,
+     "price": 1.672350290724849,
+     "low": 1.672350290724849,
+     "high": 1.672350290724849,
      "prices": 1,
      "varieties": [
       "Euro-super 95"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7902314276052882,
+     "usd": 1.787023594803382,
      "series": 1
     },
     "unusual": false,
@@ -42005,24 +42324,24 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.6722909811546518,
-      "low": 1.6722909811546518,
-      "high": 1.6722909811546518,
+      "price": 1.672350290724849,
+      "low": 1.672350290724849,
+      "high": 1.672350290724849,
       "prices": 1,
       "varieties": [
        "Euro-super 95"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7902314276052882,
+      "usd": 1.787023594803382,
       "series": 1
      }
     ]
    },
    {
-    "iso3": "LTU",
+    "iso3": "BEL",
     "verdict": "single-source",
     "spread": null,
     "headline": {
@@ -42030,18 +42349,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.6496099999999998,
-     "low": 1.6496099999999998,
-     "high": 1.6496099999999998,
+     "price": 1.6644100000000002,
+     "low": 1.6644100000000002,
+     "high": 1.6644100000000002,
      "prices": 1,
      "varieties": [
       "Euro-super 95"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7659508414336487,
+     "usd": 1.7785388371819668,
      "series": 1
     },
     "unusual": false,
@@ -42051,18 +42370,64 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.6496099999999998,
-      "low": 1.6496099999999998,
-      "high": 1.6496099999999998,
+      "price": 1.6644100000000002,
+      "low": 1.6644100000000002,
+      "high": 1.6644100000000002,
       "prices": 1,
       "varieties": [
        "Euro-super 95"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7659508414336487,
+      "usd": 1.7785388371819668,
+      "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "AUT",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "eu-oil",
+     "origins": [
+      "National ministries via European Commission"
+     ],
+     "date": "2026-12-28",
+     "currency": "EUR",
+     "price": 1.653,
+     "low": 1.653,
+     "high": 1.653,
+     "prices": 1,
+     "varieties": [
+      "Euro-super 95"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.7663464518128291,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "eu-oil",
+      "origins": [
+       "National ministries via European Commission"
+      ],
+      "date": "2026-12-28",
+      "currency": "EUR",
+      "price": 1.653,
+      "low": 1.653,
+      "high": 1.653,
+      "prices": 1,
+      "varieties": [
+       "Euro-super 95"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.7663464518128291,
       "series": 1
      }
     ]
@@ -42070,24 +42435,24 @@
    {
     "iso3": "LVA",
     "verdict": "agrees",
-    "spread": 1.1279254285718179,
+    "spread": 1.1257441849596348,
     "headline": {
      "source": "eu-oil",
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.6438,
-     "low": 1.6438,
-     "high": 1.6438,
+     "price": 1.65,
+     "low": 1.65,
+     "high": 1.65,
      "prices": 1,
      "varieties": [
       "Euro-super 95"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7597310838007965,
+     "usd": 1.7631407413739673,
      "series": 1
     },
     "unusual": false,
@@ -42097,18 +42462,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.6438,
-      "low": 1.6438,
-      "high": 1.6438,
+      "price": 1.65,
+      "low": 1.65,
+      "high": 1.65,
       "prices": 1,
       "varieties": [
        "Euro-super 95"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7597310838007965,
+      "usd": 1.7631407413739673,
       "series": 1
      },
      {
@@ -42133,52 +42498,6 @@
     ]
    },
    {
-    "iso3": "AUT",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "eu-oil",
-     "origins": [
-      "National ministries via European Commission"
-     ],
-     "date": "2026-12-21",
-     "currency": "EUR",
-     "price": 1.636,
-     "low": 1.636,
-     "high": 1.636,
-     "prices": 1,
-     "varieties": [
-      "Euro-super 95"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.7513809788892218,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "eu-oil",
-      "origins": [
-       "National ministries via European Commission"
-      ],
-      "date": "2026-12-21",
-      "currency": "EUR",
-      "price": 1.636,
-      "low": 1.636,
-      "high": 1.636,
-      "prices": 1,
-      "varieties": [
-       "Euro-super 95"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.7513809788892218,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "EST",
     "verdict": "single-source",
     "spread": null,
@@ -42187,18 +42506,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.633,
-     "low": 1.633,
-     "high": 1.633,
+     "price": 1.638,
+     "low": 1.638,
+     "high": 1.638,
      "prices": 1,
      "varieties": [
       "Euro-super 95"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.748169400077078,
+     "usd": 1.7503178996185202,
      "series": 1
     },
     "unusual": false,
@@ -42208,18 +42527,64 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.633,
-      "low": 1.633,
-      "high": 1.633,
+      "price": 1.638,
+      "low": 1.638,
+      "high": 1.638,
       "prices": 1,
       "varieties": [
        "Euro-super 95"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.748169400077078,
+      "usd": 1.7503178996185202,
+      "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "LTU",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "eu-oil",
+     "origins": [
+      "National ministries via European Commission"
+     ],
+     "date": "2026-12-28",
+     "currency": "EUR",
+     "price": 1.6348900000000002,
+     "low": 1.6348900000000002,
+     "high": 1.6348900000000002,
+     "prices": 1,
+     "varieties": [
+      "Euro-super 95"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.7469946464635673,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "eu-oil",
+      "origins": [
+       "National ministries via European Commission"
+      ],
+      "date": "2026-12-28",
+      "currency": "EUR",
+      "price": 1.6348900000000002,
+      "low": 1.6348900000000002,
+      "high": 1.6348900000000002,
+      "prices": 1,
+      "varieties": [
+       "Euro-super 95"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.7469946464635673,
       "series": 1
      }
     ]
@@ -42227,7 +42592,7 @@
    {
     "iso3": "KEN",
     "verdict": "agrees",
-    "spread": 1.0052945589399005,
+    "spread": 1.0052945589399014,
     "headline": {
      "source": "epra",
      "origins": [
@@ -42235,7 +42600,7 @@
      ],
      "date": "2026-12-15",
      "currency": "KES",
-     "price": 226.14475982532733,
+     "price": 226.14475982532755,
      "low": 220.72,
      "high": 244.62,
      "prices": 229,
@@ -42244,7 +42609,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7379707948457372,
+     "usd": 1.7379707948457388,
      "series": 229
     },
     "unusual": false,
@@ -42256,7 +42621,7 @@
       ],
       "date": "2026-12-15",
       "currency": "KES",
-      "price": 226.14475982532733,
+      "price": 226.14475982532755,
       "low": 220.72,
       "high": 244.62,
       "prices": 229,
@@ -42265,7 +42630,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7379707948457372,
+      "usd": 1.7379707948457388,
       "series": 229
      },
      {
@@ -42298,18 +42663,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.6222824878851196,
-     "low": 1.6222824878851196,
-     "high": 1.6222824878851196,
+     "price": 1.6214002759602975,
+     "low": 1.6214002759602975,
+     "high": 1.6214002759602975,
      "prices": 1,
      "varieties": [
       "Euro-super 95"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7366960218013956,
+     "usd": 1.7325799300730873,
      "series": 1
     },
     "unusual": false,
@@ -42319,64 +42684,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.6222824878851196,
-      "low": 1.6222824878851196,
-      "high": 1.6222824878851196,
+      "price": 1.6214002759602975,
+      "low": 1.6214002759602975,
+      "high": 1.6214002759602975,
       "prices": 1,
       "varieties": [
        "Euro-super 95"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7366960218013956,
-      "series": 1
-     }
-    ]
-   },
-   {
-    "iso3": "HRV",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "eu-oil",
-     "origins": [
-      "National ministries via European Commission"
-     ],
-     "date": "2026-12-21",
-     "currency": "EUR",
-     "price": 1.61517,
-     "low": 1.61517,
-     "high": 1.61517,
-     "prices": 1,
-     "varieties": [
-      "Euro-super 95"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.7290819166702351,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "eu-oil",
-      "origins": [
-       "National ministries via European Commission"
-      ],
-      "date": "2026-12-21",
-      "currency": "EUR",
-      "price": 1.61517,
-      "low": 1.61517,
-      "high": 1.61517,
-      "prices": 1,
-      "varieties": [
-       "Euro-super 95"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.7290819166702351,
+      "usd": 1.7325799300730873,
       "series": 1
      }
     ]
@@ -42428,7 +42747,7 @@
     ]
    },
    {
-    "iso3": "HUN",
+    "iso3": "HRV",
     "verdict": "single-source",
     "spread": null,
     "headline": {
@@ -42436,18 +42755,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.5744173385590794,
-     "low": 1.5744173385590794,
-     "high": 1.5744173385590794,
+     "price": 1.60717,
+     "low": 1.60717,
+     "high": 1.60717,
      "prices": 1,
      "varieties": [
       "Euro-super 95"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6854551219961884,
+     "usd": 1.7173738820084843,
      "series": 1
     },
     "unusual": false,
@@ -42457,18 +42776,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.5744173385590794,
-      "low": 1.5744173385590794,
-      "high": 1.5744173385590794,
+      "price": 1.60717,
+      "low": 1.60717,
+      "high": 1.60717,
       "prices": 1,
       "varieties": [
        "Euro-super 95"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6854551219961884,
+      "usd": 1.7173738820084843,
       "series": 1
      }
     ]
@@ -42482,18 +42801,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.558,
-     "low": 1.558,
-     "high": 1.558,
+     "price": 1.583,
+     "low": 1.583,
+     "high": 1.583,
      "prices": 1,
      "varieties": [
       "Euro-super 95"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6678799297734768,
+     "usd": 1.6915465415727213,
      "series": 1
     },
     "unusual": false,
@@ -42503,18 +42822,64 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.558,
-      "low": 1.558,
-      "high": 1.558,
+      "price": 1.583,
+      "low": 1.583,
+      "high": 1.583,
       "prices": 1,
       "varieties": [
        "Euro-super 95"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6678799297734768,
+      "usd": 1.6915465415727213,
+      "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "HUN",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "eu-oil",
+     "origins": [
+      "National ministries via European Commission"
+     ],
+     "date": "2026-12-28",
+     "currency": "EUR",
+     "price": 1.5724807858671246,
+     "low": 1.5724807858671246,
+     "high": 1.5724807858671246,
+     "prices": 1,
+     "varieties": [
+      "Euro-super 95"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.680306023387928,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "eu-oil",
+      "origins": [
+       "National ministries via European Commission"
+      ],
+      "date": "2026-12-28",
+      "currency": "EUR",
+      "price": 1.5724807858671246,
+      "low": 1.5724807858671246,
+      "high": 1.5724807858671246,
+      "prices": 1,
+      "varieties": [
+       "Euro-super 95"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.680306023387928,
       "series": 1
      }
     ]
@@ -42566,6 +42931,52 @@
     ]
    },
    {
+    "iso3": "SVN",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "eu-oil",
+     "origins": [
+      "National ministries via European Commission"
+     ],
+     "date": "2026-12-28",
+     "currency": "EUR",
+     "price": 1.5459100000000001,
+     "low": 1.5459100000000001,
+     "high": 1.5459100000000001,
+     "prices": 1,
+     "varieties": [
+      "Euro-super 95"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.6519132748469274,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "eu-oil",
+      "origins": [
+       "National ministries via European Commission"
+      ],
+      "date": "2026-12-28",
+      "currency": "EUR",
+      "price": 1.5459100000000001,
+      "low": 1.5459100000000001,
+      "high": 1.5459100000000001,
+      "prices": 1,
+      "varieties": [
+       "Euro-super 95"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.6519132748469274,
+      "series": 1
+     }
+    ]
+   },
+   {
     "iso3": "SVK",
     "verdict": "single-source",
     "spread": null,
@@ -42574,7 +42985,7 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
      "price": 1.543,
      "low": 1.543,
@@ -42585,7 +42996,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6518220357127564,
+     "usd": 1.6488037357212313,
      "series": 1
     },
     "unusual": false,
@@ -42595,7 +43006,7 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
       "price": 1.543,
       "low": 1.543,
@@ -42606,7 +43017,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6518220357127564,
+      "usd": 1.6488037357212313,
       "series": 1
      }
     ]
@@ -42620,18 +43031,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.5270099220121678,
-     "low": 1.5270099220121678,
-     "high": 1.5270099220121678,
+     "price": 1.536136715882209,
+     "low": 1.536136715882209,
+     "high": 1.536136715882209,
      "prices": 1,
      "varieties": [
       "Euro-super 95"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.6347042371560054,
+     "usd": 1.6414698352074724,
      "series": 1
     },
     "unusual": false,
@@ -42641,18 +43052,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.5270099220121678,
-      "low": 1.5270099220121678,
-      "high": 1.5270099220121678,
+      "price": 1.536136715882209,
+      "low": 1.536136715882209,
+      "high": 1.536136715882209,
       "prices": 1,
       "varieties": [
        "Euro-super 95"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.6347042371560054,
+      "usd": 1.6414698352074724,
       "series": 1
      }
     ]
@@ -42750,98 +43161,6 @@
     ]
    },
    {
-    "iso3": "SVN",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "eu-oil",
-     "origins": [
-      "National ministries via European Commission"
-     ],
-     "date": "2026-12-21",
-     "currency": "EUR",
-     "price": 1.4653900000000002,
-     "low": 1.4653900000000002,
-     "high": 1.4653900000000002,
-     "prices": 1,
-     "varieties": [
-      "Euro-super 95"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.5687384918425902,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "eu-oil",
-      "origins": [
-       "National ministries via European Commission"
-      ],
-      "date": "2026-12-21",
-      "currency": "EUR",
-      "price": 1.4653900000000002,
-      "low": 1.4653900000000002,
-      "high": 1.4653900000000002,
-      "prices": 1,
-      "varieties": [
-       "Euro-super 95"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.5687384918425902,
-      "series": 1
-     }
-    ]
-   },
-   {
-    "iso3": "CYP",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "eu-oil",
-     "origins": [
-      "National ministries via European Commission"
-     ],
-     "date": "2026-12-21",
-     "currency": "EUR",
-     "price": 1.4591500000000002,
-     "low": 1.4591500000000002,
-     "high": 1.4591500000000002,
-     "prices": 1,
-     "varieties": [
-      "Euro-super 95"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.5620584079133304,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "eu-oil",
-      "origins": [
-       "National ministries via European Commission"
-      ],
-      "date": "2026-12-21",
-      "currency": "EUR",
-      "price": 1.4591500000000002,
-      "low": 1.4591500000000002,
-      "high": 1.4591500000000002,
-      "prices": 1,
-      "varieties": [
-       "Euro-super 95"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.5620584079133304,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "TLS",
     "verdict": "stale",
     "spread": null,
@@ -42888,7 +43207,7 @@
     ]
    },
    {
-    "iso3": "ESP",
+    "iso3": "CYP",
     "verdict": "single-source",
     "spread": null,
     "headline": {
@@ -42896,18 +43215,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.427885005,
-     "low": 1.427885005,
-     "high": 1.427885005,
+     "price": 1.45457,
+     "low": 1.45457,
+     "high": 1.45457,
      "prices": 1,
      "varieties": [
       "Euro-super 95"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.5285884094120672,
+     "usd": 1.5543100776850494,
      "series": 1
     },
     "unusual": false,
@@ -42917,18 +43236,64 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.427885005,
-      "low": 1.427885005,
-      "high": 1.427885005,
+      "price": 1.45457,
+      "low": 1.45457,
+      "high": 1.45457,
       "prices": 1,
       "varieties": [
        "Euro-super 95"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.5285884094120672,
+      "usd": 1.5543100776850494,
+      "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "ESP",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "eu-oil",
+     "origins": [
+      "National ministries via European Commission"
+     ],
+     "date": "2026-12-28",
+     "currency": "EUR",
+     "price": 1.4292957880000001,
+     "low": 1.4292957880000001,
+     "high": 1.4292957880000001,
+     "prices": 1,
+     "varieties": [
+      "Euro-super 95"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.5273028092709147,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "eu-oil",
+      "origins": [
+       "National ministries via European Commission"
+      ],
+      "date": "2026-12-28",
+      "currency": "EUR",
+      "price": 1.4292957880000001,
+      "low": 1.4292957880000001,
+      "high": 1.4292957880000001,
+      "prices": 1,
+      "varieties": [
+       "Euro-super 95"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.5273028092709147,
       "series": 1
      }
     ]
@@ -42988,7 +43353,7 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
      "price": 1.4038,
      "low": 1.4038,
@@ -42999,7 +43364,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.5028047788292724,
+     "usd": 1.5000587713580456,
      "series": 1
     },
     "unusual": false,
@@ -43009,7 +43374,7 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
       "price": 1.4038,
       "low": 1.4038,
@@ -43020,7 +43385,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.5028047788292724,
+      "usd": 1.5000587713580456,
       "series": 1
      }
     ]
@@ -43172,7 +43537,7 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
      "price": 1.34,
      "low": 1.34,
@@ -43183,7 +43548,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.434505202757676,
+     "usd": 1.431883996024919,
      "series": 1
     },
     "unusual": false,
@@ -43193,7 +43558,7 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
       "price": 1.34,
       "low": 1.34,
@@ -43204,7 +43569,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.434505202757676,
+      "usd": 1.431883996024919,
       "series": 1
      }
     ]
@@ -43252,52 +43617,6 @@
       "unchangedSince": null,
       "usd": 1.419230035691905,
       "series": 28
-     }
-    ]
-   },
-   {
-    "iso3": "POL",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "eu-oil",
-     "origins": [
-      "National ministries via European Commission"
-     ],
-     "date": "2026-12-21",
-     "currency": "EUR",
-     "price": 1.3111461719798012,
-     "low": 1.3111461719798012,
-     "high": 1.3111461719798012,
-     "prices": 1,
-     "varieties": [
-      "Euro-super 95"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.4036164218513696,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "eu-oil",
-      "origins": [
-       "National ministries via European Commission"
-      ],
-      "date": "2026-12-21",
-      "currency": "EUR",
-      "price": 1.3111461719798012,
-      "low": 1.3111461719798012,
-      "high": 1.3111461719798012,
-      "prices": 1,
-      "varieties": [
-       "Euro-super 95"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.4036164218513696,
-      "series": 1
      }
     ]
    },
@@ -43394,6 +43713,52 @@
     ]
    },
    {
+    "iso3": "POL",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "eu-oil",
+     "origins": [
+      "National ministries via European Commission"
+     ],
+     "date": "2026-12-28",
+     "currency": "EUR",
+     "price": 1.3063297638637923,
+     "low": 1.3063297638637923,
+     "high": 1.3063297638637923,
+     "prices": 1,
+     "varieties": [
+      "Euro-super 95"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.3959049868713251,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "eu-oil",
+      "origins": [
+       "National ministries via European Commission"
+      ],
+      "date": "2026-12-28",
+      "currency": "EUR",
+      "price": 1.3063297638637923,
+      "low": 1.3063297638637923,
+      "high": 1.3063297638637923,
+      "prices": 1,
+      "varieties": [
+       "Euro-super 95"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.3959049868713251,
+      "series": 1
+     }
+    ]
+   },
+   {
     "iso3": "CIV",
     "verdict": "single-source",
     "spread": null,
@@ -43436,6 +43801,52 @@
       "unchangedSince": null,
       "usd": 1.2257382542788384,
       "series": 9
+     }
+    ]
+   },
+   {
+    "iso3": "BRA",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "anp-br",
+     "origins": [
+      "ANP (Brazilian petroleum regulator)"
+     ],
+     "date": "2026-12-26",
+     "currency": "BRL",
+     "price": 6.44,
+     "low": 6.44,
+     "high": 6.44,
+     "prices": 1,
+     "varieties": [
+      "Regular petrol (gasolina comum), average of 4,205 stations"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.1392584206057175,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "anp-br",
+      "origins": [
+       "ANP (Brazilian petroleum regulator)"
+      ],
+      "date": "2026-12-26",
+      "currency": "BRL",
+      "price": 6.44,
+      "low": 6.44,
+      "high": 6.44,
+      "prices": 1,
+      "varieties": [
+       "Regular petrol (gasolina comum), average of 4,205 stations"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.1392584206057175,
+      "series": 1
      }
     ]
    },
@@ -43772,7 +44183,7 @@
      "origins": [
       "Malaysian Ministry of Finance"
      ],
-     "date": "2026-12-24",
+     "date": "2026-12-31",
      "currency": "MYR",
      "price": 3.37,
      "low": 3.37,
@@ -43783,7 +44194,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.809570711317174,
+     "usd": 0.8083861063135674,
      "series": 1
     },
     "unusual": false,
@@ -43793,7 +44204,7 @@
       "origins": [
        "Malaysian Ministry of Finance"
       ],
-      "date": "2026-12-24",
+      "date": "2026-12-31",
       "currency": "MYR",
       "price": 3.37,
       "low": 3.37,
@@ -43804,7 +44215,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.809570711317174,
+      "usd": 0.8083861063135674,
       "series": 1
      }
     ]
@@ -44272,52 +44683,6 @@
     ]
    },
    {
-    "iso3": "FIN",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "eu-oil",
-     "origins": [
-      "National ministries via European Commission"
-     ],
-     "date": "2026-12-21",
-     "currency": "EUR",
-     "price": 2.4466875,
-     "low": 2.4466875,
-     "high": 2.4466875,
-     "prices": 1,
-     "varieties": [
-      "Automotive diesel"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 2.619243244979232,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "eu-oil",
-      "origins": [
-       "National ministries via European Commission"
-      ],
-      "date": "2026-12-21",
-      "currency": "EUR",
-      "price": 2.4466875,
-      "low": 2.4466875,
-      "high": 2.4466875,
-      "prices": 1,
-      "varieties": [
-       "Automotive diesel"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 2.619243244979232,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "GBR",
     "verdict": "single-source",
     "spread": null,
@@ -44364,7 +44729,7 @@
     ]
    },
    {
-    "iso3": "ITA",
+    "iso3": "FIN",
     "verdict": "single-source",
     "spread": null,
     "headline": {
@@ -44372,18 +44737,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 2.13164,
-     "low": 2.13164,
-     "high": 2.13164,
+     "price": 2.4242380952380955,
+     "low": 2.4242380952380955,
+     "high": 2.4242380952380955,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.281976619706248,
+     "usd": 2.5904684560637032,
      "series": 1
     },
     "unusual": false,
@@ -44393,18 +44758,110 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 2.13164,
-      "low": 2.13164,
-      "high": 2.13164,
+      "price": 2.4242380952380955,
+      "low": 2.4242380952380955,
+      "high": 2.4242380952380955,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.281976619706248,
+      "usd": 2.5904684560637032,
+      "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "ITA",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "eu-oil",
+     "origins": [
+      "National ministries via European Commission"
+     ],
+     "date": "2026-12-28",
+     "currency": "EUR",
+     "price": 2.1186700000000003,
+     "low": 2.1186700000000003,
+     "high": 2.1186700000000003,
+     "prices": 1,
+     "varieties": [
+      "Automotive diesel"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 2.2639475118344143,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "eu-oil",
+      "origins": [
+       "National ministries via European Commission"
+      ],
+      "date": "2026-12-28",
+      "currency": "EUR",
+      "price": 2.1186700000000003,
+      "low": 2.1186700000000003,
+      "high": 2.1186700000000003,
+      "prices": 1,
+      "varieties": [
+       "Automotive diesel"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 2.2639475118344143,
+      "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "DEU",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "eu-oil",
+     "origins": [
+      "National ministries via European Commission"
+     ],
+     "date": "2026-12-28",
+     "currency": "EUR",
+     "price": 2.086,
+     "low": 2.086,
+     "high": 2.086,
+     "prices": 1,
+     "varieties": [
+      "Automotive diesel"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 2.2290373251552094,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "eu-oil",
+      "origins": [
+       "National ministries via European Commission"
+      ],
+      "date": "2026-12-28",
+      "currency": "EUR",
+      "price": 2.086,
+      "low": 2.086,
+      "high": 2.086,
+      "prices": 1,
+      "varieties": [
+       "Automotive diesel"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 2.2290373251552094,
       "series": 1
      }
     ]
@@ -44456,52 +44913,6 @@
     ]
    },
    {
-    "iso3": "DEU",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "eu-oil",
-     "origins": [
-      "National ministries via European Commission"
-     ],
-     "date": "2026-12-21",
-     "currency": "EUR",
-     "price": 2.078,
-     "low": 2.078,
-     "high": 2.078,
-     "prices": 1,
-     "varieties": [
-      "Automotive diesel"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 2.224553590545112,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "eu-oil",
-      "origins": [
-       "National ministries via European Commission"
-      ],
-      "date": "2026-12-21",
-      "currency": "EUR",
-      "price": 2.078,
-      "low": 2.078,
-      "high": 2.078,
-      "prices": 1,
-      "varieties": [
-       "Automotive diesel"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 2.224553590545112,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "NLD",
     "verdict": "single-source",
     "spread": null,
@@ -44510,18 +44921,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 2.04903,
-     "low": 2.04903,
-     "high": 2.04903,
+     "price": 2.04519,
+     "low": 2.04519,
+     "high": 2.04519,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.1935404444825077,
+     "usd": 2.185428977485227,
      "series": 1
     },
     "unusual": false,
@@ -44531,18 +44942,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 2.04903,
-      "low": 2.04903,
-      "high": 2.04903,
+      "price": 2.04519,
+      "low": 2.04519,
+      "high": 2.04519,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.1935404444825077,
+      "usd": 2.185428977485227,
       "series": 1
      }
     ]
@@ -44556,18 +44967,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 2.0368399999999998,
-     "low": 2.0368399999999998,
-     "high": 2.0368399999999998,
+     "price": 2.02631,
+     "low": 2.02631,
+     "high": 2.02631,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.1804907292424955,
+     "usd": 2.165254373123324,
      "series": 1
     },
     "unusual": false,
@@ -44577,18 +44988,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 2.0368399999999998,
-      "low": 2.0368399999999998,
-      "high": 2.0368399999999998,
+      "price": 2.02631,
+      "low": 2.02631,
+      "high": 2.02631,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.1804907292424955,
+      "usd": 2.165254373123324,
       "series": 1
      }
     ]
@@ -44602,18 +45013,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.9975992531009648,
-     "low": 1.9975992531009648,
-     "high": 1.9975992531009648,
+     "price": 2.002136466818,
+     "low": 2.002136466818,
+     "high": 2.002136466818,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.1384824788046126,
+     "usd": 2.139423257234754,
      "series": 1
     },
     "unusual": false,
@@ -44623,18 +45034,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.9975992531009648,
-      "low": 1.9975992531009648,
-      "high": 1.9975992531009648,
+      "price": 2.002136466818,
+      "low": 2.002136466818,
+      "high": 2.002136466818,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.1384824788046126,
+      "usd": 2.139423257234754,
       "series": 1
      }
     ]
@@ -44648,18 +45059,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.9806700000000002,
-     "low": 1.9806700000000002,
-     "high": 1.9806700000000002,
+     "price": 1.97837,
+     "low": 1.97837,
+     "high": 1.97837,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.1203592686164523,
+     "usd": 2.1140271203103125,
      "series": 1
     },
     "unusual": false,
@@ -44669,18 +45080,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.9806700000000002,
-      "low": 1.9806700000000002,
-      "high": 1.9806700000000002,
+      "price": 1.97837,
+      "low": 1.97837,
+      "high": 1.97837,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.1203592686164523,
+      "usd": 2.1140271203103125,
       "series": 1
      }
     ]
@@ -44732,52 +45143,6 @@
     ]
    },
    {
-    "iso3": "DNK",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "eu-oil",
-     "origins": [
-      "National ministries via European Commission"
-     ],
-     "date": "2026-12-21",
-     "currency": "EUR",
-     "price": 1.9195526840295893,
-     "low": 1.9195526840295893,
-     "high": 1.9195526840295893,
-     "prices": 1,
-     "varieties": [
-      "Automotive diesel"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 2.0549315762745572,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "eu-oil",
-      "origins": [
-       "National ministries via European Commission"
-      ],
-      "date": "2026-12-21",
-      "currency": "EUR",
-      "price": 1.9195526840295893,
-      "low": 1.9195526840295893,
-      "high": 1.9195526840295893,
-      "prices": 1,
-      "varieties": [
-       "Automotive diesel"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 2.0549315762745572,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "PRT",
     "verdict": "single-source",
     "spread": null,
@@ -44786,18 +45151,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.906,
-     "low": 1.906,
-     "high": 1.906,
+     "price": 1.92,
+     "low": 1.92,
+     "high": 1.92,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0404230719821865,
+     "usd": 2.0516546808715255,
      "series": 1
     },
     "unusual": false,
@@ -44807,24 +45172,24 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.906,
-      "low": 1.906,
-      "high": 1.906,
+      "price": 1.92,
+      "low": 1.92,
+      "high": 1.92,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0404230719821865,
+      "usd": 2.0516546808715255,
       "series": 1
      }
     ]
    },
    {
-    "iso3": "ROU",
+    "iso3": "DNK",
     "verdict": "single-source",
     "spread": null,
     "headline": {
@@ -44832,18 +45197,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.9000280436733477,
-     "low": 1.9000280436733477,
-     "high": 1.9000280436733477,
+     "price": 1.9198094906819003,
+     "low": 1.9198094906819003,
+     "high": 1.9198094906819003,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0340299358469442,
+     "usd": 2.051451108301615,
      "series": 1
     },
     "unusual": false,
@@ -44853,18 +45218,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.9000280436733477,
-      "low": 1.9000280436733477,
-      "high": 1.9000280436733477,
+      "price": 1.9198094906819003,
+      "low": 1.9198094906819003,
+      "high": 1.9198094906819003,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0340299358469442,
+      "usd": 2.051451108301615,
       "series": 1
      }
     ]
@@ -44878,18 +45243,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.893,
-     "low": 1.893,
-     "high": 1.893,
+     "price": 1.911,
+     "low": 1.911,
+     "high": 1.911,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.026506230462896,
+     "usd": 2.0420375495549403,
      "series": 1
     },
     "unusual": false,
@@ -44899,18 +45264,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.893,
-      "low": 1.893,
-      "high": 1.893,
+      "price": 1.911,
+      "low": 1.911,
+      "high": 1.911,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.026506230462896,
+      "usd": 2.0420375495549403,
       "series": 1
      }
     ]
@@ -44918,24 +45283,24 @@
    {
     "iso3": "FRA",
     "verdict": "disputed",
-    "spread": 1.1863941066011485,
+    "spread": 1.1779809090931008,
     "headline": {
      "source": "eu-oil",
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.89189,
-     "low": 1.89189,
-     "high": 1.89189,
+     "price": 1.9088900000000002,
+     "low": 1.9088900000000002,
+     "high": 1.9088900000000002,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 2.0253179463024025,
+     "usd": 2.0397828665462745,
      "series": 1
     },
     "unusual": false,
@@ -44945,18 +45310,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.89189,
-      "low": 1.89189,
-      "high": 1.89189,
+      "price": 1.9088900000000002,
+      "low": 1.9088900000000002,
+      "high": 1.9088900000000002,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 2.0253179463024025,
+      "usd": 2.0397828665462745,
       "series": 1
      },
      {
@@ -44981,26 +45346,26 @@
     ]
    },
    {
-    "iso3": "IRL",
-    "verdict": "disputed",
-    "spread": 1.204748300798182,
+    "iso3": "ROU",
+    "verdict": "single-source",
+    "spread": null,
     "headline": {
      "source": "eu-oil",
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.8674000000000002,
-     "low": 1.8674000000000002,
-     "high": 1.8674000000000002,
+     "price": 1.8885617065829083,
+     "low": 1.8885617065829083,
+     "high": 1.8885617065829083,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9991007579326,
+     "usd": 2.0180606590758026,
      "series": 1
     },
     "unusual": false,
@@ -45010,18 +45375,64 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.8674000000000002,
-      "low": 1.8674000000000002,
-      "high": 1.8674000000000002,
+      "price": 1.8885617065829083,
+      "low": 1.8885617065829083,
+      "high": 1.8885617065829083,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9991007579326,
+      "usd": 2.0180606590758026,
+      "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "IRL",
+    "verdict": "disputed",
+    "spread": 1.2261262993978088,
+    "headline": {
+     "source": "eu-oil",
+     "origins": [
+      "National ministries via European Commission"
+     ],
+     "date": "2026-12-28",
+     "currency": "EUR",
+     "price": 1.8381999999999998,
+     "low": 1.8381999999999998,
+     "high": 1.8381999999999998,
+     "prices": 1,
+     "varieties": [
+      "Automotive diesel"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.9642456429052282,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "eu-oil",
+      "origins": [
+       "National ministries via European Commission"
+      ],
+      "date": "2026-12-28",
+      "currency": "EUR",
+      "price": 1.8381999999999998,
+      "low": 1.8381999999999998,
+      "high": 1.8381999999999998,
+      "prices": 1,
+      "varieties": [
+       "Automotive diesel"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.9642456429052282,
       "series": 1
      },
      {
@@ -45092,72 +45503,26 @@
     ]
    },
    {
-    "iso3": "HRV",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "eu-oil",
-     "origins": [
-      "National ministries via European Commission"
-     ],
-     "date": "2026-12-21",
-     "currency": "EUR",
-     "price": 1.82525,
-     "low": 1.82525,
-     "high": 1.82525,
-     "prices": 1,
-     "varieties": [
-      "Automotive diesel"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.953978075621976,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "eu-oil",
-      "origins": [
-       "National ministries via European Commission"
-      ],
-      "date": "2026-12-21",
-      "currency": "EUR",
-      "price": 1.82525,
-      "low": 1.82525,
-      "high": 1.82525,
-      "prices": 1,
-      "varieties": [
-       "Automotive diesel"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.953978075621976,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "LVA",
-    "verdict": "disputed",
-    "spread": 1.1523487191436954,
+    "verdict": "agrees",
+    "spread": 1.1478493276600803,
     "headline": {
      "source": "eu-oil",
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.8236700000000001,
-     "low": 1.8236700000000001,
-     "high": 1.8236700000000001,
+     "price": 1.83417,
+     "low": 1.83417,
+     "high": 1.83417,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9522866441142468,
+     "usd": 1.9599393052156908,
      "series": 1
     },
     "unusual": false,
@@ -45167,18 +45532,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.8236700000000001,
-      "low": 1.8236700000000001,
-      "high": 1.8236700000000001,
+      "price": 1.83417,
+      "low": 1.83417,
+      "high": 1.83417,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9522866441142468,
+      "usd": 1.9599393052156908,
       "series": 1
      },
      {
@@ -45211,18 +45576,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.822,
-     "low": 1.822,
-     "high": 1.822,
+     "price": 1.83,
+     "low": 1.83,
+     "high": 1.83,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9504988652421533,
+     "usd": 1.955483367705673,
      "series": 1
     },
     "unusual": false,
@@ -45232,24 +45597,24 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.822,
-      "low": 1.822,
-      "high": 1.822,
+      "price": 1.83,
+      "low": 1.83,
+      "high": 1.83,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9504988652421533,
+      "usd": 1.955483367705673,
       "series": 1
      }
     ]
    },
    {
-    "iso3": "CYP",
+    "iso3": "HRV",
     "verdict": "single-source",
     "spread": null,
     "headline": {
@@ -45257,18 +45622,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.81846,
-     "low": 1.81846,
-     "high": 1.81846,
+     "price": 1.79525,
+     "low": 1.79525,
+     "high": 1.79525,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.946709202243823,
+     "usd": 1.9183505551221909,
      "series": 1
     },
     "unusual": false,
@@ -45278,18 +45643,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.81846,
-      "low": 1.81846,
-      "high": 1.81846,
+      "price": 1.79525,
+      "low": 1.79525,
+      "high": 1.79525,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.946709202243823,
+      "usd": 1.9183505551221909,
       "series": 1
      }
     ]
@@ -45303,18 +45668,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.798,
-     "low": 1.798,
-     "high": 1.798,
+     "price": 1.795,
+     "low": 1.795,
+     "high": 1.795,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9248062347450008,
+     "usd": 1.918083412585619,
      "series": 1
     },
     "unusual": false,
@@ -45324,18 +45689,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.798,
-      "low": 1.798,
-      "high": 1.798,
+      "price": 1.795,
+      "low": 1.795,
+      "high": 1.795,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9248062347450008,
+      "usd": 1.918083412585619,
       "series": 1
      }
     ]
@@ -45395,18 +45760,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.7909269892741304,
-     "low": 1.7909269892741304,
-     "high": 1.7909269892741304,
+     "price": 1.7887241270487009,
+     "low": 1.7887241270487009,
+     "high": 1.7887241270487009,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.9172343909499105,
+     "usd": 1.9113772021079691,
      "series": 1
     },
     "unusual": false,
@@ -45416,18 +45781,64 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.7909269892741304,
-      "low": 1.7909269892741304,
-      "high": 1.7909269892741304,
+      "price": 1.7887241270487009,
+      "low": 1.7887241270487009,
+      "high": 1.7887241270487009,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.9172343909499105,
+      "usd": 1.9113772021079691,
+      "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "CYP",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "eu-oil",
+     "origins": [
+      "National ministries via European Commission"
+     ],
+     "date": "2026-12-28",
+     "currency": "EUR",
+     "price": 1.7771700000000001,
+     "low": 1.7771700000000001,
+     "high": 1.7771700000000001,
+     "prices": 1,
+     "varieties": [
+      "Automotive diesel"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.8990308068773174,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "eu-oil",
+      "origins": [
+       "National ministries via European Commission"
+      ],
+      "date": "2026-12-28",
+      "currency": "EUR",
+      "price": 1.7771700000000001,
+      "low": 1.7771700000000001,
+      "high": 1.7771700000000001,
+      "prices": 1,
+      "varieties": [
+       "Automotive diesel"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.8990308068773174,
       "series": 1
      }
     ]
@@ -45441,7 +45852,7 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
      "price": 1.745,
      "low": 1.745,
@@ -45452,7 +45863,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.8680683423971227,
+     "usd": 1.8646549052712564,
      "series": 1
     },
     "unusual": false,
@@ -45462,7 +45873,7 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
       "price": 1.745,
       "low": 1.745,
@@ -45473,7 +45884,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.8680683423971227,
+      "usd": 1.8646549052712564,
       "series": 1
      }
     ]
@@ -45487,18 +45898,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.718,
-     "low": 1.718,
-     "high": 1.718,
+     "price": 1.717,
+     "low": 1.717,
+     "high": 1.717,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.8391641330878261,
+     "usd": 1.8347349411752134,
      "series": 1
     },
     "unusual": false,
@@ -45508,18 +45919,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.718,
-      "low": 1.718,
-      "high": 1.718,
+      "price": 1.717,
+      "low": 1.717,
+      "high": 1.717,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.8391641330878261,
+      "usd": 1.8347349411752134,
       "series": 1
      }
     ]
@@ -45533,18 +45944,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.68301,
-     "low": 1.68301,
-     "high": 1.68301,
+     "price": 1.6946400000000001,
+     "low": 1.6946400000000001,
+     "high": 1.6946400000000001,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.8017064188755192,
+     "usd": 1.8108417127042304,
      "series": 1
     },
     "unusual": false,
@@ -45554,18 +45965,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.68301,
-      "low": 1.68301,
-      "high": 1.68301,
+      "price": 1.6946400000000001,
+      "low": 1.6946400000000001,
+      "high": 1.6946400000000001,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.8017064188755192,
+      "usd": 1.8108417127042304,
       "series": 1
      }
     ]
@@ -45625,7 +46036,7 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
      "price": 1.668,
      "low": 1.668,
@@ -45636,7 +46047,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7856378195520919,
+     "usd": 1.7823750040071378,
      "series": 1
     },
     "unusual": false,
@@ -45646,7 +46057,7 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
       "price": 1.668,
       "low": 1.668,
@@ -45657,7 +46068,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7856378195520919,
+      "usd": 1.7823750040071378,
       "series": 1
      }
     ]
@@ -45719,7 +46130,7 @@
      ],
      "date": "2026-12-15",
      "currency": "KES",
-     "price": 227.20685589519644,
+     "price": 227.20685589519655,
      "low": 221.52,
      "high": 245.41,
      "prices": 229,
@@ -45728,7 +46139,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7461332300583803,
+     "usd": 1.7461332300583812,
      "series": 229
     },
     "unusual": false,
@@ -45740,7 +46151,7 @@
       ],
       "date": "2026-12-15",
       "currency": "KES",
-      "price": 227.20685589519644,
+      "price": 227.20685589519655,
       "low": 221.52,
       "high": 245.41,
       "prices": 229,
@@ -45749,7 +46160,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7461332300583803,
+      "usd": 1.7461332300583812,
       "series": 229
      },
      {
@@ -45774,52 +46185,6 @@
     ]
    },
    {
-    "iso3": "ESP",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "eu-oil",
-     "origins": [
-      "National ministries via European Commission"
-     ],
-     "date": "2026-12-21",
-     "currency": "EUR",
-     "price": 1.606166552,
-     "low": 1.606166552,
-     "high": 1.606166552,
-     "prices": 1,
-     "varieties": [
-      "Automotive diesel"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.7194434890592216,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "eu-oil",
-      "origins": [
-       "National ministries via European Commission"
-      ],
-      "date": "2026-12-21",
-      "currency": "EUR",
-      "price": 1.606166552,
-      "low": 1.606166552,
-      "high": 1.606166552,
-      "prices": 1,
-      "varieties": [
-       "Automotive diesel"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.7194434890592216,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "CZE",
     "verdict": "single-source",
     "spread": null,
@@ -45828,18 +46193,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.5929116818423095,
-     "low": 1.5929116818423095,
-     "high": 1.5929116818423095,
+     "price": 1.6036381434048452,
+     "low": 1.6036381434048452,
+     "high": 1.6036381434048452,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7052538023405017,
+     "usd": 1.7135998454899342,
      "series": 1
     },
     "unusual": false,
@@ -45849,18 +46214,64 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.5929116818423095,
-      "low": 1.5929116818423095,
-      "high": 1.5929116818423095,
+      "price": 1.6036381434048452,
+      "low": 1.6036381434048452,
+      "high": 1.6036381434048452,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.7052538023405017,
+      "usd": 1.7135998454899342,
+      "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "ESP",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "eu-oil",
+     "origins": [
+      "National ministries via European Commission"
+     ],
+     "date": "2026-12-28",
+     "currency": "EUR",
+     "price": 1.595666371,
+     "low": 1.595666371,
+     "high": 1.595666371,
+     "prices": 1,
+     "varieties": [
+      "Automotive diesel"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.7050814474851201,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "eu-oil",
+      "origins": [
+       "National ministries via European Commission"
+      ],
+      "date": "2026-12-28",
+      "currency": "EUR",
+      "price": 1.595666371,
+      "low": 1.595666371,
+      "high": 1.595666371,
+      "prices": 1,
+      "varieties": [
+       "Automotive diesel"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.7050814474851201,
       "series": 1
      }
     ]
@@ -46058,18 +46469,18 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
-     "price": 1.5162943527523147,
-     "low": 1.5162943527523147,
-     "high": 1.5162943527523147,
+     "price": 1.52717556126585,
+     "low": 1.52717556126585,
+     "high": 1.52717556126585,
      "prices": 1,
      "varieties": [
       "Automotive diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.62323293875767,
+     "usd": 1.631894212908167,
      "series": 1
     },
     "unusual": false,
@@ -46079,18 +46490,18 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
-      "price": 1.5162943527523147,
-      "low": 1.5162943527523147,
-      "high": 1.5162943527523147,
+      "price": 1.52717556126585,
+      "low": 1.52717556126585,
+      "high": 1.52717556126585,
       "prices": 1,
       "varieties": [
        "Automotive diesel"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.62323293875767,
+      "usd": 1.631894212908167,
       "series": 1
      }
     ]
@@ -46426,7 +46837,7 @@
      "origins": [
       "National ministries via European Commission"
      ],
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "currency": "EUR",
      "price": 1.21,
      "low": 1.21,
@@ -46437,7 +46848,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.2953367875647668,
+     "usd": 1.2929698770075762,
      "series": 1
     },
     "unusual": false,
@@ -46447,7 +46858,7 @@
       "origins": [
        "National ministries via European Commission"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "currency": "EUR",
       "price": 1.21,
       "low": 1.21,
@@ -46458,7 +46869,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.2953367875647668,
+      "usd": 1.2929698770075762,
       "series": 1
      }
     ]
@@ -46552,6 +46963,52 @@
       "unchangedSince": null,
       "usd": 1.2424145738625376,
       "series": 34
+     }
+    ]
+   },
+   {
+    "iso3": "BRA",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "anp-br",
+     "origins": [
+      "ANP (Brazilian petroleum regulator)"
+     ],
+     "date": "2026-12-26",
+     "currency": "BRL",
+     "price": 6.98,
+     "low": 6.98,
+     "high": 6.98,
+     "prices": 1,
+     "varieties": [
+      "S10 diesel, average of 2,876 stations"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.2347863005943958,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "anp-br",
+      "origins": [
+       "ANP (Brazilian petroleum regulator)"
+      ],
+      "date": "2026-12-26",
+      "currency": "BRL",
+      "price": 6.98,
+      "low": 6.98,
+      "high": 6.98,
+      "prices": 1,
+      "varieties": [
+       "S10 diesel, average of 2,876 stations"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.2347863005943958,
+      "series": 1
      }
     ]
    },
@@ -46656,7 +47113,7 @@
      "origins": [
       "Malaysian Ministry of Finance"
      ],
-     "date": "2026-12-24",
+     "date": "2026-12-31",
      "currency": "MYR",
      "price": 4.22,
      "low": 4.22,
@@ -46667,7 +47124,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.0137651043793692,
+     "usd": 1.012281711763577,
      "series": 1
     },
     "unusual": false,
@@ -46677,7 +47134,7 @@
       "origins": [
        "Malaysian Ministry of Finance"
       ],
-      "date": "2026-12-24",
+      "date": "2026-12-31",
       "currency": "MYR",
       "price": 4.22,
       "low": 4.22,
@@ -46688,7 +47145,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.0137651043793692,
+      "usd": 1.012281711763577,
       "series": 1
      }
     ]
