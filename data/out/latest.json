@@ -1,7 +1,9 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "sources": 25,
- "failed": [],
+ "failed": [
+  "epra: fetch failed"
+ ],
  "crude": [
   {
    "name": "Brent",
@@ -1635,7 +1637,7 @@
      ],
      "date": "2026-11-30",
      "currency": "KGS",
-     "price": 142.36846153846156,
+     "price": 142.36846153846153,
      "low": 142.03,
      "high": 142.61,
      "prices": 26,
@@ -1644,7 +1646,7 @@
      ],
      "impliedRate": 87.3957055214724,
      "unchangedSince": null,
-     "usd": 1.626696315567431,
+     "usd": 1.6266963155674308,
      "series": 1
     },
     "unusual": false,
@@ -1656,7 +1658,7 @@
       ],
       "date": "2026-11-30",
       "currency": "KGS",
-      "price": 142.36846153846156,
+      "price": 142.36846153846153,
       "low": 142.03,
       "high": 142.61,
       "prices": 26,
@@ -1665,7 +1667,7 @@
       ],
       "impliedRate": 87.3957055214724,
       "unchangedSince": null,
-      "usd": 1.626696315567431,
+      "usd": 1.6266963155674308,
       "series": 1
      },
      {
@@ -4473,35 +4475,35 @@
      "origins": [
       "Malaysian Ministry of Domestic Trade and Cost of Living"
      ],
-     "date": "2026-11-01",
+     "date": "2026-12-01",
      "currency": "MYR",
-     "price": 3.2644505824501326,
-     "low": 2.1766666666666667,
-     "high": 4.79,
-     "prices": 3491,
+     "price": 3.2575741691104794,
+     "low": 2.569,
+     "high": 4.89,
+     "prices": 3410,
      "varieties": [
-      "BERAS SUPER CAP RAMBUTAN 5% (IMPORT)",
       "BERAS PUTIH CAP FAIZA EMAS (IMPORT)",
       "BERAS CAP JASMINE SUPER 5 SPECIAL (IMPORT)",
+      "BERAS SUPER CAP RAMBUTAN 5% (IMPORT)",
       "BERAS SUPER CAP JATI TWR  5% (IMPORT)",
+      "BERAS CAP FAIZA EMAS (SST5%)",
       "BERAS SUPER SAZARICE CAP ANGGUR (BERAS PUTIH IMPORT )",
       "BERAS SUPER SAZARICE CAP RODA (BERAS PUTIH IMPORT)",
       "BERAS SUPER IMPORT CAP FAMILY",
-      "BERAS TKC SABAH CAP TQR 5%",
       "BERAS CAP JASMINE (SST5%)",
       "BERAS CAP BAO-BAO GOLDEN SARAWAK (SUPER IMPORT)",
       "BERAS PREMIUM CAP UNCLE TAN (SUPER IMPORT)",
       "BERAS PREMIUM CAP 3A BOY (SUPER IMPORT)",
-      "BERAS CAP JATI (SST5%)",
-      "BERAS CAP FAIZA EMAS (SST5%)",
-      "BERAS TKC SUPER HUMA CAP KELISA EMAS (SABAH)",
       "BERAS PUTIH IMPORT SABAH RICE VAGAS TOKOU",
+      "BERAS CAP JATI (SST5%)",
+      "BERAS TKC SABAH CAP TQR 5%",
+      "BERAS TKC SUPER HUMA CAP KELISA EMAS (SABAH)",
       "BERAS CAP RAMBUTAN (SST5%)"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.8049241992430547,
-     "series": 3465
+     "usd": 0.7892175039031106,
+     "series": 3385
     },
     "unusual": false,
     "sources": [
@@ -4510,35 +4512,35 @@
       "origins": [
        "Malaysian Ministry of Domestic Trade and Cost of Living"
       ],
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "currency": "MYR",
-      "price": 3.2644505824501326,
-      "low": 2.1766666666666667,
-      "high": 4.79,
-      "prices": 3491,
+      "price": 3.2575741691104794,
+      "low": 2.569,
+      "high": 4.89,
+      "prices": 3410,
       "varieties": [
-       "BERAS SUPER CAP RAMBUTAN 5% (IMPORT)",
        "BERAS PUTIH CAP FAIZA EMAS (IMPORT)",
        "BERAS CAP JASMINE SUPER 5 SPECIAL (IMPORT)",
+       "BERAS SUPER CAP RAMBUTAN 5% (IMPORT)",
        "BERAS SUPER CAP JATI TWR  5% (IMPORT)",
+       "BERAS CAP FAIZA EMAS (SST5%)",
        "BERAS SUPER SAZARICE CAP ANGGUR (BERAS PUTIH IMPORT )",
        "BERAS SUPER SAZARICE CAP RODA (BERAS PUTIH IMPORT)",
        "BERAS SUPER IMPORT CAP FAMILY",
-       "BERAS TKC SABAH CAP TQR 5%",
        "BERAS CAP JASMINE (SST5%)",
        "BERAS CAP BAO-BAO GOLDEN SARAWAK (SUPER IMPORT)",
        "BERAS PREMIUM CAP UNCLE TAN (SUPER IMPORT)",
        "BERAS PREMIUM CAP 3A BOY (SUPER IMPORT)",
-       "BERAS CAP JATI (SST5%)",
-       "BERAS CAP FAIZA EMAS (SST5%)",
-       "BERAS TKC SUPER HUMA CAP KELISA EMAS (SABAH)",
        "BERAS PUTIH IMPORT SABAH RICE VAGAS TOKOU",
+       "BERAS CAP JATI (SST5%)",
+       "BERAS TKC SABAH CAP TQR 5%",
+       "BERAS TKC SUPER HUMA CAP KELISA EMAS (SABAH)",
        "BERAS CAP RAMBUTAN (SST5%)"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.8049241992430547,
-      "series": 3465
+      "usd": 0.7892175039031106,
+      "series": 3385
      }
     ]
    },
@@ -14686,54 +14688,6 @@
     ]
    },
    {
-    "iso3": "MYS",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "pricecatcher",
-     "origins": [
-      "Malaysian Ministry of Domestic Trade and Cost of Living"
-     ],
-     "date": "2026-11-01",
-     "currency": "MYR",
-     "price": 2.876312735493661,
-     "low": 2.75,
-     "high": 3.8,
-     "prices": 2654,
-     "varieties": [
-      "GULA PUTIH BERTAPIS KASAR (PELBAGAI JENAMA)",
-      "GULA PUTIH BERTAPIS HALUS (PELBAGAI JENAMA)"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 0.7092200255187052,
-     "series": 2634
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "pricecatcher",
-      "origins": [
-       "Malaysian Ministry of Domestic Trade and Cost of Living"
-      ],
-      "date": "2026-11-01",
-      "currency": "MYR",
-      "price": 2.876312735493661,
-      "low": 2.75,
-      "high": 3.8,
-      "prices": 2654,
-      "varieties": [
-       "GULA PUTIH BERTAPIS KASAR (PELBAGAI JENAMA)",
-       "GULA PUTIH BERTAPIS HALUS (PELBAGAI JENAMA)"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 0.7092200255187052,
-      "series": 2634
-     }
-    ]
-   },
-   {
     "iso3": "CZE",
     "verdict": "single-source",
     "spread": null,
@@ -14776,6 +14730,54 @@
       "unchangedSince": null,
       "usd": 0.7078264861142988,
       "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "MYS",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "pricecatcher",
+     "origins": [
+      "Malaysian Ministry of Domestic Trade and Cost of Living"
+     ],
+     "date": "2026-12-01",
+     "currency": "MYR",
+     "price": 2.874131811204978,
+     "low": 2.1925,
+     "high": 3.2,
+     "prices": 2606,
+     "varieties": [
+      "GULA PUTIH BERTAPIS KASAR (PELBAGAI JENAMA)",
+      "GULA PUTIH BERTAPIS HALUS (PELBAGAI JENAMA)"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 0.6963203341421111,
+     "series": 2586
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "pricecatcher",
+      "origins": [
+       "Malaysian Ministry of Domestic Trade and Cost of Living"
+      ],
+      "date": "2026-12-01",
+      "currency": "MYR",
+      "price": 2.874131811204978,
+      "low": 2.1925,
+      "high": 3.2,
+      "prices": 2606,
+      "varieties": [
+       "GULA PUTIH BERTAPIS KASAR (PELBAGAI JENAMA)",
+       "GULA PUTIH BERTAPIS HALUS (PELBAGAI JENAMA)"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 0.6963203341421111,
+      "series": 2586
      }
     ]
    },
@@ -18646,25 +18648,25 @@
      "origins": [
       "Malaysian Ministry of Domestic Trade and Cost of Living"
      ],
-     "date": "2026-11-01",
+     "date": "2026-12-01",
      "currency": "MYR",
-     "price": 6.4025586354033726,
-     "low": 3.588,
+     "price": 6.401297512103088,
+     "low": 4.0664,
      "high": 12.236,
-     "prices": 18467,
+     "prices": 17557,
      "varieties": [
       "MINYAK MASAK SEBATIAN CAP RED EAGLE",
-      "MINYAK MASAK TULEN CAP SAJI",
       "MINYAK MASAK SEBATIAN CAP KNIFE",
+      "MINYAK MASAK TULEN CAP SAJI",
       "MINYAK MASAK TULEN CAP BURUH",
-      "MINYAK MASAK TULEN CAP VESAWIT",
       "MINYAK MASAK TULEN CAP SERI MURNI",
+      "MINYAK MASAK TULEN CAP VESAWIT",
       "MINYAK MASAK TULEN CAP ALIF"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.578695787405901,
-     "series": 7749
+     "usd": 1.5508521930669368,
+     "series": 7508
     },
     "unusual": false,
     "sources": [
@@ -18673,25 +18675,25 @@
       "origins": [
        "Malaysian Ministry of Domestic Trade and Cost of Living"
       ],
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "currency": "MYR",
-      "price": 6.4025586354033726,
-      "low": 3.588,
+      "price": 6.401297512103088,
+      "low": 4.0664,
       "high": 12.236,
-      "prices": 18467,
+      "prices": 17557,
       "varieties": [
        "MINYAK MASAK SEBATIAN CAP RED EAGLE",
-       "MINYAK MASAK TULEN CAP SAJI",
        "MINYAK MASAK SEBATIAN CAP KNIFE",
+       "MINYAK MASAK TULEN CAP SAJI",
        "MINYAK MASAK TULEN CAP BURUH",
-       "MINYAK MASAK TULEN CAP VESAWIT",
        "MINYAK MASAK TULEN CAP SERI MURNI",
+       "MINYAK MASAK TULEN CAP VESAWIT",
        "MINYAK MASAK TULEN CAP ALIF"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.578695787405901,
-      "series": 7749
+      "usd": 1.5508521930669368,
+      "series": 7508
      }
     ]
    },
@@ -19437,54 +19439,6 @@
     ]
    },
    {
-    "iso3": "MYS",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "pricecatcher",
-     "origins": [
-      "Malaysian Ministry of Domestic Trade and Cost of Living"
-     ],
-     "date": "2026-11-01",
-     "currency": "MYR",
-     "price": 8.824707405795262,
-     "low": 6.39,
-     "high": 10.877378435517969,
-     "prices": 1360,
-     "varieties": [
-      "SUSU MARIGOLD HL",
-      "SUSU SEGAR DUTCH LADY"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 2.1759314049204215,
-     "series": 1358
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "pricecatcher",
-      "origins": [
-       "Malaysian Ministry of Domestic Trade and Cost of Living"
-      ],
-      "date": "2026-11-01",
-      "currency": "MYR",
-      "price": 8.824707405795262,
-      "low": 6.39,
-      "high": 10.877378435517969,
-      "prices": 1360,
-      "varieties": [
-       "SUSU MARIGOLD HL",
-       "SUSU SEGAR DUTCH LADY"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 2.1759314049204215,
-      "series": 1358
-     }
-    ]
-   },
-   {
     "iso3": "BWA",
     "verdict": "single-source",
     "spread": null,
@@ -19527,6 +19481,54 @@
       "unchangedSince": null,
       "usd": 2.1278637930907185,
       "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "MYS",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "pricecatcher",
+     "origins": [
+      "Malaysian Ministry of Domestic Trade and Cost of Living"
+     ],
+     "date": "2026-12-01",
+     "currency": "MYR",
+     "price": 8.779694496803232,
+     "low": 6.39,
+     "high": 10.877378435517969,
+     "prices": 1328,
+     "varieties": [
+      "SUSU SEGAR DUTCH LADY",
+      "SUSU MARIGOLD HL"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 2.12707008838144,
+     "series": 1324
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "pricecatcher",
+      "origins": [
+       "Malaysian Ministry of Domestic Trade and Cost of Living"
+      ],
+      "date": "2026-12-01",
+      "currency": "MYR",
+      "price": 8.779694496803232,
+      "low": 6.39,
+      "high": 10.877378435517969,
+      "prices": 1328,
+      "varieties": [
+       "SUSU SEGAR DUTCH LADY",
+       "SUSU MARIGOLD HL"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 2.12707008838144,
+      "series": 1324
      }
     ]
    },
@@ -23216,62 +23218,6 @@
     ]
    },
    {
-    "iso3": "MYS",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "pricecatcher",
-     "origins": [
-      "Malaysian Ministry of Domestic Trade and Cost of Living"
-     ],
-     "date": "2026-11-01",
-     "currency": "MYR",
-     "price": 4.753464700254166,
-     "low": 3.1300000000000003,
-     "high": 7.333333333333333,
-     "prices": 3890,
-     "varieties": [
-      "TELUR AYAM GRED A",
-      "TELUR AYAM GRED B",
-      "TELUR AYAM GRED C",
-      "TELUR AYAM GRED A (BERAT 65.0 GM HINGGA 69.9 GM SEBIJI)",
-      "TELUR AYAM GRED B (BERAT 60.0 GM HINGGA 64.9 GM)",
-      "TELUR AYAM GRED C (BERAT 55.0 GM HINGGA 59.9 GM SEBIJI)"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.1720743417137207,
-     "series": 3871
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "pricecatcher",
-      "origins": [
-       "Malaysian Ministry of Domestic Trade and Cost of Living"
-      ],
-      "date": "2026-11-01",
-      "currency": "MYR",
-      "price": 4.753464700254166,
-      "low": 3.1300000000000003,
-      "high": 7.333333333333333,
-      "prices": 3890,
-      "varieties": [
-       "TELUR AYAM GRED A",
-       "TELUR AYAM GRED B",
-       "TELUR AYAM GRED C",
-       "TELUR AYAM GRED A (BERAT 65.0 GM HINGGA 69.9 GM SEBIJI)",
-       "TELUR AYAM GRED B (BERAT 60.0 GM HINGGA 64.9 GM)",
-       "TELUR AYAM GRED C (BERAT 55.0 GM HINGGA 59.9 GM SEBIJI)"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.1720743417137207,
-      "series": 3871
-     }
-    ]
-   },
-   {
     "iso3": "SYR",
     "verdict": "single-source",
     "spread": null,
@@ -23471,6 +23417,62 @@
       "unchangedSince": null,
       "usd": 1.0545416102841678,
       "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "MYS",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "pricecatcher",
+     "origins": [
+      "Malaysian Ministry of Domestic Trade and Cost of Living"
+     ],
+     "date": "2026-12-01",
+     "currency": "MYR",
+     "price": 4.319709474663483,
+     "low": 2.6,
+     "high": 7.333333333333333,
+     "prices": 3882,
+     "varieties": [
+      "TELUR AYAM GRED A",
+      "TELUR AYAM GRED B",
+      "TELUR AYAM GRED C",
+      "TELUR AYAM GRED B (BERAT 60.0 GM HINGGA 64.9 GM)",
+      "TELUR AYAM GRED A (BERAT 65.0 GM HINGGA 69.9 GM SEBIJI)",
+      "TELUR AYAM GRED C (BERAT 55.0 GM HINGGA 59.9 GM SEBIJI)"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.0465426578795143,
+     "series": 3864
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "pricecatcher",
+      "origins": [
+       "Malaysian Ministry of Domestic Trade and Cost of Living"
+      ],
+      "date": "2026-12-01",
+      "currency": "MYR",
+      "price": 4.319709474663483,
+      "low": 2.6,
+      "high": 7.333333333333333,
+      "prices": 3882,
+      "varieties": [
+       "TELUR AYAM GRED A",
+       "TELUR AYAM GRED B",
+       "TELUR AYAM GRED C",
+       "TELUR AYAM GRED B (BERAT 60.0 GM HINGGA 64.9 GM)",
+       "TELUR AYAM GRED A (BERAT 65.0 GM HINGGA 69.9 GM SEBIJI)",
+       "TELUR AYAM GRED C (BERAT 55.0 GM HINGGA 59.9 GM SEBIJI)"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.0465426578795143,
+      "series": 3864
      }
     ]
    },
@@ -25330,12 +25332,12 @@
      "origins": [
       "Malaysian Ministry of Domestic Trade and Cost of Living"
      ],
-     "date": "2026-11-01",
+     "date": "2026-12-01",
      "currency": "MYR",
-     "price": 3.3247469653417525,
-     "low": 1.6395238095238092,
+     "price": 3.3732566039374796,
+     "low": 1.69,
      "high": 7,
-     "prices": 2134,
+     "prices": 2073,
      "varieties": [
       "UBI KENTANG HOLLAND",
       "UBI KENTANG IMPORT (CHINA)",
@@ -25343,8 +25345,8 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.8197916375731711,
-     "series": 2123
+     "usd": 0.8172440653012597,
+     "series": 2062
     },
     "unusual": false,
     "sources": [
@@ -25353,12 +25355,12 @@
       "origins": [
        "Malaysian Ministry of Domestic Trade and Cost of Living"
       ],
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "currency": "MYR",
-      "price": 3.3247469653417525,
-      "low": 1.6395238095238092,
+      "price": 3.3732566039374796,
+      "low": 1.69,
       "high": 7,
-      "prices": 2134,
+      "prices": 2073,
       "varieties": [
        "UBI KENTANG HOLLAND",
        "UBI KENTANG IMPORT (CHINA)",
@@ -25366,8 +25368,8 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.8197916375731711,
-      "series": 2123
+      "usd": 0.8172440653012597,
+      "series": 2062
      }
     ]
    },
@@ -26520,7 +26522,7 @@
      ],
      "date": "2026-11-30",
      "currency": "KGS",
-     "price": 42.276538461538465,
+     "price": 42.27653846153846,
      "low": 41.6,
      "high": 43.32,
      "prices": 26,
@@ -26529,7 +26531,7 @@
      ],
      "impliedRate": 87.59375,
      "unchangedSince": null,
-     "usd": 0.4830500281254395,
+     "usd": 0.48305002812543946,
      "series": 1
     },
     "unusual": false,
@@ -26541,7 +26543,7 @@
       ],
       "date": "2026-11-30",
       "currency": "KGS",
-      "price": 42.276538461538465,
+      "price": 42.27653846153846,
       "low": 41.6,
       "high": 43.32,
       "prices": 26,
@@ -26550,7 +26552,7 @@
       ],
       "impliedRate": 87.59375,
       "unchangedSince": null,
-      "usd": 0.4830500281254395,
+      "usd": 0.48305002812543946,
       "series": 1
      },
      {
@@ -28686,12 +28688,12 @@
      "origins": [
       "Malaysian Ministry of Domestic Trade and Cost of Living"
      ],
-     "date": "2026-11-01",
+     "date": "2026-12-01",
      "currency": "MYR",
-     "price": 4.178756292069005,
-     "low": 1.99,
+     "price": 4.28253202641914,
+     "low": 2.130000000000001,
      "high": 8,
-     "prices": 4138,
+     "prices": 4027,
      "varieties": [
       "BAWANG BESAR KUNING/HOLLAND",
       "BAWANG BESAR IMPORT (INDIA)",
@@ -28700,8 +28702,8 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.030366972104992,
-     "series": 4111
+     "usd": 1.0375356203166828,
+     "series": 4000
     },
     "unusual": false,
     "sources": [
@@ -28710,12 +28712,12 @@
       "origins": [
        "Malaysian Ministry of Domestic Trade and Cost of Living"
       ],
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "currency": "MYR",
-      "price": 4.178756292069005,
-      "low": 1.99,
+      "price": 4.28253202641914,
+      "low": 2.130000000000001,
       "high": 8,
-      "prices": 4138,
+      "prices": 4027,
       "varieties": [
        "BAWANG BESAR KUNING/HOLLAND",
        "BAWANG BESAR IMPORT (INDIA)",
@@ -28724,8 +28726,8 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.030366972104992,
-      "series": 4111
+      "usd": 1.0375356203166828,
+      "series": 4000
      }
     ]
    },
@@ -31075,19 +31077,19 @@
      "origins": [
       "Malaysian Ministry of Domestic Trade and Cost of Living"
      ],
-     "date": "2026-11-01",
+     "date": "2026-12-01",
      "currency": "MYR",
-     "price": 7.383555228512408,
-     "low": 4.625,
-     "high": 14,
-     "prices": 1647,
+     "price": 7.754644690132909,
+     "low": 4.8,
+     "high": 13.9,
+     "prices": 1630,
      "varieties": [
       "TOMATO"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.8205827074939362,
-     "series": 1635
+     "usd": 1.8787296952546053,
+     "series": 1617
     },
     "unusual": false,
     "sources": [
@@ -31096,19 +31098,19 @@
       "origins": [
        "Malaysian Ministry of Domestic Trade and Cost of Living"
       ],
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "currency": "MYR",
-      "price": 7.383555228512408,
-      "low": 4.625,
-      "high": 14,
-      "prices": 1647,
+      "price": 7.754644690132909,
+      "low": 4.8,
+      "high": 13.9,
+      "prices": 1630,
       "varieties": [
        "TOMATO"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.8205827074939362,
-      "series": 1635
+      "usd": 1.8787296952546053,
+      "series": 1617
      }
     ]
    },
@@ -38139,6 +38141,54 @@
     ]
    },
    {
+    "iso3": "MYS",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "pricecatcher",
+     "origins": [
+      "Malaysian Ministry of Domestic Trade and Cost of Living"
+     ],
+     "date": "2026-12-01",
+     "currency": "MYR",
+     "price": 10.30270970443083,
+     "low": 5,
+     "high": 16.9,
+     "prices": 1526,
+     "varieties": [
+      "AYAM BERSIH - STANDARD",
+      "AYAM BERSIH - SUPER"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 2.4960533250389645,
+     "series": 1515
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "pricecatcher",
+      "origins": [
+       "Malaysian Ministry of Domestic Trade and Cost of Living"
+      ],
+      "date": "2026-12-01",
+      "currency": "MYR",
+      "price": 10.30270970443083,
+      "low": 5,
+      "high": 16.9,
+      "prices": 1526,
+      "varieties": [
+       "AYAM BERSIH - STANDARD",
+       "AYAM BERSIH - SUPER"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 2.4960533250389645,
+      "series": 1515
+     }
+    ]
+   },
+   {
     "iso3": "WSM",
     "verdict": "single-source",
     "spread": null,
@@ -38246,54 +38296,6 @@
       "unchangedSince": null,
       "usd": 2.4425903853794195,
       "series": 1
-     }
-    ]
-   },
-   {
-    "iso3": "MYS",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "pricecatcher",
-     "origins": [
-      "Malaysian Ministry of Domestic Trade and Cost of Living"
-     ],
-     "date": "2026-11-01",
-     "currency": "MYR",
-     "price": 9.54902906569567,
-     "low": 6.79,
-     "high": 16.033333333333335,
-     "prices": 1526,
-     "varieties": [
-      "AYAM BERSIH - STANDARD",
-      "AYAM BERSIH - SUPER"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 2.3545293090284223,
-     "series": 1514
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "pricecatcher",
-      "origins": [
-       "Malaysian Ministry of Domestic Trade and Cost of Living"
-      ],
-      "date": "2026-11-01",
-      "currency": "MYR",
-      "price": 9.54902906569567,
-      "low": 6.79,
-      "high": 16.033333333333335,
-      "prices": 1526,
-      "varieties": [
-       "AYAM BERSIH - STANDARD",
-       "AYAM BERSIH - SUPER"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 2.3545293090284223,
-      "series": 1514
      }
     ]
    },
@@ -39737,12 +39739,12 @@
      "origins": [
       "Malaysian Ministry of Domestic Trade and Cost of Living"
      ],
-     "date": "2026-11-01",
+     "date": "2026-12-01",
      "currency": "MYR",
-     "price": 38.82791937069807,
+     "price": 38.697424714433986,
      "low": 23.99,
-     "high": 85.9,
-     "prices": 339,
+     "high": 95.90000000000002,
+     "prices": 321,
      "varieties": [
       "DAGING LEMBU TEMPATAN (BAHAGIAN 1 DAGING PAHA (KECUALI BATANG PINANG - TENDERLOIN)",
       "DAGING LEMBU TEMPATAN (BAHAGIAN 2 DAGING PEJAL (KECUALI BATANG PINANG - TENDERLOIN)",
@@ -39754,8 +39756,8 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 9.573902596582027,
-     "series": 339
+     "usd": 9.375284599872561,
+     "series": 321
     },
     "unusual": false,
     "sources": [
@@ -39764,12 +39766,12 @@
       "origins": [
        "Malaysian Ministry of Domestic Trade and Cost of Living"
       ],
-      "date": "2026-11-01",
+      "date": "2026-12-01",
       "currency": "MYR",
-      "price": 38.82791937069807,
+      "price": 38.697424714433986,
       "low": 23.99,
-      "high": 85.9,
-      "prices": 339,
+      "high": 95.90000000000002,
+      "prices": 321,
       "varieties": [
        "DAGING LEMBU TEMPATAN (BAHAGIAN 1 DAGING PAHA (KECUALI BATANG PINANG - TENDERLOIN)",
        "DAGING LEMBU TEMPATAN (BAHAGIAN 2 DAGING PEJAL (KECUALI BATANG PINANG - TENDERLOIN)",
@@ -39781,8 +39783,8 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 9.573902596582027,
-      "series": 339
+      "usd": 9.375284599872561,
+      "series": 321
      }
     ]
    },
@@ -42590,71 +42592,6 @@
     ]
    },
    {
-    "iso3": "KEN",
-    "verdict": "agrees",
-    "spread": 1.0052945589399014,
-    "headline": {
-     "source": "epra",
-     "origins": [
-      "Energy and Petroleum Regulatory Authority, Kenya"
-     ],
-     "date": "2026-12-15",
-     "currency": "KES",
-     "price": 226.14475982532755,
-     "low": 220.72,
-     "high": 244.62,
-     "prices": 229,
-     "varieties": [
-      "Super petrol, highest allowed price"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 1.7379707948457388,
-     "series": 229
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "epra",
-      "origins": [
-       "Energy and Petroleum Regulatory Authority, Kenya"
-      ],
-      "date": "2026-12-15",
-      "currency": "KES",
-      "price": 226.14475982532755,
-      "low": 220.72,
-      "high": 244.62,
-      "prices": 229,
-      "varieties": [
-       "Super petrol, highest allowed price"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.7379707948457388,
-      "series": 229
-     },
-     {
-      "source": "knbs",
-      "origins": [
-       "Kenya National Bureau of Statistics (KNBS)"
-      ],
-      "date": "2026-12-01",
-      "currency": "KES",
-      "price": 224.85,
-      "low": 224.85,
-      "high": 224.85,
-      "prices": 1,
-      "varieties": [
-       "Petrol"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.7288174688605258,
-      "series": 1
-     }
-    ]
-   },
-   {
     "iso3": "SWE",
     "verdict": "single-source",
     "spread": null,
@@ -42696,6 +42633,52 @@
       "impliedRate": null,
       "unchangedSince": null,
       "usd": 1.7325799300730873,
+      "series": 1
+     }
+    ]
+   },
+   {
+    "iso3": "KEN",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "knbs",
+     "origins": [
+      "Kenya National Bureau of Statistics (KNBS)"
+     ],
+     "date": "2026-12-01",
+     "currency": "KES",
+     "price": 224.85,
+     "low": 224.85,
+     "high": 224.85,
+     "prices": 1,
+     "varieties": [
+      "Petrol"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 1.7288174688605258,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "knbs",
+      "origins": [
+       "Kenya National Bureau of Statistics (KNBS)"
+      ],
+      "date": "2026-12-01",
+      "currency": "KES",
+      "price": 224.85,
+      "low": 224.85,
+      "high": 224.85,
+      "prices": 1,
+      "varieties": [
+       "Petrol"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 1.7288174688605258,
       "series": 1
      }
     ]
@@ -44194,7 +44177,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.8083861063135674,
+     "usd": 0.8078047845054892,
      "series": 1
     },
     "unusual": false,
@@ -44215,7 +44198,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.8083861063135674,
+      "usd": 0.8078047845054892,
       "series": 1
      }
     ]
@@ -46124,45 +46107,26 @@
     "verdict": "single-source",
     "spread": null,
     "headline": {
-     "source": "epra",
+     "source": "knbs",
      "origins": [
-      "Energy and Petroleum Regulatory Authority, Kenya"
+      "Kenya National Bureau of Statistics (KNBS)"
      ],
-     "date": "2026-12-15",
+     "date": "2026-12-01",
      "currency": "KES",
-     "price": 227.20685589519655,
-     "low": 221.52,
-     "high": 245.41,
-     "prices": 229,
+     "price": 225.77,
+     "low": 225.77,
+     "high": 225.77,
+     "prices": 1,
      "varieties": [
-      "Diesel, highest allowed price"
+      "Diesel"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.7461332300583812,
-     "series": 229
+     "usd": 1.7358911271720745,
+     "series": 1
     },
     "unusual": false,
     "sources": [
-     {
-      "source": "epra",
-      "origins": [
-       "Energy and Petroleum Regulatory Authority, Kenya"
-      ],
-      "date": "2026-12-15",
-      "currency": "KES",
-      "price": 227.20685589519655,
-      "low": 221.52,
-      "high": 245.41,
-      "prices": 229,
-      "varieties": [
-       "Diesel, highest allowed price"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 1.7461332300583812,
-      "series": 229
-     },
      {
       "source": "knbs",
       "origins": [
@@ -47124,7 +47088,7 @@
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 1.012281711763577,
+     "usd": 1.0115537657605829,
      "series": 1
     },
     "unusual": false,
@@ -47145,7 +47109,7 @@
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 1.012281711763577,
+      "usd": 1.0115537657605829,
       "series": 1
      }
     ]
@@ -47161,18 +47125,18 @@
      "origins": [
       "Ofgem (energy regulator)"
      ],
-     "date": "2026-10-01",
+     "date": "2027-01-01",
      "currency": "GBP",
-     "price": 0.34325179999999994,
-     "low": 0.34325179999999994,
-     "high": 0.34325179999999994,
+     "price": 0.4068642,
+     "low": 0.4068642,
+     "high": 0.4068642,
      "prices": 1,
      "varieties": [
       "Price cap, Direct Debit, 2,500 kWh a year, standing charge and VAT included"
      ],
      "impliedRate": null,
      "unchangedSince": null,
-     "usd": 0.455005766248227,
+     "usd": 0.5176718620777403,
      "series": 1
     },
     "unusual": false,
@@ -47182,18 +47146,18 @@
       "origins": [
        "Ofgem (energy regulator)"
       ],
-      "date": "2026-10-01",
+      "date": "2027-01-01",
       "currency": "GBP",
-      "price": 0.34325179999999994,
-      "low": 0.34325179999999994,
-      "high": 0.34325179999999994,
+      "price": 0.4068642,
+      "low": 0.4068642,
+      "high": 0.4068642,
       "prices": 1,
       "varieties": [
        "Price cap, Direct Debit, 2,500 kWh a year, standing charge and VAT included"
       ],
       "impliedRate": null,
       "unchangedSince": null,
-      "usd": 0.455005766248227,
+      "usd": 0.5176718620777403,
       "series": 1
      }
     ]
@@ -49317,6 +49281,52 @@
     ]
    },
    {
+    "iso3": "GBR",
+    "verdict": "single-source",
+    "spread": null,
+    "headline": {
+     "source": "ofgem",
+     "origins": [
+      "Ofgem (energy regulator)"
+     ],
+     "date": "2027-01-01",
+     "currency": "GBP",
+     "price": 0.12099184210526318,
+     "low": 0.12099184210526318,
+     "high": 0.12099184210526318,
+     "prices": 1,
+     "varieties": [
+      "Price cap, Direct Debit, 9,500 kWh a year, standing charge and VAT included"
+     ],
+     "impliedRate": null,
+     "unchangedSince": null,
+     "usd": 0.153943434194622,
+     "series": 1
+    },
+    "unusual": false,
+    "sources": [
+     {
+      "source": "ofgem",
+      "origins": [
+       "Ofgem (energy regulator)"
+      ],
+      "date": "2027-01-01",
+      "currency": "GBP",
+      "price": 0.12099184210526318,
+      "low": 0.12099184210526318,
+      "high": 0.12099184210526318,
+      "prices": 1,
+      "varieties": [
+       "Price cap, Direct Debit, 9,500 kWh a year, standing charge and VAT included"
+      ],
+      "impliedRate": null,
+      "unchangedSince": null,
+      "usd": 0.153943434194622,
+      "series": 1
+     }
+    ]
+   },
+   {
     "iso3": "FRA",
     "verdict": "single-source",
     "spread": null,
@@ -49772,52 +49782,6 @@
       "impliedRate": null,
       "unchangedSince": null,
       "usd": 0.12352860662469202,
-      "series": 1
-     }
-    ]
-   },
-   {
-    "iso3": "GBR",
-    "verdict": "single-source",
-    "spread": null,
-    "headline": {
-     "source": "ofgem",
-     "origins": [
-      "Ofgem (energy regulator)"
-     ],
-     "date": "2026-10-01",
-     "currency": "GBP",
-     "price": 0.09110336842105263,
-     "low": 0.09110336842105263,
-     "high": 0.09110336842105263,
-     "prices": 1,
-     "varieties": [
-      "Price cap, Direct Debit, 9,500 kWh a year, standing charge and VAT included"
-     ],
-     "impliedRate": null,
-     "unchangedSince": null,
-     "usd": 0.1207642842840608,
-     "series": 1
-    },
-    "unusual": false,
-    "sources": [
-     {
-      "source": "ofgem",
-      "origins": [
-       "Ofgem (energy regulator)"
-      ],
-      "date": "2026-10-01",
-      "currency": "GBP",
-      "price": 0.09110336842105263,
-      "low": 0.09110336842105263,
-      "high": 0.09110336842105263,
-      "prices": 1,
-      "varieties": [
-       "Price cap, Direct Debit, 9,500 kWh a year, standing charge and VAT included"
-      ],
-      "impliedRate": null,
-      "unchangedSince": null,
-      "usd": 0.1207642842840608,
       "series": 1
      }
     ]
