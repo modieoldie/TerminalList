@@ -1,6 +1,6 @@
 # Gaps
 
-Run on 2027-01-01. A country is grey on the map for every good listed here. Prices we do have are in `report.md`.
+Run on 2027-01-02. A country is grey on the map for every good listed here. Prices we do have are in `report.md`.
 
 "Missing" means none of our free sources has a current price. "Held back" means we have a price but do not trust it, with the reason.
 
@@ -24,7 +24,7 @@ Run on 2027-01-01. A country is grey on the map for every good listed here. Pric
 | Egypt | 11 of 17 | Maize, Cooking oil, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
 | Congo - Kinshasa | 7 of 17 | Milk, Eggs, Potatoes, Onions, Tomatoes, Chicken, Electricity (household), Natural gas (household) | Petrol (too old, 2026-09), Diesel (too old, 2026-09) |
 | Vietnam | 0 of 17 | Everything | - |
-| Iran | 9 of 17 | Maize, Eggs, Diesel, Electricity (household), Natural gas (household) | Dry beans (unchanged since 2026-06, probably not collected again), Chicken (unchanged since 2026-07, probably not collected again), Petrol (unusually high or low) |
+| Iran | 9 of 17 | Maize, Eggs, Diesel, Electricity (household), Natural gas (household) | Dry beans (unchanged since 2026-07, probably not collected again), Chicken (unchanged since 2026-07, probably not collected again), Petrol (unusually high or low) |
 | Türkiye | 14 of 17 | Maize, Beef, Diesel | - |
 | Germany | 4 of 17 | Rice, Wheat flour, Maize, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef | - |
 | Thailand | 0 of 17 | Everything | - |
@@ -101,7 +101,7 @@ Run on 2027-01-01. A country is grey on the map for every good listed here. Pric
 | Ethiopia | 11 of 17 | Chicken, Beef, Electricity (household), Natural gas (household) | Petrol (too old, 2026-07), Diesel (too old, 2026-07) |
 | Finland | 3 of 17 | Rice, Wheat flour, Maize, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef, Natural gas (household) | - |
 | France | 7 of 17 | Rice, Wheat flour, Maize, Sugar, Cooking oil, Milk, Eggs, Dry beans, Chicken, Beef | - |
-| Gambia | 8 of 17 | Wheat flour, Electricity (household), Natural gas (household) | Milk (unchanged since 2026-06, probably not collected again), Eggs (unchanged since 2026-06, probably not collected again), Potatoes (unchanged since 2026-06, probably not collected again), Chicken (unchanged since 2026-06, probably not collected again), Petrol (too old, 2026-09), Diesel (too old, 2026-09) |
+| Gambia | 12 of 17 | Wheat flour, Electricity (household), Natural gas (household) | Petrol (too old, 2026-09), Diesel (too old, 2026-09) |
 | Georgia | 6 of 17 | Rice, Maize, Sugar, Cooking oil, Milk, Eggs, Onions, Tomatoes, Dry beans, Petrol, Diesel | - |
 | Germany | 4 of 17 | Rice, Wheat flour, Maize, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef | - |
 | Greece | 4 of 17 | Rice, Wheat flour, Maize, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef | - |
@@ -113,7 +113,7 @@ Run on 2027-01-01. A country is grey on the map for every good listed here. Pric
 | Iceland | 1 of 17 | Rice, Wheat flour, Maize, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef, Petrol, Diesel, Natural gas (household) | - |
 | India | 8 of 17 | Maize, Eggs, Dry beans, Chicken, Beef, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
 | Indonesia | 7 of 17 | Maize, Milk, Eggs, Potatoes, Tomatoes, Dry beans, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
-| Iran | 9 of 17 | Maize, Eggs, Diesel, Electricity (household), Natural gas (household) | Dry beans (unchanged since 2026-06, probably not collected again), Chicken (unchanged since 2026-07, probably not collected again), Petrol (unusually high or low) |
+| Iran | 9 of 17 | Maize, Eggs, Diesel, Electricity (household), Natural gas (household) | Dry beans (unchanged since 2026-07, probably not collected again), Chicken (unchanged since 2026-07, probably not collected again), Petrol (unusually high or low) |
 | Iraq | 12 of 17 | Maize, Diesel, Electricity (household), Natural gas (household) | Petrol (markets too far apart) |
 | Ireland | 13 of 17 | Rice, Maize, Cooking oil, Dry beans | - |
 | Israel | 9 of 17 | Maize, Cooking oil, Dry beans, Beef, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
@@ -136,7 +136,7 @@ Run on 2027-01-01. A country is grey on the map for every good listed here. Pric
 | Madagascar | 4 of 17 | Wheat flour, Sugar, Milk, Eggs, Potatoes, Onions, Tomatoes, Chicken, Beef, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
 | Malawi | 9 of 17 | Wheat flour, Milk, Potatoes, Onions, Chicken, Beef, Electricity (household), Natural gas (household) | - |
 | Malaysia | 12 of 17 | Wheat flour, Maize, Dry beans, Electricity (household), Natural gas (household) | - |
-| Mali | 9 of 17 | Milk, Chicken, Petrol, Diesel, Electricity (household), Natural gas (household) | Potatoes (too old, 2026-06), Tomatoes (too old, 2026-06) |
+| Mali | 9 of 17 | Milk, Potatoes, Tomatoes, Chicken, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
 | Malta | 3 of 17 | Rice, Wheat flour, Maize, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef, Natural gas (household) | - |
 | Mauritania | 7 of 17 | Eggs, Chicken, Petrol, Diesel, Electricity (household), Natural gas (household) | Maize (unusually high or low), Milk (unusually high or low), Dry beans (unusually high or low), Beef (sources disagree) |
 | Mauritius | 4 of 17 | Maize, Sugar, Milk, Eggs, Onions, Tomatoes, Dry beans, Beef, Petrol, Diesel, Electricity (household), Natural gas (household) | Potatoes (unchanged since 2026-07, probably not collected again) |
@@ -145,7 +145,7 @@ Run on 2027-01-01. A country is grey on the map for every good listed here. Pric
 | Montenegro | 1 of 17 | Rice, Wheat flour, Maize, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef, Petrol, Diesel, Natural gas (household) | - |
 | Mozambique | 1 of 17 | Wheat flour, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef, Petrol, Diesel, Electricity (household), Natural gas (household) | Rice (unchanged since 2026-07, probably not collected again) |
 | Myanmar (Burma) | 5 of 17 | Wheat flour, Maize, Sugar, Milk, Potatoes, Dry beans, Chicken, Beef, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
-| Namibia | 2 of 17 | Maize, Sugar, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef, Electricity (household), Natural gas (household) | Cooking oil (too old, 2026-06), Petrol (too old, 2026-06), Diesel (too old, 2026-06) |
+| Namibia | 2 of 17 | Maize, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
 | Nepal | 10 of 17 | Maize, Onions, Beef, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
 | Netherlands | 4 of 17 | Rice, Wheat flour, Maize, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef | - |
 | New Zealand | 2 of 17 | Rice, Wheat flour, Maize, Sugar, Cooking oil, Milk, Eggs, Potatoes, Onions, Tomatoes, Dry beans, Chicken, Beef, Electricity (household), Natural gas (household) | - |
@@ -195,5 +195,5 @@ Run on 2027-01-01. A country is grey on the map for every good listed here. Pric
 | United States | 14 of 17 | Maize, Cooking oil, Onions | - |
 | Uzbekistan | 9 of 17 | Maize, Sugar, Onions, Chicken, Petrol, Diesel, Electricity (household), Natural gas (household) | - |
 | Yemen | 0 of 17 | Milk, Beef, Electricity (household), Natural gas (household) | Rice (exchange rate unreliable), Wheat flour (exchange rate unreliable), Maize (exchange rate unreliable), Sugar (exchange rate unreliable), Cooking oil (exchange rate unreliable), Eggs (exchange rate unreliable), Potatoes (exchange rate unreliable), Onions (exchange rate unreliable), Tomatoes (exchange rate unreliable), Dry beans (exchange rate unreliable), Chicken (exchange rate unreliable), Petrol (exchange rate unreliable), Diesel (exchange rate unreliable) |
-| Zambia | 1 of 17 | Rice, Wheat flour, Cooking oil, Milk, Eggs, Potatoes, Tomatoes, Dry beans, Chicken, Beef, Petrol, Diesel, Electricity (household), Natural gas (household) | Sugar (too old, 2026-06), Onions (too old, 2026-08) |
+| Zambia | 1 of 17 | Rice, Wheat flour, Sugar, Cooking oil, Milk, Eggs, Potatoes, Tomatoes, Dry beans, Chicken, Beef, Petrol, Diesel, Electricity (household), Natural gas (household) | Onions (too old, 2026-08) |
 | Zimbabwe | 2 of 17 | Wheat flour, Maize, Sugar, Milk, Eggs, Potatoes, Onions, Tomatoes, Chicken, Beef, Petrol, Diesel, Electricity (household), Natural gas (household) | Rice (unchanged since 2026-08, probably not collected again) |
